@@ -1,0 +1,320 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="berlin-verwaltungsakten" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Berlin, Verwaltungsakten</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="3">3 Seiten</measure>
+        <measure unit="words" quantity="340">340 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Berlin</settlement>
+            <repository>Archiv nicht angegeben</repository>
+            <collection>Verwaltungsakten</collection>
+            <idno type="dateiname">Berlin_Verwaltungsakten_Diebstahlanzeigen.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="berlin-verwaltungsakten_p001" n="1" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/berlin-verwaltungsakten/p001.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l001" type="line" ulx="1429" uly="0" lrx="2417" lry="53" cert="0.10"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l002" type="line" ulx="474" uly="24" lrx="2294" lry="155" cert="0.66"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l003" type="line" ulx="73" uly="119" lrx="2479" lry="254" cert="0.83"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l004" type="line" ulx="2309" uly="334" lrx="2422" lry="388" cert="0.37"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l005" type="line" ulx="896" uly="349" lrx="2289" lry="479" cert="0.36"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l006" type="line" ulx="2335" uly="501" lrx="2432" lry="554" cert="0.28"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l007" type="line" ulx="681" uly="545" lrx="2004" lry="650" cert="0.94"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l008" type="line" ulx="835" uly="631" lrx="2550" lry="762" cert="0.17"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l009" type="line" ulx="1023" uly="693" lrx="1775" lry="782" cert="0.81"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l010" type="line" ulx="475" uly="729" lrx="2549" lry="873" cert="0.51"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l011" type="line" ulx="285" uly="794" lrx="2145" lry="922" cert="0.57"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l012" type="line" ulx="469" uly="830" lrx="2519" lry="980" cert="0.40"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l013" type="line" ulx="467" uly="906" lrx="2548" lry="1077" cert="0.35"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l014" type="line" ulx="873" uly="1014" lrx="1954" lry="1072" cert="0.32"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l015" type="line" ulx="735" uly="1069" lrx="2115" lry="1171" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l016" type="line" ulx="637" uly="1120" lrx="2079" lry="1221" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l017" type="line" ulx="631" uly="1172" lrx="847" lry="1227" cert="0.95"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l018" type="line" ulx="551" uly="1244" lrx="2537" lry="1387" cert="0.83"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l019" type="line" ulx="697" uly="1299" lrx="1715" lry="1396" cert="0.83"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l020" type="line" ulx="829" uly="1360" lrx="1659" lry="1444" cert="0.51"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l021" type="line" ulx="655" uly="1414" lrx="2013" lry="1552" cert="0.60"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l022" type="line" ulx="599" uly="1499" lrx="2062" lry="1621" cert="0.70"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l023" type="line" ulx="812" uly="1576" lrx="2459" lry="1703" cert="0.43"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l024" type="line" ulx="793" uly="1628" lrx="2081" lry="1726" cert="0.73"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l025" type="line" ulx="801" uly="1679" lrx="2131" lry="1802" cert="0.68"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l026" type="line" ulx="672" uly="1746" lrx="2055" lry="1864" cert="0.81"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l027" type="line" ulx="793" uly="1806" lrx="2018" lry="1911" cert="0.89"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l028" type="line" ulx="663" uly="1873" lrx="2049" lry="1998" cert="0.64"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l029" type="line" ulx="786" uly="1941" lrx="2022" lry="2053" cert="0.76"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l030" type="line" ulx="502" uly="1996" lrx="1904" lry="2121" cert="0.69"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l031" type="line" ulx="553" uly="2065" lrx="2038" lry="2181" cert="0.70"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l032" type="line" ulx="336" uly="2094" lrx="2099" lry="2248" cert="0.35"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l033" type="line" ulx="578" uly="2195" lrx="2089" lry="2319" cert="0.70"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l034" type="line" ulx="634" uly="2277" lrx="2008" lry="2408" cert="0.91"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l035" type="line" ulx="727" uly="2366" lrx="2023" lry="2477" cert="0.86"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l036" type="line" ulx="633" uly="2421" lrx="1990" lry="2542" cert="0.92"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l037" type="line" ulx="630" uly="2473" lrx="1296" lry="2563" cert="0.52"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l038" type="line" ulx="2447" uly="1561" lrx="2525" lry="1601" cert="0.85"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l039" type="line" ulx="2535" uly="1575" lrx="2550" lry="1602" cert="0.94"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l040" type="line" ulx="1478" uly="2646" lrx="1641" lry="2705" cert="0.53"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l041" type="line" ulx="1492" uly="2696" lrx="1937" lry="2765" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l042" type="line" ulx="1208" uly="2727" lrx="1222" lry="2737" cert="0.70"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l043" type="line" ulx="1412" uly="2792" lrx="1416" lry="2803" cert="0.08"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l044" type="line" ulx="248" uly="3042" lrx="315" lry="3066" cert="0.72"/>
+      <zone xml:id="berlin-verwaltungsakten_p001_l045" type="line" ulx="275" uly="3209" lrx="2052" lry="3289" cert="0.32"/>
+    </surface>
+    <surface xml:id="berlin-verwaltungsakten_p002" n="2" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/berlin-verwaltungsakten/p002.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l001" type="line" ulx="1250" uly="16" lrx="1951" lry="107" cert="0.44"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l002" type="line" ulx="1811" uly="102" lrx="2145" lry="168" cert="0.77"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l003" type="line" ulx="469" uly="0" lrx="1031" lry="83" cert="0.82"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l004" type="line" ulx="888" uly="78" lrx="1246" lry="142" cert="0.90"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l005" type="line" ulx="682" uly="131" lrx="1806" lry="257" cert="0.83"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l006" type="line" ulx="1991" uly="227" lrx="2098" lry="279" cert="0.51"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l007" type="line" ulx="178" uly="52" lrx="468" lry="107" cert="0.93"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l008" type="line" ulx="182" uly="119" lrx="885" lry="208" cert="0.78"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l009" type="line" ulx="1014" uly="485" lrx="1425" lry="539" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l010" type="line" ulx="2188" uly="596" lrx="2310" lry="633" cert="0.92"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l011" type="line" ulx="2197" uly="700" lrx="2310" lry="739" cert="0.45"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l012" type="line" ulx="2216" uly="900" lrx="2304" lry="939" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l013" type="line" ulx="2244" uly="1207" lrx="2327" lry="1246" cert="0.85"/>
+      <zone xml:id="berlin-verwaltungsakten_p002_l014" type="line" ulx="301" uly="3097" lrx="365" lry="3120" cert="0.67"/>
+    </surface>
+    <surface xml:id="berlin-verwaltungsakten_p003" n="3" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/berlin-verwaltungsakten/p003.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l001" type="line" ulx="265" uly="0" lrx="410" lry="143" cert="0.39"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l002" type="line" ulx="1768" uly="392" lrx="2039" lry="427" cert="0.92"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l003" type="line" ulx="434" uly="384" lrx="2087" lry="458" cert="0.94"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l004" type="line" ulx="865" uly="479" lrx="1984" lry="532" cert="0.72"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l005" type="line" ulx="431" uly="505" lrx="827" lry="541" cert="0.86"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l006" type="line" ulx="1262" uly="561" lrx="2152" lry="607" cert="0.82"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l007" type="line" ulx="860" uly="578" lrx="1194" lry="617" cert="0.92"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l008" type="line" ulx="772" uly="777" lrx="1659" lry="821" cert="0.00"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l009" type="line" ulx="1499" uly="992" lrx="2278" lry="1034" cert="0.49"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l010" type="line" ulx="474" uly="996" lrx="1430" lry="1036" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l011" type="line" ulx="394" uly="1083" lrx="2273" lry="1128" cert="0.86"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l012" type="line" ulx="390" uly="1169" lrx="2225" lry="1219" cert="0.93"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l013" type="line" ulx="384" uly="1261" lrx="2258" lry="1309" cert="0.92"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l014" type="line" ulx="377" uly="1350" lrx="2145" lry="1398" cert="0.86"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l015" type="line" ulx="375" uly="1444" lrx="1764" lry="1488" cert="0.97"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l016" type="line" ulx="447" uly="1531" lrx="2266" lry="1580" cert="0.94"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l017" type="line" ulx="365" uly="1623" lrx="546" lry="1654" cert="0.94"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l018" type="line" ulx="442" uly="1713" lrx="2328" lry="1768" cert="0.96"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l019" type="line" ulx="355" uly="1800" lrx="2214" lry="1864" cert="0.91"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l020" type="line" ulx="349" uly="1892" lrx="1280" lry="1941" cert="0.92"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l021" type="line" ulx="1400" uly="2050" lrx="1707" lry="2099" cert="0.94"/>
+      <zone xml:id="berlin-verwaltungsakten_p003_l022" type="line" ulx="1400" uly="2145" lrx="1767" lry="2187" cert="0.84"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#berlin-verwaltungsakten_p001" xml:id="berlin-verwaltungsakten_pb001" cert="0.67"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l001"/><unclear cert="0.00">DES</unclear> <unclear cert="0.19">re</unclear> <unclear cert="0.32">ee</unclear> <unclear cert="0.00">DANN</unclear> <unclear cert="0.00">VERBAND</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l002"/>Geschäftsstelle: Schlossmuseum, Berlin <unclear cert="0.18">CR2E</unclear> Schleßfreiheit <unclear cert="0.30">sl,</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l003"/>| Fernsprecher: 52 4939 Berlin,den <date when="1942-06"><unclear cert="0.48">15,.Juni</unclear> 1942</date>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l004"/><unclear cert="0.37">1%</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l005"/><unclear cert="0.12">a</unclear> Se
+        <lb facs="#berlin-verwaltungsakten_p001_l006"/><unclear cert="0.28">1.</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l007"/>Internationaler Verband von Museumsbeanten
+        <lb facs="#berlin-verwaltungsakten_p001_l008"/>2 <unclear cert="0.00">zero</unclear> <unclear cert="0.00">repens</unclear> <unclear cert="0.09">ni</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l009"/>( <unclear cert="0.46">Museenverband</unclear> ) |
+        <lb facs="#berlin-verwaltungsakten_p001_l010"/><unclear cert="0.20">a</unclear> <unclear cert="0.31">„eschäftsstelle</unclear> <unclear cert="0.32">Schlogmuseum,</unclear> Berlin <unclear cert="0.29">ee</unclear> der
+        <lb facs="#berlin-verwaltungsakten_p001_l011"/>( <unclear cert="0.19">N</unclear> Fernsprecher: 52.5201 <unclear cert="0.20">Schleßfreiheit</unclear> <unclear cert="0.42">15</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l012"/><unclear cert="0.23">S</unclear> <unclear cert="0.39">Es</unclear> <unclear cert="0.35">Ä</unclear> den <unclear cert="0.29">15.Juli</unclear> <unclear cert="0.02">194°</unclear> x
+        <lb facs="#berlin-verwaltungsakten_p001_l013"/>4 <unclear cert="0.29">2</unclear> <unclear cert="0.00">rebetanyesune</unclear> <unclear cert="0.46">ea</unclear> <unclear cert="0.16">Set</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l014"/><unclear cert="0.29">Sen</unclear> <unclear cert="0.32">her</unclear> <unclear cert="0.34">en</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l015"/>Aus Privatbesitz sind im Sommer 1943 in der
+        <lb facs="#berlin-verwaltungsakten_p001_l016"/>Nähe von Berlin folgende Kunstwerke entwendet
+        <lb facs="#berlin-verwaltungsakten_p001_l017"/>worden;
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l018"/><unclear cert="0.38">-.6</unclear> Bilder von Othon Friesz: | let
+        <lb facs="#berlin-verwaltungsakten_p001_l019"/>1) <unclear cert="0.41">"indolenoet.</unclear> Größe 92 x 65 cm
+        <lb facs="#berlin-verwaltungsakten_p001_l020"/><unclear cert="0.00">2...(Abb.</unclear> <unclear cert="0.24">Linder</unclear> Beilage) -
+        <lb facs="#berlin-verwaltungsakten_p001_l021"/><unclear cert="0.42">2)</unclear> <unclear cert="0.44">"Automnen.</unclear> (Abb. <unclear cert="0.30">-2</unclear> in der Beilage) <unclear cert="0.00">s</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l022"/><unclear cert="0.00">ı</unclear> 3) "Paradies", Fast quadratisch, Landschaft
+        <lb facs="#berlin-verwaltungsakten_p001_l023"/>mit <unclear cert="0.09">ne</unclear> <unclear cert="0.17">char,</unclear> <unclear cert="0.17">hochsienenger</unclear> <unclear cert="0.41">ud</unclear> 1
+        <lb facs="#berlin-verwaltungsakten_p001_l024"/><unclear cert="0.12">‚gehender</unclear> Sonne. Jn der Mitte Sündenfall.
+        <lb facs="#berlin-verwaltungsakten_p001_l025"/>Hinten die Austreibung. ; <unclear cert="0.00">s</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l026"/>4) "Les Pins". <unclear cert="0.35">(Pinienlandschart</unclear> mit blauem
+        <lb facs="#berlin-verwaltungsakten_p001_l027"/>Berg im Hintergrund). Gröge 81x65 cm
+        <lb facs="#berlin-verwaltungsakten_p001_l028"/>5) <unclear cert="0.30">"Btude</unclear> de <unclear cert="0.36">Nögren.</unclear> Negerakt Nit <unclear cert="0.46">erhcbenenm</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l029"/>linken Arm. <unclear cert="0.39">SS</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l030"/>@ <unclear cert="0.00">F)</unclear> "Entree de <unclear cert="0.31">cassis".</unclear> Rechts und links
+        <lb facs="#berlin-verwaltungsakten_p001_l031"/><unclear cert="0.37">w</unclear> <unclear cert="0.28">Pfeiler.</unclear> Durchsicht auf Landschaft mit
+        <lb facs="#berlin-verwaltungsakten_p001_l032"/>€ <unclear cert="0.05">„Kirens,</unclear> <unclear cert="0.21">ES</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l033"/>1 Plastik von <unclear cert="0.05">Aristide</unclear> Maillol: Weiblicher Akt.
+        <lb facs="#berlin-verwaltungsakten_p001_l034"/>Kleine Bronze, bräunlich. Binziger Abguss.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l035"/>Mitteilungen erbeten an: die <unclear cert="0.45">Geschäfts-.</unclear>
+        <lb facs="#berlin-verwaltungsakten_p001_l036"/>Stelle des Verbandes (Schlosmuseum, Berlin
+        <lb facs="#berlin-verwaltungsakten_p001_l037"/><unclear cert="0.42">2,</unclear> Schloßfreiheit <unclear cert="0.22">a</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l038"/>los
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l039"/>rn
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l040"/>‘Klar,
+        <lb facs="#berlin-verwaltungsakten_p001_l041"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l042"/>+
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l043"/><unclear cert="0.08">v</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l044"/>K/o778
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#berlin-verwaltungsakten_p001_l045"/><unclear cert="0.32">cc</unclear>
+      </ab>
+      <pb n="2" facs="#berlin-verwaltungsakten_p002" xml:id="berlin-verwaltungsakten_pb002" cert="0.74"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l001"/><unclear cert="0.36">MO</unclear> <unclear cert="0.23">25</unclear> Schiegfreiheit al
+        <lb facs="#berlin-verwaltungsakten_p002_l002"/><date when="1942-06">5,Juni 1942</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l003"/>NALER VERBAND VON
+        <lb facs="#berlin-verwaltungsakten_p002_l004"/>museum,Berli
+        <lb facs="#berlin-verwaltungsakten_p002_l005"/>Fernsprecher: 52 4953 Berlin,den 1
+      </ab>
+      <ab type="ocr" n="2.2">
+        <lb facs="#berlin-verwaltungsakten_p002_l006"/>N <unclear cert="0.10">ce</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l007"/>INTERNATIO
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l008"/>Geschäftsstelle: SchloSS
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l009"/>Abbildung 1
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l010"/>nder
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l011"/><unclear cert="0.45">def;</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l012"/>end
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l013"/>Jet
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#berlin-verwaltungsakten_p002_l014"/>K/0778
+      </ab>
+      <pb n="3" facs="#berlin-verwaltungsakten_p003" xml:id="berlin-verwaltungsakten_pb003" cert="0.89"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l001"/><unclear cert="0.39">ä</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l002"/>EENVERBAND
+        <lb facs="#berlin-verwaltungsakten_p003_l003"/>INTERNATIONALER VERBAND VON MUSEUMSBEANTEN ( MUS )
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l004"/>Schlossmuseum,Berlin C 2, <unclear cert="0.00">Schlesfreiheit</unclear> 1
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l005"/>Geschäftsstelle:
+        <lb facs="#berlin-verwaltungsakten_p003_l006"/>52 4939 Berlin,den <date when="1942-06-15">15.Juni 1942</date>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l007"/>Fernsprecher:
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l008"/><unclear cert="0.00">Diebatäahlsanzael,sn&gt;</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l009"/><unclear cert="0.03">Grhneper,</unclear> Vorsitzender
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l010"/>Seit dem Jahre 1937 vermißt Herr Dr.
+        <lb facs="#berlin-verwaltungsakten_p003_l011"/>des Deutschen Sprachvereins Gauverband Brandenburg in <unclear cert="0.41">Frankfurt-Oder,</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l012"/>Gubenerstrasse 36, eine zart kolorierte Silberstiftzeichnung ( 15 x
+        <lb facs="#berlin-verwaltungsakten_p003_l013"/>10 cm) von Fr. Aug. Junge ( 1781 - 1841 ) ohne Signatur, darstellend
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l014"/>Prof. W. Dr. Krug in Uniform (1813), rechts dessen <unclear cert="0.22">Gattin,</unclear> ihre
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l015"/>Schwester in der Mitte, alle drei am Tisch sitzend.
+        <lb facs="#berlin-verwaltungsakten_p003_l016"/>Anscheinend ist Aie Zeichnung aus häuslicher Verwahrung entwendet
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l017"/>worden.
+        <lb facs="#berlin-verwaltungsakten_p003_l018"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloss-
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l019"/>museum, Berlin 0 2, Schloßfreiheit 1) cder an Herrn Dr. Groeper in
+        <lb facs="#berlin-verwaltungsakten_p003_l020"/>Frankfurt-Oder, Gubenerstrasse 36.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l021"/>R. Schmidt,
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#berlin-verwaltungsakten_p003_l022"/>Vorsitzender.
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

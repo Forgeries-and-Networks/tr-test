@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="karlsruhe-gla" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Karlsruhe, Generallandesarchiv</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="2">2 Seiten</measure>
+        <measure unit="words" quantity="425">425 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Karlsruhe</settlement>
+            <repository>Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe</repository>
+            <idno type="signatur">441-3 Nr. 890</idno>
+            <idno type="dateiname">Karlsruhe_Generallandesarchiv_Diebstahlanzeigen.pdf</idno>
+          </msIdentifier>
+          <physDesc>
+            <objectDesc>
+              <p>Signatur und Permalink stehen im Fuß jeder Seite.</p>
+            </objectDesc>
+          </physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="karlsruhe-gla_p001" n="1" ulx="0" uly="0" lrx="2405" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/karlsruhe-gla/p001.jpg" mimeType="image/jpeg" width="1132px" height="1600px"/>
+      <zone xml:id="karlsruhe-gla_p001_l001" type="line" ulx="715" uly="591" lrx="1710" lry="620" cert="0.88"/>
+      <zone xml:id="karlsruhe-gla_p001_l002" type="line" ulx="448" uly="774" lrx="1776" lry="808" cert="0.93"/>
+      <zone xml:id="karlsruhe-gla_p001_l003" type="line" ulx="823" uly="831" lrx="1286" lry="863" cert="0.77"/>
+      <zone xml:id="karlsruhe-gla_p001_l004" type="line" ulx="1180" uly="938" lrx="1798" lry="973" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p001_l005" type="line" ulx="955" uly="1051" lrx="1330" lry="1082" cert="0.92"/>
+      <zone xml:id="karlsruhe-gla_p001_l006" type="line" ulx="511" uly="1156" lrx="1955" lry="1193" cert="0.92"/>
+      <zone xml:id="karlsruhe-gla_p001_l007" type="line" ulx="445" uly="1212" lrx="1991" lry="1247" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l008" type="line" ulx="448" uly="1266" lrx="1620" lry="1308" cert="0.88"/>
+      <zone xml:id="karlsruhe-gla_p001_l009" type="line" ulx="450" uly="1322" lrx="1328" lry="1361" cert="0.88"/>
+      <zone xml:id="karlsruhe-gla_p001_l010" type="line" ulx="514" uly="1367" lrx="1867" lry="1417" cert="0.87"/>
+      <zone xml:id="karlsruhe-gla_p001_l011" type="line" ulx="512" uly="1434" lrx="2019" lry="1470" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l012" type="line" ulx="448" uly="1487" lrx="1975" lry="1525" cert="0.93"/>
+      <zone xml:id="karlsruhe-gla_p001_l013" type="line" ulx="448" uly="1545" lrx="1933" lry="1582" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l014" type="line" ulx="449" uly="1600" lrx="1910" lry="1638" cert="0.91"/>
+      <zone xml:id="karlsruhe-gla_p001_l015" type="line" ulx="449" uly="1661" lrx="596" lry="1689" cert="0.66"/>
+      <zone xml:id="karlsruhe-gla_p001_l016" type="line" ulx="514" uly="1711" lrx="1912" lry="1744" cert="0.82"/>
+      <zone xml:id="karlsruhe-gla_p001_l017" type="line" ulx="446" uly="1766" lrx="1909" lry="1804" cert="0.87"/>
+      <zone xml:id="karlsruhe-gla_p001_l018" type="line" ulx="450" uly="1825" lrx="819" lry="1856" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l019" type="line" ulx="512" uly="1877" lrx="1976" lry="1911" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l020" type="line" ulx="448" uly="1931" lrx="1934" lry="1968" cert="0.88"/>
+      <zone xml:id="karlsruhe-gla_p001_l021" type="line" ulx="451" uly="1985" lrx="1956" lry="2024" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p001_l022" type="line" ulx="451" uly="2042" lrx="1912" lry="2076" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l023" type="line" ulx="449" uly="2097" lrx="1818" lry="2134" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p001_l024" type="line" ulx="514" uly="2154" lrx="1957" lry="2190" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l025" type="line" ulx="450" uly="2213" lrx="929" lry="2246" cert="0.96"/>
+      <zone xml:id="karlsruhe-gla_p001_l026" type="line" ulx="516" uly="2251" lrx="2001" lry="2300" cert="0.90"/>
+      <zone xml:id="karlsruhe-gla_p001_l027" type="line" ulx="516" uly="2317" lrx="1928" lry="2358" cert="0.83"/>
+      <zone xml:id="karlsruhe-gla_p001_l028" type="line" ulx="515" uly="2377" lrx="1929" lry="2412" cert="0.93"/>
+      <zone xml:id="karlsruhe-gla_p001_l029" type="line" ulx="517" uly="2435" lrx="732" lry="2461" cert="0.92"/>
+      <zone xml:id="karlsruhe-gla_p001_l030" type="line" ulx="1560" uly="2489" lrx="1751" lry="2522" cert="0.00"/>
+      <zone xml:id="karlsruhe-gla_p001_l031" type="line" ulx="1562" uly="2542" lrx="1864" lry="2570" cert="0.96"/>
+      <zone xml:id="karlsruhe-gla_p001_l032" type="line" ulx="139" uly="3086" lrx="1872" lry="3117" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p001_l033" type="line" ulx="140" uly="3134" lrx="1599" lry="3165" cert="0.90"/>
+    </surface>
+    <surface xml:id="karlsruhe-gla_p002" n="2" ulx="0" uly="0" lrx="2405" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/karlsruhe-gla/p002.jpg" mimeType="image/jpeg" width="1132px" height="1600px"/>
+      <zone xml:id="karlsruhe-gla_p002_l001" type="line" ulx="597" uly="518" lrx="1767" lry="559" cert="0.42"/>
+      <zone xml:id="karlsruhe-gla_p002_l002" type="line" ulx="795" uly="593" lrx="1391" lry="621" cert="0.90"/>
+      <zone xml:id="karlsruhe-gla_p002_l003" type="line" ulx="779" uly="680" lrx="1431" lry="720" cert="0.24"/>
+      <zone xml:id="karlsruhe-gla_p002_l004" type="line" ulx="398" uly="755" lrx="1747" lry="792" cert="0.92"/>
+      <zone xml:id="karlsruhe-gla_p002_l005" type="line" ulx="773" uly="830" lrx="1503" lry="866" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p002_l006" type="line" ulx="1086" uly="902" lrx="1680" lry="937" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p002_l007" type="line" ulx="684" uly="993" lrx="1326" lry="1034" cert="0.10"/>
+      <zone xml:id="karlsruhe-gla_p002_l008" type="line" ulx="467" uly="1122" lrx="1884" lry="1158" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p002_l009" type="line" ulx="403" uly="1195" lrx="1905" lry="1235" cert="0.91"/>
+      <zone xml:id="karlsruhe-gla_p002_l010" type="line" ulx="401" uly="1270" lrx="1883" lry="1311" cert="0.85"/>
+      <zone xml:id="karlsruhe-gla_p002_l011" type="line" ulx="402" uly="1351" lrx="933" lry="1379" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p002_l012" type="line" ulx="491" uly="1415" lrx="1901" lry="1457" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p002_l013" type="line" ulx="559" uly="1494" lrx="1413" lry="1529" cert="0.89"/>
+      <zone xml:id="karlsruhe-gla_p002_l014" type="line" ulx="494" uly="1563" lrx="1842" lry="1603" cert="0.87"/>
+      <zone xml:id="karlsruhe-gla_p002_l015" type="line" ulx="560" uly="1637" lrx="1909" lry="1677" cert="0.89"/>
+      <zone xml:id="karlsruhe-gla_p002_l016" type="line" ulx="556" uly="1719" lrx="772" lry="1754" cert="0.00"/>
+      <zone xml:id="karlsruhe-gla_p002_l017" type="line" ulx="516" uly="1778" lrx="1884" lry="1824" cert="0.84"/>
+      <zone xml:id="karlsruhe-gla_p002_l018" type="line" ulx="561" uly="1861" lrx="1416" lry="1899" cert="0.70"/>
+      <zone xml:id="karlsruhe-gla_p002_l019" type="line" ulx="469" uly="1931" lrx="1867" lry="1967" cert="0.88"/>
+      <zone xml:id="karlsruhe-gla_p002_l020" type="line" ulx="407" uly="2003" lrx="1843" lry="2043" cert="0.92"/>
+      <zone xml:id="karlsruhe-gla_p002_l021" type="line" ulx="408" uly="2078" lrx="1957" lry="2120" cert="0.95"/>
+      <zone xml:id="karlsruhe-gla_p002_l022" type="line" ulx="409" uly="2161" lrx="620" lry="2196" cert="0.96"/>
+      <zone xml:id="karlsruhe-gla_p002_l023" type="line" ulx="474" uly="2223" lrx="1936" lry="2266" cert="0.96"/>
+      <zone xml:id="karlsruhe-gla_p002_l024" type="line" ulx="408" uly="2298" lrx="1915" lry="2340" cert="0.81"/>
+      <zone xml:id="karlsruhe-gla_p002_l025" type="line" ulx="409" uly="2372" lrx="1848" lry="2416" cert="0.86"/>
+      <zone xml:id="karlsruhe-gla_p002_l026" type="line" ulx="411" uly="2451" lrx="888" lry="2491" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p002_l027" type="line" ulx="1451" uly="2523" lrx="1553" lry="2557" cert="0.96"/>
+      <zone xml:id="karlsruhe-gla_p002_l028" type="line" ulx="1387" uly="2599" lrx="1686" lry="2625" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p002_l029" type="line" ulx="139" uly="3086" lrx="1873" lry="3117" cert="0.94"/>
+      <zone xml:id="karlsruhe-gla_p002_l030" type="line" ulx="140" uly="3134" lrx="1599" lry="3165" cert="0.90"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#karlsruhe-gla_p001_l001"/>Internationaler Verband von Museumsbeanten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#karlsruhe-gla_p001_l002"/>Geschäftsstelle: Schlossmuseum,Berlin C 2, Schlossfreiheit 1
+        <lb facs="#karlsruhe-gla_p001_l003"/><unclear cert="0.39">Feornsprecher:</unclear> 52 5401
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#karlsruhe-gla_p001_l004"/>Berlin C 2, den <date when="1944-05-12">12. Mai 1944</date>
+        <lb facs="#karlsruhe-gla_p001_l005"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#karlsruhe-gla_p001_l006"/>kus den Beständen der Kunsthandlung Weinmüller, München 2, sind -
+        <lb facs="#karlsruhe-gla_p001_l007"/>wahrscheinlich im Jahre 1937 - folgende beiden Werke entwendet worden:
+        <lb facs="#karlsruhe-gla_p001_l008"/>1) Die Odyssee (Aldus und Asulanus, Venedig 1524)”und
+        <lb facs="#karlsruhe-gla_p001_l009"/>2) Die Ilias (Paris, <unclear cert="0.44">Aädr.</unclear> Turnebus 1554)
+      </ab>
+      <ab type="ocr" n="4.2">
+        <lb facs="#karlsruhe-gla_p001_l010"/>beide Werke mit wertvollen Binbänden lyoneser Art. Format 4 <unclear cert="0.45">2</unclear>
+      </ab>
+      <ab type="ocr" n="4.3">
+        <lb facs="#karlsruhe-gla_p001_l011"/>Die Plattenstempel bedecken den ganzen Einband mit Bandwerk-Ornament
+        <lb facs="#karlsruhe-gla_p001_l012"/>und Arabesken-Motiven (Vergoldung). Ein ähnlicher Odyssee-Einband ist
+        <lb facs="#karlsruhe-gla_p001_l013"/>abgebildet bei Stockbauer "Abbildungen von Mustereinbänden" Leipzig
+        <lb facs="#karlsruhe-gla_p001_l014"/>1881, Tafel 9 und bei Loubier — "der Bucheinband" II, Leipzig 1926
+        <lb facs="#karlsruhe-gla_p001_l015"/><unclear cert="0.36">Ss.</unclear> 223.
+      </ab>
+      <ab type="ocr" n="4.4">
+        <lb facs="#karlsruhe-gla_p001_l016"/>Vom Ilias-Einband ist eine ähnliche <unclear cert="0.00">Ausführung</unclear> nachzuweisen bei
+        <lb facs="#karlsruhe-gla_p001_l017"/>Adolph Schmidt "Bucheinbände in der <unclear cert="0.31">Landesbibliothek</unclear> in Darmstadt"
+        <lb facs="#karlsruhe-gla_p001_l018"/>Tafel 31 Abb. 44.
+      </ab>
+      <ab type="ocr" n="4.5">
+        <lb facs="#karlsruhe-gla_p001_l019"/>Die Bände sind aus braunem Kalbsleder, haben gepunzten Goläschnitt
+        <lb facs="#karlsruhe-gla_p001_l020"/>und grünes <unclear cert="0.43">Kapitelband.</unclear> Zu den Verzierungen der Rückenfelder wurden
+        <lb facs="#karlsruhe-gla_p001_l021"/>Stempel mit einem Blümchen und zwei Rosetten verwendet. Das Blünchen
+        <lb facs="#karlsruhe-gla_p001_l022"/>ist auf dem einen Einband auf den Kopf gestellt. Der Ilias-Einband
+        <lb facs="#karlsruhe-gla_p001_l023"/>hatte die Eintragung des Besitzers Henricus Siberus Jena 1579.
+      </ab>
+      <ab type="ocr" n="4.6">
+        <lb facs="#karlsruhe-gla_p001_l024"/>Es wird angenommen, dass die Einbände an Kunsthändler und Sammler
+        <lb facs="#karlsruhe-gla_p001_l025"/>angeboten worden sind.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#karlsruhe-gla_p001_l026"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloss-
+        <lb facs="#karlsruhe-gla_p001_l027"/>museum,Berlin <unclear cert="0.48">0</unclear> 2, Schlossfreiheit 1) <unclear cert="0.48">eder</unclear> an Adolph Weinmüller,
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#karlsruhe-gla_p001_l028"/>Münchener Kunstversteigerungshaus, München, Theresienstrasse 29,
+        <lb facs="#karlsruhe-gla_p001_l029"/>Mittelbau.
+        <lb facs="#karlsruhe-gla_p001_l030"/><unclear cert="0.00">RTSairE,</unclear>
+        <lb facs="#karlsruhe-gla_p001_l031"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#karlsruhe-gla_p001_l032"/>Generallandesarchiv Karlsruhe 441-3 Nr. 890, Bild 89 / Permalink: http://www.landesarchiv-bw.de/plink/?f=4-1977558-89
+        <lb facs="#karlsruhe-gla_p001_l033"/>Rechtehinweis: Weiterverwendung möglich (https://rightsstatements.org/page/UND/1.0/?language=de)
+      </ab>
+      <pb n="2" facs="#karlsruhe-gla_p002" xml:id="karlsruhe-gla_pb002" cert="0.81"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#karlsruhe-gla_p002_l001"/><unclear cert="0.15">INT</unclear> <unclear cert="0.23">DNA</unclear> <unclear cert="0.27">MIO</unclear> <unclear cert="0.11">NASE</unclear> RR VERBAND voN
+        <lb facs="#karlsruhe-gla_p002_l002"/>MUSEUMSBEAMTEN
+        <lb facs="#karlsruhe-gla_p002_l003"/><unclear cert="0.00">(Nnlere.ern</unclear> <unclear cert="0.47">vw</unclear> <unclear cert="0.00">erribien</unclear> der)
+        <lb facs="#karlsruhe-gla_p002_l004"/>Geschäftsstelle: Schlossmuseum, Berlin C 2, Schlossfreiheit 1
+        <lb facs="#karlsruhe-gla_p002_l005"/>Fernsprecher: 52 5401 und 52 4939
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#karlsruhe-gla_p002_l006"/>Berlin, den <date when="1943-02-15">15.Februar 1943</date>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#karlsruhe-gla_p002_l007"/><unclear cert="0.00">RÖMER</unclear> <unclear cert="0.00">EN</unclear> <unclear cert="0.10">NT</unclear> <unclear cert="0.15">oT</unclear> <unclear cert="0.50">la</unclear> <unclear cert="0.11">a</unclear> <unclear cert="0.13">2</unclear> <unclear cert="0.00">URR</unclear> <unclear cert="0.00">raken</unclear> <unclear cert="0.09">Br</unclear> <unclear cert="0.06">&gt;02</unclear> <unclear cert="0.12">RL</unclear> <unclear cert="0.03">rn</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#karlsruhe-gla_p002_l008"/>Jn Aer Zeit zwischen 12. Januar und 5. Februar 194% sind aus der
+        <lb facs="#karlsruhe-gla_p002_l009"/>Galerie an der Wagmüllerstraße, Jnhaber: Jakob Scheidwimmer, vormals
+        <lb facs="#karlsruhe-gla_p002_l010"/>Hugo Helbing, München 22, Wagmüllerstr.15 <unclear cert="0.42">und</unclear> Liebigstr.21 folgende
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#karlsruhe-gla_p002_l011"/>Blätter entwendet worden
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#karlsruhe-gla_p002_l012"/>1) Aquarell von Theodor Alt "Das Schloss in Ansbach" bez.Th.Alt,
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#karlsruhe-gla_p002_l013"/>16 : 20 em graß, Ankaufswert RM 160,—;
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#karlsruhe-gla_p002_l014"/>2) Aquarell Eduard Hildebrand 1818-1868 "Südliche Küstenland-
+        <lb facs="#karlsruhe-gla_p002_l015"/>schaft mit einigen Figürchen", 12 : 17,2 cm groß, Ankaufswert
+        <lb facs="#karlsruhe-gla_p002_l016"/><unclear cert="0.00">RM.150,=;</unclear>
+      </ab>
+      <ab type="ocr" n="7.3">
+        <lb facs="#karlsruhe-gla_p002_l017"/>3) Zeichnung Friedrich Kaiser <unclear cert="0.37">"Schlachtengetümmel"</unclear> (1814-1883)
+        <lb facs="#karlsruhe-gla_p002_l018"/>10:16,5 cm <unclear cert="0.04">gr&amp;öß,</unclear> Ankaufswert RM 140,--.
+      </ab>
+      <ab type="ocr" n="7.4">
+        <lb facs="#karlsruhe-gla_p002_l019"/>Die drei Blatt haben sich in grauen <unclear cert="0.22">Passepartwuts</unclear> befunden, von
+        <lb facs="#karlsruhe-gla_p002_l020"/>denen sie abgelöst wurden. Wie ersichtlich, hat sich ein Teil des
+        <lb facs="#karlsruhe-gla_p002_l021"/>grauen Kartons abgeschält und ist auf der Rückseite der Blätter haften
+        <lb facs="#karlsruhe-gla_p002_l022"/>geblieben.
+      </ab>
+      <ab type="ocr" n="7.5">
+        <lb facs="#karlsruhe-gla_p002_l023"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloß-
+        <lb facs="#karlsruhe-gla_p002_l024"/>museum Berlin 0 2, Schleßfreiheit 1) <unclear cert="0.10">?eder</unclear> an die Galerie an der <unclear cert="0.32">Wag-</unclear>
+        <lb facs="#karlsruhe-gla_p002_l025"/><unclear cert="0.45">müllerstraßa,</unclear> München 22, Wagmüllerstr.15 und Liebigstr.21 (Fern-
+        <lb facs="#karlsruhe-gla_p002_l026"/>sprecher: 2 04 21/22).
+      </ab>
+      <ab type="ocr" n="7.6">
+        <lb facs="#karlsruhe-gla_p002_l027"/>Klar,
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#karlsruhe-gla_p002_l028"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#karlsruhe-gla_p002_l029"/>Generallandesarchiv Karlsruhe 441-3 Nr. 890, Bild 88 / Permalink: http://www.landesarchiv-bw.de/plink/?f=4-1977558-88
+        <lb facs="#karlsruhe-gla_p002_l030"/>Rechtehinweis: Weiterverwendung möglich (https://rightsstatements.org/page/UND/1.0/?language=de)
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,458 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="sigmaringen-landesarchiv" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Sigmaringen, Landesarchiv</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="6">6 Seiten</measure>
+        <measure unit="words" quantity="774">774 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Sigmaringen</settlement>
+            <repository>Landesarchiv Baden-Württemberg, Staatsarchiv Sigmaringen</repository>
+            <idno type="dateiname">Landesarchiv Sigmaringen_Diebstahlanzeigen.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="sigmaringen-landesarchiv_p001" n="1" ulx="0" uly="0" lrx="2343" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/sigmaringen-landesarchiv/p001.jpg" mimeType="image/jpeg" width="1103px" height="1600px"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l001" type="line" ulx="1173" uly="483" lrx="1889" lry="521" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l002" type="line" ulx="819" uly="884" lrx="988" lry="925" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l003" type="line" ulx="600" uly="1014" lrx="1749" lry="1083" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l004" type="line" ulx="1016" uly="1214" lrx="1338" lry="1295" cert="0.59"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l005" type="line" ulx="567" uly="1342" lrx="1781" lry="1441" cert="0.86"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l006" type="line" ulx="581" uly="1529" lrx="1892" lry="1576" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l007" type="line" ulx="461" uly="1600" lrx="1892" lry="1645" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l008" type="line" ulx="461" uly="1670" lrx="1892" lry="1715" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l009" type="line" ulx="460" uly="1769" lrx="1893" lry="1829" cert="0.89"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l010" type="line" ulx="1092" uly="1849" lrx="1266" lry="1898" cert="0.97"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l011" type="line" ulx="462" uly="1922" lrx="883" lry="1958" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l012" type="line" ulx="582" uly="1989" lrx="1895" lry="2039" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l013" type="line" ulx="462" uly="2060" lrx="1895" lry="2109" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l014" type="line" ulx="462" uly="2130" lrx="1895" lry="2180" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l015" type="line" ulx="462" uly="2200" lrx="1901" lry="2249" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l016" type="line" ulx="461" uly="2271" lrx="1895" lry="2316" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l017" type="line" ulx="465" uly="2341" lrx="1897" lry="2392" cert="0.82"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l018" type="line" ulx="465" uly="2417" lrx="789" lry="2458" cert="0.64"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l019" type="line" ulx="582" uly="2481" lrx="1896" lry="2531" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l020" type="line" ulx="464" uly="2552" lrx="1898" lry="2599" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l021" type="line" ulx="463" uly="2623" lrx="1899" lry="2664" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l022" type="line" ulx="463" uly="2693" lrx="1901" lry="2743" cert="0.92"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l023" type="line" ulx="464" uly="2763" lrx="1898" lry="2805" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p001_l024" type="line" ulx="463" uly="2833" lrx="1899" lry="2885" cert="0.96"/>
+    </surface>
+    <surface xml:id="sigmaringen-landesarchiv_p002" n="2" ulx="0" uly="0" lrx="2310" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/sigmaringen-landesarchiv/p002.jpg" mimeType="image/jpeg" width="1087px" height="1600px"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l001" type="line" ulx="475" uly="487" lrx="1883" lry="533" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l002" type="line" ulx="475" uly="555" lrx="1883" lry="602" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l003" type="line" ulx="475" uly="624" lrx="1885" lry="667" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l004" type="line" ulx="476" uly="695" lrx="1238" lry="731" cert="0.80"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l005" type="line" ulx="595" uly="762" lrx="1883" lry="811" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l006" type="line" ulx="476" uly="831" lrx="1884" lry="877" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l007" type="line" ulx="475" uly="901" lrx="1885" lry="948" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l008" type="line" ulx="477" uly="969" lrx="1885" lry="1015" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l009" type="line" ulx="477" uly="1039" lrx="1885" lry="1085" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l010" type="line" ulx="476" uly="1107" lrx="1788" lry="1154" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l011" type="line" ulx="570" uly="1178" lrx="1333" lry="1223" cert="0.82"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l012" type="line" ulx="1085" uly="1324" lrx="1886" lry="1379" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l013" type="line" ulx="1266" uly="1407" lrx="1730" lry="1440" cert="0.79"/>
+      <zone xml:id="sigmaringen-landesarchiv_p002_l014" type="line" ulx="1172" uly="1460" lrx="1826" lry="1496" cert="0.92"/>
+    </surface>
+    <surface xml:id="sigmaringen-landesarchiv_p003" n="3" ulx="0" uly="0" lrx="2310" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/sigmaringen-landesarchiv/p003.jpg" mimeType="image/jpeg" width="1087px" height="1600px"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l001" type="line" ulx="1155" uly="457" lrx="1862" lry="498" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l002" type="line" ulx="804" uly="749" lrx="971" lry="789" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l003" type="line" ulx="586" uly="866" lrx="1721" lry="936" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l004" type="line" ulx="447" uly="1061" lrx="1862" lry="1157" cert="0.76"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l005" type="line" ulx="991" uly="1190" lrx="1323" lry="1271" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l006" type="line" ulx="569" uly="1340" lrx="1863" lry="1395" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l007" type="line" ulx="448" uly="1414" lrx="1865" lry="1462" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l008" type="line" ulx="448" uly="1483" lrx="1863" lry="1530" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l009" type="line" ulx="449" uly="1552" lrx="1863" lry="1599" cert="0.89"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l010" type="line" ulx="447" uly="1617" lrx="1863" lry="1672" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l011" type="line" ulx="451" uly="1692" lrx="892" lry="1726" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l012" type="line" ulx="1060" uly="1769" lrx="1862" lry="1823" cert="0.92"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l013" type="line" ulx="1241" uly="1851" lrx="1707" lry="1884" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l014" type="line" ulx="1147" uly="1905" lrx="1802" lry="1938" cert="0.91"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l015" type="line" ulx="450" uly="2094" lrx="741" lry="2123" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l016" type="line" ulx="894" uly="2171" lrx="1419" lry="2214" cert="0.77"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l017" type="line" ulx="449" uly="2271" lrx="1863" lry="2308" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l018" type="line" ulx="527" uly="2320" lrx="1863" lry="2353" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l019" type="line" ulx="527" uly="2372" lrx="1246" lry="2406" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l020" type="line" ulx="448" uly="2429" lrx="1865" lry="2464" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l021" type="line" ulx="447" uly="2489" lrx="1865" lry="2525" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l022" type="line" ulx="526" uly="2541" lrx="895" lry="2576" cert="0.91"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l023" type="line" ulx="448" uly="2598" lrx="1866" lry="2635" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l024" type="line" ulx="527" uly="2649" lrx="1058" lry="2682" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l025" type="line" ulx="449" uly="2698" lrx="1865" lry="2742" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l026" type="line" ulx="526" uly="2758" lrx="1378" lry="2793" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p003_l027" type="line" ulx="1414" uly="2807" lrx="1787" lry="2841" cert="0.93"/>
+    </surface>
+    <surface xml:id="sigmaringen-landesarchiv_p004" n="4" ulx="0" uly="0" lrx="2355" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/sigmaringen-landesarchiv/p004.jpg" mimeType="image/jpeg" width="1108px" height="1600px"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l001" type="line" ulx="1144" uly="435" lrx="1882" lry="475" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l002" type="line" ulx="817" uly="853" lrx="989" lry="893" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l003" type="line" ulx="588" uly="969" lrx="1751" lry="1041" cert="0.90"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l004" type="line" ulx="503" uly="1164" lrx="1845" lry="1265" cert="0.85"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l005" type="line" ulx="906" uly="1277" lrx="1439" lry="1321" cert="0.74"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l006" type="line" ulx="579" uly="1386" lrx="1895" lry="1433" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l007" type="line" ulx="456" uly="1456" lrx="1896" lry="1503" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l008" type="line" ulx="455" uly="1532" lrx="780" lry="1573" cert="0.97"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l009" type="line" ulx="1086" uly="1599" lrx="1894" lry="1655" cert="0.90"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l010" type="line" ulx="1258" uly="1681" lrx="1715" lry="1712" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l011" type="line" ulx="1158" uly="1729" lrx="1815" lry="1766" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l012" type="line" ulx="1412" uly="2190" lrx="1893" lry="2224" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l013" type="line" ulx="581" uly="2258" lrx="1900" lry="2298" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l014" type="line" ulx="458" uly="2319" lrx="1899" lry="2357" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l015" type="line" ulx="459" uly="2381" lrx="1900" lry="2419" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l016" type="line" ulx="458" uly="2442" lrx="1899" lry="2479" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l017" type="line" ulx="460" uly="2502" lrx="1903" lry="2543" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l018" type="line" ulx="459" uly="2562" lrx="1902" lry="2603" cert="0.83"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l019" type="line" ulx="460" uly="2624" lrx="1904" lry="2666" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p004_l020" type="line" ulx="1445" uly="2683" lrx="1821" lry="2711" cert="0.93"/>
+    </surface>
+    <surface xml:id="sigmaringen-landesarchiv_p005" n="5" ulx="0" uly="0" lrx="2371" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/sigmaringen-landesarchiv/p005.jpg" mimeType="image/jpeg" width="1116px" height="1600px"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l001" type="line" ulx="1252" uly="458" lrx="1898" lry="502" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l002" type="line" ulx="824" uly="693" lrx="993" lry="735" cert="0.97"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l003" type="line" ulx="604" uly="812" lrx="1762" lry="886" cert="0.92"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l004" type="line" ulx="463" uly="1071" lrx="1902" lry="1170" cert="0.91"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l005" type="line" ulx="654" uly="1192" lrx="1716" lry="1276" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l006" type="line" ulx="572" uly="1379" lrx="1905" lry="1437" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l007" type="line" ulx="465" uly="1441" lrx="1905" lry="1510" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l008" type="line" ulx="465" uly="1526" lrx="1905" lry="1591" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l009" type="line" ulx="468" uly="1619" lrx="1904" lry="1668" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l010" type="line" ulx="466" uly="1700" lrx="1906" lry="1747" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l011" type="line" ulx="465" uly="1781" lrx="1904" lry="1828" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l012" type="line" ulx="467" uly="1861" lrx="1907" lry="1918" cert="0.68"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l013" type="line" ulx="466" uly="1936" lrx="1906" lry="1991" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l014" type="line" ulx="468" uly="2021" lrx="1582" lry="2070" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l015" type="line" ulx="589" uly="2101" lrx="1906" lry="2150" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l016" type="line" ulx="466" uly="2180" lrx="1908" lry="2230" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l017" type="line" ulx="468" uly="2261" lrx="1908" lry="2312" cert="0.92"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l018" type="line" ulx="470" uly="2342" lrx="1907" lry="2393" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l019" type="line" ulx="468" uly="2421" lrx="1907" lry="2470" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l020" type="line" ulx="469" uly="2507" lrx="709" lry="2543" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l021" type="line" ulx="1448" uly="2616" lrx="1701" lry="2650" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p005_l022" type="line" ulx="1239" uly="2683" lrx="1909" lry="2730" cert="0.91"/>
+    </surface>
+    <surface xml:id="sigmaringen-landesarchiv_p006" n="6" ulx="0" uly="0" lrx="2306" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/sigmaringen-landesarchiv/p006.jpg" mimeType="image/jpeg" width="1086px" height="1600px"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l001" type="line" ulx="952" uly="379" lrx="1864" lry="422" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l002" type="line" ulx="949" uly="441" lrx="1865" lry="475" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l003" type="line" ulx="481" uly="569" lrx="1828" lry="620" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l004" type="line" ulx="868" uly="870" lrx="1449" lry="938" cert="0.92"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l005" type="line" ulx="625" uly="999" lrx="1808" lry="1053" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l006" type="line" ulx="504" uly="1063" lrx="1808" lry="1109" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l007" type="line" ulx="504" uly="1122" lrx="1810" lry="1168" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l008" type="line" ulx="503" uly="1182" lrx="1811" lry="1230" cert="0.97"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l009" type="line" ulx="504" uly="1242" lrx="1809" lry="1287" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l010" type="line" ulx="505" uly="1301" lrx="1811" lry="1348" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l011" type="line" ulx="505" uly="1362" lrx="1291" lry="1408" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l012" type="line" ulx="625" uly="1421" lrx="1810" lry="1466" cert="0.95"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l013" type="line" ulx="506" uly="1479" lrx="1811" lry="1526" cert="0.93"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l014" type="line" ulx="506" uly="1540" lrx="1810" lry="1580" cert="0.94"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l015" type="line" ulx="506" uly="1599" lrx="1811" lry="1647" cert="0.96"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l016" type="line" ulx="1448" uly="1718" lrx="1813" lry="1754" cert="0.91"/>
+      <zone xml:id="sigmaringen-landesarchiv_p006_l017" type="line" ulx="1510" uly="1779" lrx="1749" lry="1807" cert="0.97"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#sigmaringen-landesarchiv_p001" xml:id="sigmaringen-landesarchiv_pb001" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l001"/>HAMBURG, <date when="1911-10-12">12. Oktober 1911.</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l002"/>An die
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l003"/>Mitglieder des Museen-Verbandes.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l004"/>Diebstahl
+        <lb facs="#sigmaringen-landesarchiv_p001_l005"/>im Kunstgewerbemuseum zu Köln.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l006"/>Gestern, bald nach 11 Uhr vormittags, ist, wie ich bei
+        <lb facs="#sigmaringen-landesarchiv_p001_l007"/>kurzem Aufenthalt in Köln erfuhr, im Kunstgewerbemuseum
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l008"/>daselbst durch einen Besucher eines der länglich-rechteckigen
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l009"/>Grubenschmeizplättchen vom Antependium aus St. Ursula
+        <lb facs="#sigmaringen-landesarchiv_p001_l010"/>in Köln
+        <lb facs="#sigmaringen-landesarchiv_p001_l011"/>entwendet worden.
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#sigmaringen-landesarchiv_p001_l012"/>Das gestohlene, 125 zu 41 mm große Plättchen ist eines
+        <lb facs="#sigmaringen-landesarchiv_p001_l013"/>der 16 großen Rechteckplatten auf dem äußeren Rahmen des
+        <lb facs="#sigmaringen-landesarchiv_p001_l014"/>Antependiums, und zwar dasjenige zunächst der linken Ecke
+        <lb facs="#sigmaringen-landesarchiv_p001_l015"/>der unteren Einfassung; seine Ornamente sind erkennbar auf
+        <lb facs="#sigmaringen-landesarchiv_p001_l016"/>der verkleinerten Abbildung in Otto v. Falkes und Heinrich
+        <lb facs="#sigmaringen-landesarchiv_p001_l017"/>Fraubergers Deutsche Schmelzarbeiten des <unclear cert="0.23">Mittelalters,</unclear> 1904,
+        <lb facs="#sigmaringen-landesarchiv_p001_l018"/><unclear cert="0.23">ADB.</unclear> 13, 8.89:
+      </ab>
+      <ab type="ocr" n="7.3">
+        <lb facs="#sigmaringen-landesarchiv_p001_l019"/>Seine Vergoldung und Schmelzpolitur ist in unberührtem
+        <lb facs="#sigmaringen-landesarchiv_p001_l020"/>Glanze erhalten. Die Ornamente gehören dem Formenkreis
+        <lb facs="#sigmaringen-landesarchiv_p001_l021"/>der breiten romanischen Ranke an. Das Schmelzwerk ist nur
+        <lb facs="#sigmaringen-landesarchiv_p001_l022"/>in reinem Grubenverfahren gearbeitet. Die Abstufung der
+        <lb facs="#sigmaringen-landesarchiv_p001_l023"/>Schmelzfarben von dunkelblau zu hellblau und weiß oder von
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#sigmaringen-landesarchiv_p001_l024"/>dunkelgrün zu hellgrün und gelb ist überall mit der größten
+      </ab>
+      <pb n="2" facs="#sigmaringen-landesarchiv_p002" xml:id="sigmaringen-landesarchiv_pb002" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#sigmaringen-landesarchiv_p002_l001"/>Geschicklichkeit gehandhabt; ihre farbige Erscheinung ver-
+        <lb facs="#sigmaringen-landesarchiv_p002_l002"/>anschaulichen farbige Abbildungen anderer Werke desselben
+        <lb facs="#sigmaringen-landesarchiv_p002_l003"/>Meisters Fridericus von St. Pantaleon auf den Tafeln II, IV,
+        <lb facs="#sigmaringen-landesarchiv_p002_l004"/><unclear cert="0.18">VIII</unclear> usw. des erwähnten Werkes.
+      </ab>
+      <ab type="ocr" n="1.2">
+        <lb facs="#sigmaringen-landesarchiv_p002_l005"/>Die Mitglieder des Verbandes werden gebeten, im Handel
+        <lb facs="#sigmaringen-landesarchiv_p002_l006"/>ihres Gebietes nach jenem Plättchen Umschau zu halten und
+        <lb facs="#sigmaringen-landesarchiv_p002_l007"/>je nach der Sachlage das Nötige zu tun, um den Dieb ver-
+        <lb facs="#sigmaringen-landesarchiv_p002_l008"/>haften zu lassen und dem Kölner Museum zu dem gestohlenen
+        <lb facs="#sigmaringen-landesarchiv_p002_l009"/>Gut zu verhelfen. Mitteilungen in dieser Sache sind zu richten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#sigmaringen-landesarchiv_p002_l010"/>an Direktor Dr. M. Creutz, Kunstgewerbemuseum in Köln.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#sigmaringen-landesarchiv_p002_l011"/><unclear cert="0.36">‘Diese</unclear> Mitteilung ist nicht sekret.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#sigmaringen-landesarchiv_p002_l012"/>JUSTUS BRINCKMANN Dr.
+        <lb facs="#sigmaringen-landesarchiv_p002_l013"/>Briefadresse: Hamburg 5.
+        <lb facs="#sigmaringen-landesarchiv_p002_l014"/>Telegrammadresse: Kaki Hamburg.
+      </ab>
+      <pb n="3" facs="#sigmaringen-landesarchiv_p003" xml:id="sigmaringen-landesarchiv_pb003" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l001"/>HAMBURG, <date when="1911-10-29">29. Oktober 1911.</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l002"/>An die
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l003"/>Mitglieder des Museen-Verbandes.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l004"/><unclear cert="0.00">Diebstahl</unclear> eines Dolches im Kgl. Zeughaus
+        <lb facs="#sigmaringen-landesarchiv_p003_l005"/>zu Berlin.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l006"/>Nachdem Herr Dr. von Ubisch nunmehr in den Ruhe-
+        <lb facs="#sigmaringen-landesarchiv_p003_l007"/>stand getreten, ist Herr Dr. Otto Kümmel mit der Leitung
+        <lb facs="#sigmaringen-landesarchiv_p003_l008"/>des Kgl. Zeughauses beauftragt worden. Ich erhalte heute von
+        <lb facs="#sigmaringen-landesarchiv_p003_l009"/>ihm die Anzeige, <unclear cert="0.21">daß</unclear> der unten näher beschriebene Dolch am
+        <lb facs="#sigmaringen-landesarchiv_p003_l010"/>27. ds. Mts. aus dem Zeughaus gestohlen worden ist. Ich bitte
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l011"/>Umschau zu halten.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l012"/>JUSTUS BRINCKMANN Dr.
+        <lb facs="#sigmaringen-landesarchiv_p003_l013"/>Briefadresse: Hamburg 5.
+        <lb facs="#sigmaringen-landesarchiv_p003_l014"/>Telegrammadresse: Kaki Hamburg.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l015"/>Inv.-Nr. 07. 896.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l016"/>Orientalischer Dolch.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#sigmaringen-landesarchiv_p003_l017"/>Klinge: angelförmig spitz zulaufend. Jederseits zwei Nuten, welche sich
+        <lb facs="#sigmaringen-landesarchiv_p003_l018"/>decken. Auf der Vorderseite zwei undeutliche, eingeschlagene Marken
+        <lb facs="#sigmaringen-landesarchiv_p003_l019"/>sowie zwei goldtauschierte Inschriften.
+      </ab>
+      <ab type="ocr" n="10.2">
+        <lb facs="#sigmaringen-landesarchiv_p003_l020"/>Griff: Elfenbein mit ausgeschnittener Handlage, glatt, ovaler Durchschnitt.
+      </ab>
+      <ab type="ocr" n="10.3">
+        <lb facs="#sigmaringen-landesarchiv_p003_l021"/>Scheide: schwarz, Leder gepreßt. Silberkappe und Schuh, nielliert auf ge-
+        <lb facs="#sigmaringen-landesarchiv_p003_l022"/>punzter Strichelung.
+      </ab>
+      <ab type="ocr" n="10.4">
+        <lb facs="#sigmaringen-landesarchiv_p003_l023"/>Länge der Klinge: 29,5 cm; Scheide lang: 30 cm; Gesamtlänge: 41,5 cm;
+        <lb facs="#sigmaringen-landesarchiv_p003_l024"/>Gewicht des Dolches: 385 g.
+      </ab>
+      <ab type="ocr" n="10.5">
+        <lb facs="#sigmaringen-landesarchiv_p003_l025"/>Inschrift in moderner russischer, sehr unorthographischer Schrift; in Über-
+        <lb facs="#sigmaringen-landesarchiv_p003_l026"/>setzung: „Stirb Bösewicht von meiner Hand“.
+      </ab>
+      <ab type="ocr" n="10.6">
+        <lb facs="#sigmaringen-landesarchiv_p003_l027"/>Kaukasus, 19. Jahrh.
+      </ab>
+      <pb n="4" facs="#sigmaringen-landesarchiv_p004" xml:id="sigmaringen-landesarchiv_pb004" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l001"/>HAMBURG, <date when="1911-11-17">17. November 1911</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l002"/>An die
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l003"/>Mitglieder des Museen -Verbandes
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l004"/>Veruntreuung des Gemäldes von Böcklin
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l005"/>„Pan im <unclear cert="0.33">Kinderreigen“</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l006"/>Unser Mitglied, Herr Osthaus in Hagen, bittet mich die
+        <lb facs="#sigmaringen-landesarchiv_p004_l007"/>unten abgedruckte Mitteilung an die Mitglieder des Verbandes
+        <lb facs="#sigmaringen-landesarchiv_p004_l008"/>weiterzugeben.
+      </ab>
+      <ab type="ocr" n="6.2">
+        <lb facs="#sigmaringen-landesarchiv_p004_l009"/>JUSTUS BRINCKMANN Dr.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l010"/>Briefadresse: Hamburg 5
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l011"/>Telegrammadresse: Kaki Hamburg.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#sigmaringen-landesarchiv_p004_l012"/>Hagen i. W., <date when="1911-11-16">16. Nov. 1911</date>
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#sigmaringen-landesarchiv_p004_l013"/>Die inzwischen aufgelöste Kunsthandlung Berliner Galerie Franke &amp; Co.
+        <lb facs="#sigmaringen-landesarchiv_p004_l014"/>(früher Berlin, Unter den Linden 10) hat das Gemälde „Pan im Kinderreigen“
+        <lb facs="#sigmaringen-landesarchiv_p004_l015"/>von Arnold Böcklin, abgebildet am Schluß des vierten Bandes des Böcklin-
+        <lb facs="#sigmaringen-landesarchiv_p004_l016"/>Werkes, veruntreut. Der Verbleib des Bildes ist unbekannt. Kollegen, denen
+        <lb facs="#sigmaringen-landesarchiv_p004_l017"/>es angeboten werden sollte, oder die über seinen Verbleib etwas erfahren,
+        <lb facs="#sigmaringen-landesarchiv_p004_l018"/>werden gebeten, Herrn Justizrat Paul Jonas, Berlin <unclear cert="0.32">W.</unclear> <unclear cert="0.32">9,</unclear> Schellingstraße 4,
+        <lb facs="#sigmaringen-landesarchiv_p004_l019"/>telegraphisch davon Mitteilung zu machen. Alle Unkosten werden erstattet.
+      </ab>
+      <ab type="ocr" n="9.3">
+        <lb facs="#sigmaringen-landesarchiv_p004_l020"/>Karl Ernst Osthaus.
+      </ab>
+      <pb n="5" facs="#sigmaringen-landesarchiv_p005" xml:id="sigmaringen-landesarchiv_pb005" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l001"/>HAMBURG, <date when="1912-03-23">23. März 1912.</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l002"/>An die
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l003"/>Mitglieder des Museen -Verbandes.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l004"/>Diebstahl von Gegenständen des Kaiser-
+        <lb facs="#sigmaringen-landesarchiv_p005_l005"/>Friedrich-Museums zu Berlin.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l006"/>Soeben erhalte ich von Herrn Koetschau folgendes
+        <lb facs="#sigmaringen-landesarchiv_p005_l007"/>Telegramm zur sofortigen Weitergabe an die Mitglieder des
+        <lb facs="#sigmaringen-landesarchiv_p005_l008"/>Verbandes: „Auf Stadtbahn freiwilligem Hilfsarbeiter des Kaiser-
+        <lb facs="#sigmaringen-landesarchiv_p005_l009"/>Friedrich-Museums drei kleine Gegenstände gestohlen, die nach
+        <lb facs="#sigmaringen-landesarchiv_p005_l010"/>der Technischen Hochschule zum Photographieren gebracht
+        <lb facs="#sigmaringen-landesarchiv_p005_l011"/>werden sollten; es sind die in Voeges Katalog verzeichneten
+        <lb facs="#sigmaringen-landesarchiv_p005_l012"/>Nummern 385 Buchsbaum-Putto von <unclear cert="0.16">Leonbard</unclear> Kenn, <unclear cert="0.06">752</unclear>
+        <lb facs="#sigmaringen-landesarchiv_p005_l013"/>silbervergoldete Plakette Flußgott und nicht verzeichnete kleine
+        <lb facs="#sigmaringen-landesarchiv_p005_l014"/>Eisenbüste von Potsch (?), Großfürst Nicolaus“.
+      </ab>
+      <ab type="ocr" n="5.2">
+        <lb facs="#sigmaringen-landesarchiv_p005_l015"/>Da mir der gemeinte Katalog der „Deutschen Bild-
+        <lb facs="#sigmaringen-landesarchiv_p005_l016"/>werke usw.“, 1910 (Beschreibung der Bildwerke der christ-
+        <lb facs="#sigmaringen-landesarchiv_p005_l017"/>lichen Epoche, Bd. IV) nicht zur Hand ist, kann ich weitere
+        <lb facs="#sigmaringen-landesarchiv_p005_l018"/>Erläuterungen nicht hinzufügen; der Putto ist, soviel ich mich
+        <lb facs="#sigmaringen-landesarchiv_p005_l019"/>erinnere, auf der Basis mit dem Monogramm aus L und K
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l020"/>bezeichnet.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l021"/>In Vertretung
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#sigmaringen-landesarchiv_p005_l022"/>RICHARD STETTINER.
+      </ab>
+      <pb n="6" facs="#sigmaringen-landesarchiv_p006" xml:id="sigmaringen-landesarchiv_pb006" cert="0.94"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#sigmaringen-landesarchiv_p006_l001"/>HAMBURG 5, den <date when="1932-11-30">30. November 1932.</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#sigmaringen-landesarchiv_p006_l002"/>Museum für Kunst und Gewerbe, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#sigmaringen-landesarchiv_p006_l003"/>Internationaler Verband von Museumsbeamten.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#sigmaringen-landesarchiv_p006_l004"/>Diebstahlsanzeige.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#sigmaringen-landesarchiv_p006_l005"/>In der Nacht vom 28. zum 29. Oktober d. J. ist aus
+        <lb facs="#sigmaringen-landesarchiv_p006_l006"/>der Pfarrkirche in Much (Sieg-Kreis) das unten abgebildete
+        <lb facs="#sigmaringen-landesarchiv_p006_l007"/>Sandstein-Hochrelief mit Darstellung des Abendmahles
+        <lb facs="#sigmaringen-landesarchiv_p006_l008"/>gestohlen worden. Das Relief befand sich über der Tür
+        <lb facs="#sigmaringen-landesarchiv_p006_l009"/>eines Sakrament-Häuschens, das abgebildet ist in „Kunst-
+        <lb facs="#sigmaringen-landesarchiv_p006_l010"/>denkmäler der Rheinprovinz“, 5. Bd., 4. Teil, S. 139, Fig. 86
+        <lb facs="#sigmaringen-landesarchiv_p006_l011"/>(Länge: 38—-40 cm, Höhe: 16 cm).
+      </ab>
+      <ab type="ocr" n="6.2">
+        <lb facs="#sigmaringen-landesarchiv_p006_l012"/>Zweckdienliche Mitteilung erbeten an den Provin-
+        <lb facs="#sigmaringen-landesarchiv_p006_l013"/>zialkonservator der Rheinprovinz (Bonn, Bachstraße 35)
+        <lb facs="#sigmaringen-landesarchiv_p006_l014"/>oder an die Geschäftsstelle des Museenverbandes, Ham-
+        <lb facs="#sigmaringen-landesarchiv_p006_l015"/>burg 5, Steinthorplatz, Museum für Kunst und Gewerbe.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#sigmaringen-landesarchiv_p006_l016"/>Dr. K. Hüseler,
+        <lb facs="#sigmaringen-landesarchiv_p006_l017"/>Schriftführer.
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

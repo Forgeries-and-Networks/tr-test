@@ -1,0 +1,529 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hamburg-mkg-schmidt" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Hamburg, MKG – Nachlass Robert Schmidt</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="10">10 Seiten</measure>
+        <measure unit="words" quantity="513">513 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Hamburg</settlement>
+            <repository>Museum für Kunst und Gewerbe Hamburg</repository>
+            <collection>Nachlass Robert Schmidt (MKG 6)</collection>
+            <idno type="dateiname">MKG_Nachlass Robert Schmidt_MKG6 Kopie.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="hamburg-mkg-schmidt_p001" n="1" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p001.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l001" type="line" ulx="196" uly="1181" lrx="259" lry="1219" cert="0.20"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l002" type="line" ulx="1769" uly="999" lrx="1790" lry="1013" cert="0.17"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l003" type="line" ulx="1025" uly="1002" lrx="1790" lry="1064" cert="0.47"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l004" type="line" ulx="460" uly="1028" lrx="1068" lry="1094" cert="0.37"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l005" type="line" ulx="2023" uly="1134" lrx="2045" lry="1148" cert="0.51"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l006" type="line" ulx="1725" uly="1128" lrx="2169" lry="1184" cert="0.63"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l007" type="line" ulx="1481" uly="1152" lrx="1698" lry="1196" cert="0.41"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l008" type="line" ulx="1484" uly="1228" lrx="2193" lry="1291" cert="0.69"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l009" type="line" ulx="1828" uly="1321" lrx="2228" lry="1364" cert="0.78"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l010" type="line" ulx="1775" uly="1340" lrx="1871" lry="1371" cert="0.29"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l011" type="line" ulx="934" uly="1163" lrx="1520" lry="1211" cert="0.68"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l012" type="line" ulx="457" uly="1262" lrx="1454" lry="1325" cert="0.80"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l013" type="line" ulx="455" uly="1364" lrx="1100" lry="1414" cert="0.49"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l014" type="line" ulx="842" uly="1439" lrx="1634" lry="1503" cert="0.59"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l015" type="line" ulx="1103" uly="1340" lrx="1786" lry="1395" cert="0.75"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l016" type="line" ulx="1632" uly="1419" lrx="2202" lry="1471" cert="0.70"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l017" type="line" ulx="723" uly="1466" lrx="816" lry="1499" cert="0.91"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l018" type="line" ulx="449" uly="1471" lrx="715" lry="1509" cert="0.79"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l019" type="line" ulx="1080" uly="1542" lrx="1611" lry="1580" cert="0.42"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l020" type="line" ulx="593" uly="1552" lrx="1056" lry="1593" cert="0.89"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l021" type="line" ulx="396" uly="1616" lrx="2295" lry="1694" cert="0.72"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l022" type="line" ulx="626" uly="1660" lrx="1472" lry="1711" cert="0.21"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l023" type="line" ulx="925" uly="1693" lrx="2303" lry="1758" cert="0.47"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l024" type="line" ulx="2221" uly="1804" lrx="2298" lry="1826" cert="0.38"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l025" type="line" ulx="461" uly="1731" lrx="985" lry="1769" cert="0.51"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l026" type="line" ulx="1694" uly="1802" lrx="2291" lry="1848" cert="0.78"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l027" type="line" ulx="903" uly="1815" lrx="1447" lry="1858" cert="0.19"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l028" type="line" ulx="716" uly="1831" lrx="789" lry="1851" cert="0.00"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l029" type="line" ulx="710" uly="1825" lrx="955" lry="1857" cert="0.70"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l030" type="line" ulx="1500" uly="1811" lrx="1545" lry="1828" cert="0.43"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l031" type="line" ulx="1538" uly="1811" lrx="1671" lry="1843" cert="0.19"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l032" type="line" ulx="1428" uly="1812" lrx="1665" lry="1850" cert="0.37"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l033" type="line" ulx="1675" uly="1894" lrx="2353" lry="1924" cert="0.25"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l034" type="line" ulx="1673" uly="1901" lrx="2408" lry="1944" cert="0.80"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l035" type="line" ulx="786" uly="1907" lrx="1649" lry="1951" cert="0.81"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l036" type="line" ulx="483" uly="2008" lrx="1261" lry="2057" cert="0.68"/>
+      <zone xml:id="hamburg-mkg-schmidt_p001_l037" type="line" ulx="911" uly="2147" lrx="1946" lry="2194" cert="0.59"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p002" n="2" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p002.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l001" type="line" ulx="0" uly="0" lrx="696" lry="59" cert="0.31"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l002" type="line" ulx="884" uly="3" lrx="2434" lry="107" cert="0.26"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l003" type="line" ulx="881" uly="17" lrx="2484" lry="124" cert="0.24"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l004" type="line" ulx="2367" uly="115" lrx="2537" lry="156" cert="0.01"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l005" type="line" ulx="2400" uly="145" lrx="2459" lry="162" cert="0.11"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l006" type="line" ulx="1631" uly="137" lrx="2386" lry="214" cert="0.61"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l007" type="line" ulx="1669" uly="227" lrx="2550" lry="340" cert="0.54"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l008" type="line" ulx="173" uly="95" lrx="842" lry="164" cert="0.84"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l009" type="line" ulx="1037" uly="182" lrx="1592" lry="240" cert="0.69"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l010" type="line" ulx="1278" uly="292" lrx="1639" lry="362" cert="0.63"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l011" type="line" ulx="637" uly="216" lrx="991" lry="254" cert="0.90"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l012" type="line" ulx="0" uly="215" lrx="641" lry="307" cert="0.56"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l013" type="line" ulx="0" uly="315" lrx="1210" lry="450" cert="0.39"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l014" type="line" ulx="20" uly="385" lrx="2550" lry="601" cert="0.55"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l015" type="line" ulx="1791" uly="447" lrx="1831" lry="479" cert="0.23"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l016" type="line" ulx="569" uly="485" lrx="941" lry="564" cert="0.27"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l017" type="line" ulx="2096" uly="524" lrx="2550" lry="600" cert="0.37"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l018" type="line" ulx="616" uly="567" lrx="2025" lry="703" cert="0.65"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l019" type="line" ulx="48" uly="658" lrx="581" lry="738" cert="0.60"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l020" type="line" ulx="394" uly="765" lrx="1170" lry="844" cert="0.29"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l021" type="line" ulx="65" uly="818" lrx="362" lry="879" cert="0.15"/>
+      <zone xml:id="hamburg-mkg-schmidt_p002_l022" type="line" ulx="1812" uly="890" lrx="2251" lry="969" cert="0.00"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p003" n="3" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p003.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l001" type="line" ulx="234" uly="1173" lrx="282" lry="1201" cert="0.52"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l002" type="line" ulx="1019" uly="479" lrx="1239" lry="505" cert="0.96"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l003" type="line" ulx="551" uly="655" lrx="986" lry="683" cert="0.10"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l004" type="line" ulx="498" uly="699" lrx="1866" lry="734" cert="0.88"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l005" type="line" ulx="496" uly="755" lrx="1752" lry="791" cert="0.94"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l006" type="line" ulx="494" uly="809" lrx="851" lry="836" cert="0.96"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l007" type="line" ulx="855" uly="868" lrx="1440" lry="906" cert="0.90"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l008" type="line" ulx="489" uly="920" lrx="1647" lry="962" cert="0.91"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l009" type="line" ulx="647" uly="976" lrx="1621" lry="1019" cert="0.93"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l010" type="line" ulx="487" uly="1031" lrx="1839" lry="1069" cert="0.96"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l011" type="line" ulx="486" uly="1085" lrx="1808" lry="1132" cert="0.95"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l012" type="line" ulx="466" uly="1131" lrx="1911" lry="1186" cert="0.90"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l013" type="line" ulx="482" uly="1197" lrx="1933" lry="1246" cert="0.82"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l014" type="line" ulx="476" uly="1250" lrx="1788" lry="1297" cert="0.92"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l015" type="line" ulx="473" uly="1304" lrx="1857" lry="1350" cert="0.94"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l016" type="line" ulx="465" uly="1358" lrx="1859" lry="1407" cert="0.91"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l017" type="line" ulx="1483" uly="1432" lrx="1957" lry="1461" cert="0.93"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l018" type="line" ulx="1656" uly="984" lrx="1886" lry="1011" cert="0.91"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l019" type="line" ulx="463" uly="1417" lrx="1451" lry="1463" cert="0.94"/>
+      <zone xml:id="hamburg-mkg-schmidt_p003_l020" type="line" ulx="454" uly="1464" lrx="1882" lry="1519" cert="0.90"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p004" n="4" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p004.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p004_l001" type="line" ulx="340" uly="2615" lrx="2027" lry="2694" cert="0.96"/>
+      <zone xml:id="hamburg-mkg-schmidt_p004_l002" type="line" ulx="827" uly="2719" lrx="880" lry="2754" cert="0.51"/>
+      <zone xml:id="hamburg-mkg-schmidt_p004_l003" type="line" ulx="312" uly="2736" lrx="1302" lry="2859" cert="0.65"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p005" n="5" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p005.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p005_l001" type="line" ulx="44" uly="1494" lrx="58" lry="1560" cert="0.15"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p006" n="6" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p006.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p006_l001" type="line" ulx="1743" uly="2033" lrx="1769" lry="2534" cert="0.14"/>
+      <zone xml:id="hamburg-mkg-schmidt_p006_l002" type="line" ulx="1728" uly="2058" lrx="1750" lry="2346" cert="0.11"/>
+      <zone xml:id="hamburg-mkg-schmidt_p006_l003" type="line" ulx="1736" uly="1955" lrx="1746" lry="2046" cert="0.20"/>
+      <zone xml:id="hamburg-mkg-schmidt_p006_l004" type="line" ulx="1270" uly="1955" lrx="1299" lry="2012" cert="0.34"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p007" n="7" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p007.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l001" type="line" ulx="93" uly="1006" lrx="121" lry="1147" cert="0.01"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l002" type="line" ulx="99" uly="981" lrx="127" lry="1012" cert="0.00"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l003" type="line" ulx="608" uly="2233" lrx="830" lry="2253" cert="0.53"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l004" type="line" ulx="561" uly="2253" lrx="772" lry="2280" cert="0.00"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l005" type="line" ulx="545" uly="2285" lrx="797" lry="2315" cert="0.00"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l006" type="line" ulx="986" uly="2241" lrx="999" lry="2251" cert="0.62"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l007" type="line" ulx="968" uly="2312" lrx="1024" lry="2319" cert="0.00"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l008" type="line" ulx="1520" uly="2256" lrx="1694" lry="2270" cert="0.14"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l009" type="line" ulx="1541" uly="2258" lrx="1785" lry="2297" cert="0.27"/>
+      <zone xml:id="hamburg-mkg-schmidt_p007_l010" type="line" ulx="1574" uly="2311" lrx="1784" lry="2328" cert="0.13"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p008" n="8" ulx="0" uly="0" lrx="3400" lry="2550">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p008.jpg" mimeType="image/jpeg" width="1600px" height="1200px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l001" type="line" ulx="366" uly="725" lrx="371" lry="741" cert="0.67"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l002" type="line" ulx="173" uly="895" lrx="2673" lry="1046" cert="0.40"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l003" type="line" ulx="630" uly="1104" lrx="2753" lry="1151" cert="0.50"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l004" type="line" ulx="579" uly="1101" lrx="1683" lry="1186" cert="0.29"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l005" type="line" ulx="1550" uly="1178" lrx="2926" lry="1218" cert="0.27"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l006" type="line" ulx="249" uly="623" lrx="1427" lry="723" cert="0.08"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l007" type="line" ulx="383" uly="1838" lrx="810" lry="1873" cert="0.11"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l008" type="line" ulx="338" uly="1870" lrx="547" lry="1882" cert="0.32"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l009" type="line" ulx="1209" uly="1607" lrx="1212" lry="1619" cert="0.09"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l010" type="line" ulx="752" uly="1639" lrx="2002" lry="1675" cert="0.47"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l011" type="line" ulx="1199" uly="1678" lrx="2002" lry="1764" cert="0.38"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l012" type="line" ulx="960" uly="1770" lrx="2006" lry="1807" cert="0.19"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l013" type="line" ulx="954" uly="1818" lrx="1142" lry="1839" cert="0.24"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l014" type="line" ulx="847" uly="1824" lrx="1156" lry="1858" cert="0.00"/>
+      <zone xml:id="hamburg-mkg-schmidt_p008_l015" type="line" ulx="848" uly="1893" lrx="1158" lry="1919" cert="0.49"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p009" n="9" ulx="0" uly="0" lrx="3400" lry="2550">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p009.jpg" mimeType="image/jpeg" width="1600px" height="1200px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l001" type="line" ulx="720" uly="206" lrx="1108" lry="249" cert="0.25"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l002" type="line" ulx="714" uly="225" lrx="1224" lry="269" cert="0.25"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l003" type="line" ulx="1029" uly="265" lrx="1266" lry="291" cert="0.35"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l004" type="line" ulx="1093" uly="286" lrx="1261" lry="298" cert="0.22"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l005" type="line" ulx="524" uly="212" lrx="706" lry="240" cert="0.26"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l006" type="line" ulx="577" uly="240" lrx="579" lry="242" cert="0.23"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l007" type="line" ulx="1143" uly="264" lrx="1153" lry="276" cert="0.22"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l008" type="line" ulx="1087" uly="279" lrx="1148" lry="299" cert="0.38"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l009" type="line" ulx="1094" uly="297" lrx="1154" lry="318" cert="0.23"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l010" type="line" ulx="2130" uly="2162" lrx="2153" lry="2185" cert="0.20"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l011" type="line" ulx="2015" uly="2180" lrx="2188" lry="2203" cert="0.22"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l012" type="line" ulx="1620" uly="2150" lrx="2005" lry="2204" cert="0.15"/>
+      <zone xml:id="hamburg-mkg-schmidt_p009_l013" type="line" ulx="1628" uly="2198" lrx="2263" lry="2242" cert="0.12"/>
+    </surface>
+    <surface xml:id="hamburg-mkg-schmidt_p010" n="10" ulx="0" uly="0" lrx="3400" lry="2550">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-mkg-schmidt/p010.jpg" mimeType="image/jpeg" width="1600px" height="1200px"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l001" type="line" ulx="917" uly="389" lrx="1199" lry="427" cert="0.76"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l002" type="line" ulx="1206" uly="399" lrx="1665" lry="421" cert="0.20"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l003" type="line" ulx="915" uly="412" lrx="1687" lry="452" cert="0.47"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l004" type="line" ulx="873" uly="454" lrx="1686" lry="522" cert="0.90"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l005" type="line" ulx="835" uly="550" lrx="1067" lry="594" cert="0.97"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l006" type="line" ulx="834" uly="644" lrx="1098" lry="691" cert="0.26"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l007" type="line" ulx="830" uly="735" lrx="1019" lry="781" cert="0.12"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l008" type="line" ulx="824" uly="814" lrx="2950" lry="953" cert="0.37"/>
+      <zone xml:id="hamburg-mkg-schmidt_p010_l009" type="line" ulx="1125" uly="935" lrx="2362" lry="1081" cert="0.08"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#hamburg-mkg-schmidt_p001" xml:id="hamburg-mkg-schmidt_pb001" cert="0.58"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l001"/><unclear cert="0.20">ER</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l002"/><unclear cert="0.17">Fa}</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l003"/><unclear cert="0.38">TOHONS</unclear> AUS DEN <unclear cert="0.49">HUSEUN</unclear> <unclear cert="0.01">voN_</unclear> <unclear cert="0.48">BURGOS</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l004"/><unclear cert="0.01">DIRBSTAHL</unclear> DES SI <unclear cert="0.12">LOS-DIPTTO</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l005"/>cs
+        <lb facs="#hamburg-mkg-schmidt_p001_l006"/>sosenannete 3 silos-
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l007"/>urgos <unclear cert="0.23">Uns</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l008"/>lange, 9 <unclear cert="0.32">am.</unclear> <unclear cert="0.26">yreite</unclear> und 8 0m.
+        <lb facs="#hamburg-mkg-schmidt_p001_l009"/>ie das 10. Jahr-
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l010"/><unclear cert="0.29">Kae</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l011"/>974 ist im <unclear cert="0.29">Husews</unclear> von Bur
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l012"/>Diptychon gestohlen worden. Dieser 45 um.
+        <lb facs="#hamburg-mkg-schmidt_p001_l013"/>dicke <unclear cert="0.47">Gegenstand</unclear> <unclear cert="0.00">stammh,</unclear> ma
+        <lb facs="#hamburg-mkg-schmidt_p001_l014"/>Zeit, wo in <unclear cert="0.25">Corüova</unclear> der <unclear cert="0.15">BKalif</unclear> <unclear cert="0.33">and</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l015"/>ch einer Inschrift, aus <unclear cert="0.23">oem</unclear> Y
+        <lb facs="#hamburg-mkg-schmidt_p001_l016"/><unclear cert="0.31">errahman</unclear> III herrschte,
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l017"/>iner
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l018"/>hunderts, ®
+        <lb facs="#hamburg-mkg-schmidt_p001_l019"/>aller <unclear cert="0.33">wokannten</unclear> <unclear cert="0.11">yuropa</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l020"/>Dies is der älteste
+        <lb facs="#hamburg-mkg-schmidt_p001_l021"/>und mar nimmt an, dess er zur <unclear cert="0.46">Anfbewahrung</unclear> von <unclear cert="0.34">Spielkuge</unclear> sin oder yon <unclear cert="0.36">Parfun-</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l022"/><unclear cert="0.36">ni</unclear> <unclear cert="0.30">A</unclear> <unclear cert="0.38">ui</unclear> <unclear cert="0.00">i</unclear> <unclear cert="0.00">“r</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l023"/><unclear cert="0.00">car</unclear> Torm ülente, Die heiden Te <unclear cert="0.32">eile,</unclear> <unclear cert="0.24">A</unclear> <unclear cert="0.26">a</unclear>
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l024"/><unclear cert="0.38">aa</unclear>
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l025"/><unclear cert="0.44">?laschen</unclear> von <unclear cert="0.18">Iinzelizer</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l026"/><unclear cert="0.41">Abteilungen</unclear> von gleicher
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l027"/><unclear cert="0.05">heiten</unclear> je <unclear cert="0.05">Pün?</unclear> <unclear cert="0.06">halblaug</unclear>
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l028"/><unclear cert="0.00">“in</unclear> <unclear cert="0.00">Eur</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l029"/>sind, <unclear cert="0.47">ent</unclear>
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l030"/><unclear cert="0.43">em</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l031"/><unclear cert="0.18">IPIn</unclear> <unclear cert="0.20">Pers}</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l032"/><unclear cert="0.15">sulför</unclear> 30
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l033"/><unclear cert="0.21">N</unclear> wi <unclear cert="0.00">f</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p001_l034"/>Schrein, Eine der Aussersten
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l035"/><unclear cert="0.43">eat</unclear> aufeinander schliessen - wle ein
+      </ab>
+      <ab type="ocr" n="23.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l036"/>äbteilung ist am <unclear cert="0.31">Rand</unclear> zerbrochen,
+      </ab>
+      <ab type="ocr" n="24.1">
+        <lb facs="#hamburg-mkg-schmidt_p001_l037"/><unclear cert="0.44">{mitttellung</unclear> den Internationalen <unclear cert="0.16">Museunsamt</unclear>
+      </ab>
+      <pb n="2" facs="#hamburg-mkg-schmidt_p002" xml:id="hamburg-mkg-schmidt_pb002" cert="0.45"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l001"/>undarts, <unclear cert="0.19">e3imez</unclear> <unclear cert="0.11">mut</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p002_l002"/><unclear cert="0.00">e</unclear> <unclear cert="0.34">3</unclear> <unclear cert="0.27">us</unclear> <unclear cert="0.35">a</unclear> <unclear cert="0.37">di</unclear> <unclear cert="0.42">RN</unclear> <unclear cert="0.21">a</unclear> <unclear cert="0.27">N</unclear> <unclear cert="0.12">N.</unclear> <unclear cert="0.11">a</unclear> <unclear cert="0.37">ee</unclear> <unclear cert="0.24">PT</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p002_l003"/><unclear cert="0.00">alter</unclear> wkannten suropsischen <unclear cert="0.00">IfenbalnNgzegrm</unclear> <unclear cert="0.02">N</unclear>
+      </ab>
+      <ab type="ocr" n="1.2">
+        <lb facs="#hamburg-mkg-schmidt_p002_l004"/><unclear cert="0.01">DapTiz</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p002_l005"/><unclear cert="0.11">Re</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l006"/><unclear cert="0.00">ntalruge®</unclear> in oder von:
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l007"/><unclear cert="0.07">weite,</unclear> die durch <unclear cert="0.28">Seharmie</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l008"/>Dies is der älteste
+        <lb facs="#hamburg-mkg-schmidt_p002_l009"/>mfbewahrung VOR
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l010"/>pie heiden
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l011"/>ass er zur
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l012"/><unclear cert="0.28">2</unclear> man nimmt an,
+        <lb facs="#hamburg-mkg-schmidt_p002_l013"/><unclear cert="0.00">Piaschen</unclear> von <unclear cert="0.24">Ingellser</unclear> <unclear cert="0.41">Form</unclear> <unclear cert="0.36">atente.</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l014"/>varbunden sind, fünf <unclear cert="0.44">haldbkugel</unclear> <unclear cert="0.04">zömige</unclear> <unclear cert="0.09">Abteilungen</unclear> von gleich
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l015"/><unclear cert="0.00">ri</unclear> <unclear cert="0.46">h</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l016"/><unclear cert="0.00">entyalten</unclear> ä
+        <lb facs="#hamburg-mkg-schmidt_p002_l017"/><unclear cert="0.00">zine</unclear> der <unclear cert="0.16">Buse</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l018"/>aufeinander schliassen = ia sin <unclear cert="0.06">Schrei</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l019"/>Geßase, die test
+        <lb facs="#hamburg-mkg-schmidt_p002_l020"/><unclear cert="0.00">at</unclear> an <unclear cert="0.00">an</unclear> <unclear cert="0.35">gerbrocheNs</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-mkg-schmidt_p002_l021"/><unclear cert="0.15">ihteilung</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p002_l022"/><unclear cert="0.00">suseunsamtes)</unclear>
+      </ab>
+      <pb n="3" facs="#hamburg-mkg-schmidt_p003" xml:id="hamburg-mkg-schmidt_pb003" cert="0.83"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l001"/>en
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l002"/>Abschrift!
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l003"/><unclear cert="0.05">DIR</unclear> <unclear cert="0.07">Dr</unclear> <unclear cert="0.08">var</unclear> <unclear cert="0.00">ar</unclear> <unclear cert="0.03">Dar</unclear> <unclear cert="0.14">ar</unclear> <unclear cert="0.05">Bar</unclear> <unclear cert="0.05">ur</unclear> <unclear cert="0.20">ar</unclear> <unclear cert="0.00">Br</unclear> <unclear cert="0.19">Er</unclear> <unclear cert="0.22">EL</unclear> <unclear cert="0.13">Er</unclear> <unclear cert="0.18">Er</unclear> <unclear cert="0.00">Er</unclear> <unclear cert="0.20">ze}</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l004"/>"Am 28, August d.J. wurden mittels Einbruchs aus dem Schluss
+        <lb facs="#hamburg-mkg-schmidt_p003_l005"/>des verstorbenen Grafen Johann Balffy in Bojnice in der
+        <lb facs="#hamburg-mkg-schmidt_p003_l006"/>Tschechoslowakei
+        <lb facs="#hamburg-mkg-schmidt_p003_l007"/>5 gotische Heiligenbilder,
+      </ab>
+      <ab type="ocr" n="6.2">
+        <lb facs="#hamburg-mkg-schmidt_p003_l008"/>welche über einem Altar befestigt waren, gestohlen,
+      </ab>
+      <ab type="ocr" n="6.3">
+        <lb facs="#hamburg-mkg-schmidt_p003_l009"/>4 Bilder sind je 1 m hoch und 0,50 m breit,
+        <lb facs="#hamburg-mkg-schmidt_p003_l010"/>1,20 hoch und 0,50 m breit, Alle Bilder sind in Öl auf Holz
+        <lb facs="#hamburg-mkg-schmidt_p003_l011"/>gemalt und haben keine Rahmen, Die Bilder sind oben spitz,
+        <lb facs="#hamburg-mkg-schmidt_p003_l012"/><unclear cert="0.47">Der</unclear> Hintergrund der Bilder ist in Gold gehalten, Auf 4 Bildern
+        <lb facs="#hamburg-mkg-schmidt_p003_l013"/>sind dargestellt die Heiligen "Heronimus", "Jakoh", <unclear cert="0.25">YJohann</unclear> der
+        <lb facs="#hamburg-mkg-schmidt_p003_l014"/>Täufer" und "Johann Eleomosynarius", Auf dem 5. Bilde ist
+        <lb facs="#hamburg-mkg-schmidt_p003_l015"/>"Madonna mit dem Jesuskind" dargestellt. Das Kind streichelt
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l016"/>mit der rechten Hand das Kinn der Mutter, Bie 5 Bilder haben
+        <lb facs="#hamburg-mkg-schmidt_p003_l017"/>Für die Herbeischaf-
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l018"/>ı Bild ist
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-mkg-schmidt_p003_l019"/>zusammen einen Wert von etwa RM 100 000,--,
+        <lb facs="#hamburg-mkg-schmidt_p003_l020"/>fung der Bilder ist eine Belohnung von RM <unclear cert="0.46">1000,--</unclear> ausgesetzt.
+      </ab>
+      <pb n="4" facs="#hamburg-mkg-schmidt_p004" xml:id="hamburg-mkg-schmidt_pb004" cert="0.81"/>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-mkg-schmidt_p004_l001"/>Reproduktion nach dem Original der
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p004_l002"/>1
+        <lb facs="#hamburg-mkg-schmidt_p004_l003"/>Zeichnung <unclear cert="0.15">mnÄder</unclear> T.
+      </ab>
+      <pb n="5" facs="#hamburg-mkg-schmidt_p005" xml:id="hamburg-mkg-schmidt_pb005" cert="0.15"/>
+      <ab type="ocr" n="111.1">
+        <lb facs="#hamburg-mkg-schmidt_p005_l001"/><unclear cert="0.30">u</unclear> <unclear cert="0.00">e</unclear>
+      </ab>
+      <pb n="6" facs="#hamburg-mkg-schmidt_p006" xml:id="hamburg-mkg-schmidt_pb006" cert="0.18"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p006_l001"/><unclear cert="0.21">rn;</unclear> <unclear cert="0.21">en</unclear> <unclear cert="0.00">Eee</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p006_l002"/><unclear cert="0.11">a</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-mkg-schmidt_p006_l003"/><unclear cert="0.20">Trier</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-mkg-schmidt_p006_l004"/><unclear cert="0.34">wen.</unclear>
+      </ab>
+      <pb n="7" facs="#hamburg-mkg-schmidt_p007" xml:id="hamburg-mkg-schmidt_pb007" cert="0.21"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-mkg-schmidt_p007_l001"/><unclear cert="0.01">7</unclear> <unclear cert="0.00">E</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p007_l002"/><unclear cert="0.00">a</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p007_l003"/>en <unclear cert="0.43">8</unclear> <unclear cert="0.41">1;</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p007_l004"/><unclear cert="0.00">Totale</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-mkg-schmidt_p007_l005"/><unclear cert="0.00">ion</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p007_l006"/>m
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-mkg-schmidt_p007_l007"/><unclear cert="0.00">wu</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-mkg-schmidt_p007_l008"/><unclear cert="0.08">h</unclear> <unclear cert="0.21">5</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p007_l009"/><unclear cert="0.44">nm</unclear> <unclear cert="0.38">er</unclear> <unclear cert="0.04">m</unclear> <unclear cert="0.24">em</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p007_l010"/><unclear cert="0.07">ae</unclear> <unclear cert="0.18">Ei</unclear>
+      </ab>
+      <pb n="8" facs="#hamburg-mkg-schmidt_p008" xml:id="hamburg-mkg-schmidt_pb008" cert="0.31"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p008_l001"/>/
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-mkg-schmidt_p008_l002"/><unclear cert="0.12">a</unclear> ss En
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-mkg-schmidt_p008_l003"/><unclear cert="0.40">8</unclear> a ; <unclear cert="0.18">9</unclear> {
+        <lb facs="#hamburg-mkg-schmidt_p008_l004"/><unclear cert="0.09">LAhalhı,</unclear> <unclear cert="0.25">Meole-</unclear> ;
+        <lb facs="#hamburg-mkg-schmidt_p008_l005"/><unclear cert="0.41">A,</unclear> <unclear cert="0.31">EM</unclear> <unclear cert="0.00">5</unclear> <unclear cert="0.38">iso</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p008_l006"/><unclear cert="0.25">HAFT,</unclear> <unclear cert="0.00">NVELETE</unclear> <unclear cert="0.00">utärt</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-mkg-schmidt_p008_l007"/><unclear cert="0.00">Tentaisl</unclear> <unclear cert="0.24">meh</unclear> <unclear cert="0.08">dosH</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l008"/>) <unclear cert="0.00">L.34</unclear> <unclear cert="0.30">154%</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-mkg-schmidt_p008_l009"/><unclear cert="0.09">ji</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l010"/><unclear cert="0.42">St</unclear> <unclear cert="0.19">„u</unclear> | <unclear cert="0.45">N</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l011"/>| <unclear cert="0.00">saioH</unclear> <unclear cert="0.23">25h</unclear> <unclear cert="0.46">HOLJIALDOTTSN</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l012"/><unclear cert="0.13">er</unclear> <unclear cert="0.18">3</unclear> <unclear cert="0.47">.8</unclear> <unclear cert="0.33">z53au</unclear> <unclear cert="0.03">ynuadales</unclear> <unclear cert="0.00">US</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l013"/><unclear cert="0.47">Ir®</unclear> <unclear cert="0.00">7</unclear> <unclear cert="0.32">au</unclear> <unclear cert="0.16">Y</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l014"/><unclear cert="0.00">nott3iuHoN1dg22</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p008_l015"/><unclear cert="0.39">nt</unclear> dare <unclear cert="0.38">S</unclear>
+      </ab>
+      <pb n="9" facs="#hamburg-mkg-schmidt_p009" xml:id="hamburg-mkg-schmidt_pb009" cert="0.22"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-mkg-schmidt_p009_l001"/><unclear cert="0.30">inner</unclear> <unclear cert="0.20">er</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l002"/><unclear cert="0.13">5</unclear> <unclear cert="0.05">pP)</unclear> <unclear cert="0.16">u</unclear> BI <unclear cert="0.31">ER...</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l003"/>N <unclear cert="0.41">PN</unclear> <unclear cert="0.13">Bas</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l004"/><unclear cert="0.00">r</unclear> <unclear cert="0.43">Li</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p009_l005"/><unclear cert="0.33">Wa</unclear> <unclear cert="0.33">ect</unclear> <unclear cert="0.12">Et</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l006"/><unclear cert="0.23">u</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-mkg-schmidt_p009_l007"/><unclear cert="0.22">N</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l008"/><unclear cert="0.38">Waren</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l009"/><unclear cert="0.23">mL</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-mkg-schmidt_p009_l010"/><unclear cert="0.20">jr</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p009_l011"/><unclear cert="0.20">EI</unclear> <unclear cert="0.24">ED</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-mkg-schmidt_p009_l012"/><unclear cert="0.14">„N</unclear> <unclear cert="0.04">MR</unclear> <unclear cert="0.00">h</unclear> <unclear cert="0.21">ae</unclear> <unclear cert="0.34">MN</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p009_l013"/><unclear cert="0.30">N</unclear> <unclear cert="0.00">TER</unclear> <unclear cert="0.00">AR</unclear> <unclear cert="0.08">7</unclear> <unclear cert="0.22">ma</unclear>
+      </ab>
+      <pb n="10" facs="#hamburg-mkg-schmidt_p010" xml:id="hamburg-mkg-schmidt_pb010" cert="0.51"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-mkg-schmidt_p010_l001"/>rheherpa-h
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-mkg-schmidt_p010_l002"/><unclear cert="0.22">ee</unclear> <unclear cert="0.17">Sy</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p010_l003"/><unclear cert="0.09">ia.</unclear> Landesmuseum
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-mkg-schmidt_p010_l004"/>Hannover - Asteilung für Kunst
+        <lb facs="#hamburg-mkg-schmidt_p010_l005"/>Platten Nr.
+        <lb facs="#hamburg-mkg-schmidt_p010_l006"/><unclear cert="0.26">130.5</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-mkg-schmidt_p010_l007"/><unclear cert="0.12">Bes</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-mkg-schmidt_p010_l008"/>Gegenstand <unclear cert="0.49">NA</unclear> <unclear cert="0.06">BANG</unclear> <unclear cert="0.38">u</unclear> <unclear cert="0.20">ua</unclear> <unclear cert="0.29">NL</unclear>
+        <lb facs="#hamburg-mkg-schmidt_p010_l009"/><unclear cert="0.00">Prickmurnene</unclear> <unclear cert="0.16">(deu)</unclear>
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="essen-stadtarchiv-folkwang" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Essen, Stadtarchiv (Museum Folkwang)</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="3">3 Seiten</measure>
+        <measure unit="words" quantity="427">427 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Essen</settlement>
+            <repository>Stadtarchiv Essen</repository>
+            <collection>Museum Folkwang</collection>
+            <idno type="dateiname">Essen_Stadtarchiv_Museum Folkwang_Diebstahlsanzeigen.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="essen-stadtarchiv-folkwang_p001" n="1" ulx="0" uly="0" lrx="2425" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/essen-stadtarchiv-folkwang/p001.jpg" mimeType="image/jpeg" width="1142px" height="1600px"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l001" type="line" ulx="278" uly="353" lrx="1974" lry="437" cert="0.68"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l002" type="line" ulx="277" uly="439" lrx="1888" lry="488" cert="0.22"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l003" type="line" ulx="769" uly="519" lrx="1434" lry="592" cert="0.81"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l004" type="line" ulx="273" uly="619" lrx="2007" lry="697" cert="0.93"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l005" type="line" ulx="266" uly="683" lrx="2197" lry="780" cert="0.71"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l006" type="line" ulx="1524" uly="775" lrx="2206" lry="835" cert="0.58"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l007" type="line" ulx="585" uly="854" lrx="1919" lry="937" cert="0.14"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l008" type="line" ulx="590" uly="942" lrx="1881" lry="983" cert="0.12"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l009" type="line" ulx="377" uly="1018" lrx="2123" lry="1098" cert="0.88"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l010" type="line" ulx="164" uly="1066" lrx="2079" lry="1164" cert="0.85"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l011" type="line" ulx="256" uly="1158" lrx="524" lry="1206" cert="0.64"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l012" type="line" ulx="262" uly="1252" lrx="1291" lry="1318" cert="0.84"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l013" type="line" ulx="338" uly="1315" lrx="403" lry="1378" cert="0.95"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l014" type="line" ulx="338" uly="1480" lrx="401" lry="1544" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l015" type="line" ulx="334" uly="1581" lrx="398" lry="1644" cert="0.19"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l016" type="line" ulx="328" uly="1881" lrx="393" lry="1945" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l017" type="line" ulx="327" uly="2048" lrx="421" lry="2114" cert="0.64"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l018" type="line" ulx="324" uly="2216" lrx="386" lry="2281" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l019" type="line" ulx="464" uly="1322" lrx="1635" lry="1394" cert="0.67"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l020" type="line" ulx="508" uly="1384" lrx="1416" lry="1465" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l021" type="line" ulx="465" uly="1491" lrx="1822" lry="1572" cert="0.91"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l022" type="line" ulx="462" uly="1590" lrx="2072" lry="1665" cert="0.67"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l023" type="line" ulx="452" uly="1662" lrx="2111" lry="1731" cert="0.83"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l024" type="line" ulx="452" uly="1728" lrx="2063" lry="1799" cert="0.84"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l025" type="line" ulx="451" uly="1791" lrx="1368" lry="1866" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l026" type="line" ulx="456" uly="1890" lrx="2072" lry="1965" cert="0.74"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l027" type="line" ulx="487" uly="1960" lrx="1991" lry="2037" cert="0.82"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l028" type="line" ulx="452" uly="2059" lrx="2071" lry="2135" cert="0.76"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l029" type="line" ulx="484" uly="2129" lrx="917" lry="2182" cert="0.93"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l030" type="line" ulx="452" uly="2228" lrx="1899" lry="2302" cert="0.85"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l031" type="line" ulx="481" uly="2294" lrx="2021" lry="2368" cert="0.88"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l032" type="line" ulx="477" uly="2360" lrx="752" lry="2412" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l033" type="line" ulx="237" uly="2458" lrx="2091" lry="2536" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l034" type="line" ulx="311" uly="2554" lrx="2009" lry="2646" cert="0.88"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l035" type="line" ulx="433" uly="2663" lrx="1978" lry="2737" cert="0.94"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l036" type="line" ulx="313" uly="2746" lrx="1977" lry="2819" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l037" type="line" ulx="309" uly="2813" lrx="1230" lry="2884" cert="0.89"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l038" type="line" ulx="1608" uly="2968" lrx="1799" lry="3037" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p001_l039" type="line" ulx="1609" uly="3036" lrx="2163" lry="3094" cert="0.96"/>
+    </surface>
+    <surface xml:id="essen-stadtarchiv-folkwang_p002" n="2" ulx="0" uly="0" lrx="2450" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/essen-stadtarchiv-folkwang/p002.jpg" mimeType="image/jpeg" width="1153px" height="1600px"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p002_l001" type="line" ulx="727" uly="3048" lrx="822" lry="3058" cert="0.30"/>
+    </surface>
+    <surface xml:id="essen-stadtarchiv-folkwang_p003" n="3" ulx="0" uly="0" lrx="2434" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/essen-stadtarchiv-folkwang/p003.jpg" mimeType="image/jpeg" width="1146px" height="1600px"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l001" type="line" ulx="613" uly="413" lrx="1907" lry="452" cert="0.93"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l002" type="line" ulx="678" uly="477" lrx="1905" lry="489" cert="0.39"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l003" type="line" ulx="928" uly="586" lrx="1377" lry="614" cert="0.27"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l004" type="line" ulx="264" uly="649" lrx="1991" lry="696" cert="0.87"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l005" type="line" ulx="751" uly="723" lrx="1354" lry="764" cert="0.95"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l006" type="line" ulx="1214" uly="865" lrx="2019" lry="911" cert="0.94"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l007" type="line" ulx="919" uly="1008" lrx="1409" lry="1053" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l008" type="line" ulx="340" uly="1133" lrx="2222" lry="1202" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l009" type="line" ulx="137" uly="1216" lrx="2268" lry="1296" cert="0.86"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l010" type="line" ulx="257" uly="1288" lrx="1784" lry="1340" cert="0.93"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l011" type="line" ulx="144" uly="1340" lrx="1403" lry="1411" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l012" type="line" ulx="341" uly="1419" lrx="2106" lry="1486" cert="0.87"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l013" type="line" ulx="337" uly="1502" lrx="2304" lry="1556" cert="0.94"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l014" type="line" ulx="254" uly="1566" lrx="2246" lry="1632" cert="0.87"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l015" type="line" ulx="254" uly="1650" lrx="2191" lry="1705" cert="0.94"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l016" type="line" ulx="253" uly="1726" lrx="2160" lry="1776" cert="0.94"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l017" type="line" ulx="253" uly="1800" lrx="443" lry="1837" cert="0.00"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l018" type="line" ulx="338" uly="1872" lrx="2163" lry="1919" cert="0.92"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l019" type="line" ulx="247" uly="1940" lrx="2157" lry="1987" cert="0.86"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l020" type="line" ulx="252" uly="2003" lrx="1355" lry="2055" cert="0.93"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l021" type="line" ulx="332" uly="2088" lrx="2246" lry="2136" cert="0.90"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l022" type="line" ulx="248" uly="2160" lrx="2190" lry="2207" cert="0.94"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l023" type="line" ulx="250" uly="2232" lrx="2219" lry="2276" cert="0.90"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l024" type="line" ulx="250" uly="2304" lrx="2160" lry="2352" cert="0.95"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l025" type="line" ulx="246" uly="2375" lrx="2036" lry="2425" cert="0.95"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l026" type="line" ulx="330" uly="2449" lrx="2219" lry="2495" cert="0.95"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l027" type="line" ulx="247" uly="2522" lrx="872" lry="2565" cert="0.96"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l028" type="line" ulx="332" uly="2594" lrx="2276" lry="2647" cert="0.83"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l029" type="line" ulx="331" uly="2666" lrx="2179" lry="2721" cert="0.91"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l030" type="line" ulx="330" uly="2741" lrx="2180" lry="2794" cert="0.93"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l031" type="line" ulx="330" uly="2813" lrx="611" lry="2849" cert="0.90"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l032" type="line" ulx="1695" uly="2893" lrx="1945" lry="2938" cert="0.55"/>
+      <zone xml:id="essen-stadtarchiv-folkwang_p003_l033" type="line" ulx="1698" uly="2963" lrx="2094" lry="3002" cert="0.96"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#essen-stadtarchiv-folkwang_p001" xml:id="essen-stadtarchiv-folkwang_pb001" cert="0.68"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l001"/><unclear cert="0.20">Internationaler</unclear> Verband von Museumsbeanmten
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l002"/><unclear cert="0.29">nn</unclear> <unclear cert="0.23">ne</unclear> nn <unclear cert="0.21">en</unclear> <unclear cert="0.21">nen</unclear> <unclear cert="0.11">tn</unclear> <unclear cert="0.27">un</unclear> <unclear cert="0.42">A</unclear> <unclear cert="0.24">ne</unclear> <unclear cert="0.19">m</unclear> <unclear cert="0.04">a</unclear> nn <unclear cert="0.28">(TR</unclear> <unclear cert="0.02">Teen</unclear> <unclear cert="0.17">am</unclear> <unclear cert="0.16">ra</unclear> <unclear cert="0.15">nl</unclear> <unclear cert="0.22">ten</unclear> <unclear cert="0.36">mn</unclear> <unclear cert="0.36">ann</unclear> <unclear cert="0.09">nn</unclear> <unclear cert="0.17">men</unclear> <unclear cert="0.32">mr</unclear> <unclear cert="0.26">rn</unclear> <unclear cert="0.37">am</unclear> <unclear cert="0.00">a</unclear> <unclear cert="0.35">m</unclear> <unclear cert="0.00">ie</unclear> <unclear cert="0.11">On</unclear> <unclear cert="0.00">nen</unclear> <unclear cert="0.06">Apr</unclear> <unclear cert="0.27">mn</unclear> <unclear cert="0.25">rn</unclear> <unclear cert="0.15">mn</unclear> <unclear cert="0.16">an</unclear> <unclear cert="0.22">nn</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l003"/>( Museenvarband )
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l004"/>Geschäftsstelle Schloßmuseum, Berlin 2
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l005"/>Fernsprecher: 52 5401 <unclear cert="0.00">Schleßfreiheit</unclear> 1,
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l006"/>den: 15. Jurr <unclear cert="0.15">1948</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l007"/><unclear cert="0.14">Dbrebstahlsenzeige</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l008"/><unclear cert="0.11">ee</unclear> <unclear cert="0.18">en</unclear> <unclear cert="0.14">Be</unclear> <unclear cert="0.31">eK</unclear> <unclear cert="0.13">EEG</unclear> <unclear cert="0.00">ERTERSEREE</unclear> <unclear cert="0.14">N</unclear> <unclear cert="0.00">ER</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l009"/>Aus Privatbesitz sind im <unclear cert="0.33">SOcmmer</unclear> 1943 in der
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l010"/>WNähe von Berlin folgende Kunstwerke entwendst
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l011"/>werden:
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l012"/>6 Bilder von Othon Friesz:
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l013"/>1)
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l014"/>2)
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l015"/><unclear cert="0.19">7)</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l016"/>4)
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l017"/>5
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l018"/>6)
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l019"/>"Indolence". Gröge 92 x <unclear cert="0.05">65cm</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l020"/>(Abb. 1 in der Beilage)
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l021"/>"Autzmne". (Abb. 2 in der Beilage)
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l022"/><unclear cert="0.39">"Paradies".</unclear> Fast quadratisch. Landschaft
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l023"/>mit aufgehend-r, hochstehender und untsr-
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l024"/>gehender Sonne. Jn der Mitte <unclear cert="0.40">Sündenfs]ll.</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l025"/>Hinten die Austreibung.
+      </ab>
+      <ab type="ocr" n="18.2">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l026"/>"Les Pins". (Pinienlandschaft mit <unclear cert="0.00">blauen</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l027"/>Berg im Hintergrund).Greße 81 x 5 cn
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l028"/>"Etude de Nögre". Negerakt mit <unclear cert="0.22">“rhcbenem</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l029"/>linken Arm.
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l030"/><unclear cert="0.48">"Entree</unclear> ds cassis". Rechts und links
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l031"/>Pfeiler. Durchsicht auf Landschaft nit
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l032"/>Kirche.
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l033"/>1 Plastik von Aristide Maillol:Weiblicher Akt.
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l034"/>Kleine Bronze, bräunlich. Einziger Abguss.
+      </ab>
+      <ab type="ocr" n="23.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l035"/>Mitteilungen erbeten an die Geschäfts-
+      </ab>
+      <ab type="ocr" n="24.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l036"/>stelle des Verbandes (Schloßmuseum Berlin
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l037"/>C 2, Schleßfreiheit 1).
+      </ab>
+      <ab type="ocr" n="25.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l038"/>Klar,
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l039"/>Schriftführer.
+      </ab>
+      <pb n="2" facs="#essen-stadtarchiv-folkwang_p002" xml:id="essen-stadtarchiv-folkwang_pb002" cert="0.30"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p002_l001"/><unclear cert="0.30">Den</unclear>
+      </ab>
+      <pb n="3" facs="#essen-stadtarchiv-folkwang_p003" xml:id="essen-stadtarchiv-folkwang_pb003" cert="0.83"/>
+      <ab type="ocr" n="3.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l001"/>Internationaler Verband von Museumsbeanten
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l002"/><unclear cert="0.47">me</unclear> <unclear cert="0.30">mm</unclear> <unclear cert="0.22">mm</unclear> <unclear cert="0.00">num</unclear> — <unclear cert="0.08">mm</unclear> m <unclear cert="0.44">m</unclear> <unclear cert="0.23">mm</unclear> <unclear cert="0.37">nun</unclear> nn nn <unclear cert="0.48">nn</unclear> <unclear cert="0.46">u</unclear> nn <unclear cert="0.41">nn</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l003"/><unclear cert="0.34">nn</unclear> <unclear cert="0.21">m</unclear> <unclear cert="0.28">a</unclear> <unclear cert="0.39">nn</unclear> <unclear cert="0.29">m</unclear> <unclear cert="0.17">mn</unclear> <unclear cert="0.36">nn</unclear> <unclear cert="0.31">m</unclear> <unclear cert="0.25">in</unclear> <unclear cert="0.31">nn</unclear> <unclear cert="0.05">a</unclear> <unclear cert="0.29">m</unclear> <unclear cert="0.35">mn</unclear> <unclear cert="0.25">m</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l004"/>Geschäftsstelle: Schlossmuseum, Berlin <unclear cert="0.47">C</unclear> 2, Schlossfreiheit 1
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l005"/>Fernsprecher: 52 5401
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l006"/>Berlin C 2, den <date when="1944-05-12">12. Mai 1944</date>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l007"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l008"/>kus den Beständen der Kunsthandlung Weinmüller, München 2, sind -
+      </ab>
+      <ab type="ocr" n="11.2">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l009"/><unclear cert="0.00">Be</unclear> wahrscheinlich im Jahre 1937 - folgende beiden Werke entwendet worden;
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l010"/>1) Die Odyssee (Aldus und Asulanus, Venedig 1524) und
+      </ab>
+      <ab type="ocr" n="11.3">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l011"/>® 2) Die Ilias (Paris, Adr. Turnebus 1554)
+      </ab>
+      <ab type="ocr" n="11.4">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l012"/>beide Werke mit wertvollen Einbänden lyoneser Art. Format 4 2
+      </ab>
+      <ab type="ocr" n="11.5">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l013"/>Die Plattenstempel bedecken den ganzen Einband mit Bandwerk-Ornament
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l014"/>und Arabesken-Motiven (Vergoldung). Ein ähnlicher Odyssee-Eindband ist
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l015"/>abgebildet bei Stockbauer "Abbildungen von Mustereinbänden" Leipzig
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l016"/>1881, Tafel 9 und bei Loubier — "der Bucheinband" II, Leipzig 1926
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l017"/><unclear cert="0.00">3.</unclear> <unclear cert="0.00">:223.</unclear>
+      </ab>
+      <ab type="ocr" n="11.6">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l018"/>Vom Ilias-Einband ist eine ähnliche Ausführung nachzuweisen bei
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l019"/>Adolph Schmidt "Bucheinbände in der Landesbibliothek in <unclear cert="0.20">Darmstadt"</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l020"/>Tafel 31 Abb. 44. |
+      </ab>
+      <ab type="ocr" n="11.7">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l021"/>Die Bände sind aus braunem Kalbsleder, haben gepunzten Goläschnitt
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l022"/>und grünes Kapitelband. Zu den Verzierungen der Rückenfelder wurden
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l023"/>Stempel mit einem Blümchen und zwei Rosetten verwendet. Das <unclear cert="0.40">Blüuchen</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l024"/>ist.auf dem einen Einband auf den Kopf gestellt. Der Ilias-Einband
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l025"/>hatte die Eintragung des Besitzers Henricus Siberus Jena 1579.
+      </ab>
+      <ab type="ocr" n="11.8">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l026"/>Es wird angenommen, dass die Einbände an Kunsthändler und Sammler
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l027"/>angeboten worden sind.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l028"/>Mitteilungen erbeten an die Geschäftsstelle des <unclear cert="0.27">Verbandes</unclear> (Schloss-
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l029"/>museum,Berlin 0 2, Schlossfreiheit 1) oder an Adolph Weinmüller,
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l030"/>Münchener Kunstversteigerungshaus, München, Theresienstrasse 29,
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l031"/>Mittelbau.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l032"/>tler,
+        <lb facs="#essen-stadtarchiv-folkwang_p003_l033"/>Schriftführer.
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>
