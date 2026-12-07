@@ -1,0 +1,409 @@
+{
+ "bestaende": 15,
+ "seiten": 453,
+ "woerter": "79.969",
+ "datierte_seiten": 279,
+ "von": 1893,
+ "bis": 1958,
+ "konfidenz": 83,
+ "jahre": [
+  {
+   "jahr": 1893,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1894,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1895,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1896,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1897,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1898,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1899,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1900,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1901,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1902,
+   "n": 1,
+   "pct": 2.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1903,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1904,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1905,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1906,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1907,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1908,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1909,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1910,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1911,
+   "n": 5,
+   "pct": 10.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1912,
+   "n": 1,
+   "pct": 2.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1913,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1914,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1915,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1916,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1917,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1918,
+   "n": 18,
+   "pct": 36.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1919,
+   "n": 50,
+   "pct": 100.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1920,
+   "n": 36,
+   "pct": 72.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1921,
+   "n": 13,
+   "pct": 26.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1922,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1923,
+   "n": 7,
+   "pct": 14.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1924,
+   "n": 1,
+   "pct": 2.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1925,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1926,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1927,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1928,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1929,
+   "n": 6,
+   "pct": 12.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1930,
+   "n": 12,
+   "pct": 24.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1931,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1932,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1933,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1934,
+   "n": 3,
+   "pct": 6.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1935,
+   "n": 12,
+   "pct": 24.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1936,
+   "n": 6,
+   "pct": 12.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1937,
+   "n": 21,
+   "pct": 42.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1938,
+   "n": 22,
+   "pct": 44.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1939,
+   "n": 15,
+   "pct": 30.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1940,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1941,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1942,
+   "n": 12,
+   "pct": 24.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1943,
+   "n": 11,
+   "pct": 22.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1944,
+   "n": 4,
+   "pct": 8.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1945,
+   "n": 1,
+   "pct": 2.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1946,
+   "n": 1,
+   "pct": 2.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1947,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1948,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1949,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1950,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1951,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1952,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1953,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1954,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1955,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": true
+  },
+  {
+   "jahr": 1956,
+   "n": 0,
+   "pct": 0.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1957,
+   "n": 2,
+   "pct": 4.0,
+   "beschriftung": false
+  },
+  {
+   "jahr": 1958,
+   "n": 1,
+   "pct": 2.0,
+   "beschriftung": false
+  }
+ ],
+ "erzeugt": "2026-12-07",
+ "erzeugt_de": "7. Dezember 2026"
+}

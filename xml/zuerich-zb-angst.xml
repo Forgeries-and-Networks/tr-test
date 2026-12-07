@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="zuerich-zb-angst" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Zürich, Zentralbibliothek – Nachlass Angst</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="2">2 Seiten</measure>
+        <measure unit="words" quantity="298">298 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Zürich</settlement>
+            <repository>Zentralbibliothek Zürich</repository>
+            <collection>Nachlass Angst, Korrespondenz mit Justus Brinckmann</collection>
+            <idno type="dateiname">Zürich_ZB_NL_Angst_Korrespondenz_Brinckmann, Justus_Diebstahlanzeigen.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="zuerich-zb-angst_p001" n="1" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/zuerich-zb-angst/p001.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="zuerich-zb-angst_p001_l001" type="line" ulx="1156" uly="533" lrx="1799" lry="587" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l002" type="line" ulx="869" uly="890" lrx="1025" lry="928" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l003" type="line" ulx="661" uly="979" lrx="1698" lry="1051" cert="0.93"/>
+      <zone xml:id="zuerich-zb-angst_p001_l004" type="line" ulx="579" uly="1105" lrx="1793" lry="1247" cert="0.89"/>
+      <zone xml:id="zuerich-zb-angst_p001_l005" type="line" ulx="949" uly="1253" lrx="1425" lry="1298" cert="0.91"/>
+      <zone xml:id="zuerich-zb-angst_p001_l006" type="line" ulx="647" uly="1329" lrx="1841" lry="1394" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l007" type="line" ulx="530" uly="1391" lrx="1845" lry="1456" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l008" type="line" ulx="528" uly="1477" lrx="835" lry="1519" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l009" type="line" ulx="1111" uly="1519" lrx="1849" lry="1588" cert="0.93"/>
+      <zone xml:id="zuerich-zb-angst_p001_l010" type="line" ulx="1265" uly="1596" lrx="1683" lry="1632" cert="0.91"/>
+      <zone xml:id="zuerich-zb-angst_p001_l011" type="line" ulx="1175" uly="1635" lrx="1779" lry="1685" cert="0.93"/>
+      <zone xml:id="zuerich-zb-angst_p001_l012" type="line" ulx="1412" uly="2065" lrx="1873" lry="2105" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p001_l013" type="line" ulx="629" uly="2131" lrx="1882" lry="2183" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p001_l014" type="line" ulx="511" uly="2165" lrx="2142" lry="2252" cert="0.90"/>
+      <zone xml:id="zuerich-zb-angst_p001_l015" type="line" ulx="508" uly="2238" lrx="1888" lry="2304" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p001_l016" type="line" ulx="507" uly="2312" lrx="1891" lry="2365" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l017" type="line" ulx="507" uly="2372" lrx="1897" lry="2426" cert="0.97"/>
+      <zone xml:id="zuerich-zb-angst_p001_l018" type="line" ulx="505" uly="2427" lrx="1888" lry="2484" cert="0.87"/>
+      <zone xml:id="zuerich-zb-angst_p001_l019" type="line" ulx="505" uly="2494" lrx="1901" lry="2546" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p001_l020" type="line" ulx="1451" uly="2554" lrx="1823" lry="2584" cert="0.93"/>
+    </surface>
+    <surface xml:id="zuerich-zb-angst_p002" n="2" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/zuerich-zb-angst/p002.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="zuerich-zb-angst_p002_l001" type="line" ulx="2461" uly="31" lrx="2545" lry="88" cert="0.82"/>
+      <zone xml:id="zuerich-zb-angst_p002_l002" type="line" ulx="2302" uly="159" lrx="2545" lry="205" cert="0.48"/>
+      <zone xml:id="zuerich-zb-angst_p002_l003" type="line" ulx="2302" uly="174" lrx="2539" lry="252" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p002_l004" type="line" ulx="2306" uly="253" lrx="2550" lry="313" cert="0.74"/>
+      <zone xml:id="zuerich-zb-angst_p002_l005" type="line" ulx="2300" uly="108" lrx="2302" lry="119" cert="0.02"/>
+      <zone xml:id="zuerich-zb-angst_p002_l006" type="line" ulx="2300" uly="127" lrx="2302" lry="141" cert="0.59"/>
+      <zone xml:id="zuerich-zb-angst_p002_l007" type="line" ulx="1314" uly="241" lrx="2091" lry="288" cert="0.91"/>
+      <zone xml:id="zuerich-zb-angst_p002_l008" type="line" ulx="2317" uly="501" lrx="2319" lry="535" cert="0.86"/>
+      <zone xml:id="zuerich-zb-angst_p002_l009" type="line" ulx="943" uly="535" lrx="2320" lry="578" cert="0.90"/>
+      <zone xml:id="zuerich-zb-angst_p002_l010" type="line" ulx="711" uly="653" lrx="1916" lry="728" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p002_l011" type="line" ulx="557" uly="851" lrx="2072" lry="953" cert="0.92"/>
+      <zone xml:id="zuerich-zb-angst_p002_l012" type="line" ulx="1134" uly="989" lrx="1490" lry="1074" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l013" type="line" ulx="677" uly="1143" lrx="2081" lry="1190" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p002_l014" type="line" ulx="544" uly="1218" lrx="2084" lry="1272" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l015" type="line" ulx="543" uly="1293" lrx="2084" lry="1347" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p002_l016" type="line" ulx="540" uly="1364" lrx="2087" lry="1421" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l017" type="line" ulx="535" uly="1439" lrx="2089" lry="1495" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l018" type="line" ulx="538" uly="1516" lrx="1026" lry="1556" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l019" type="line" ulx="1206" uly="1600" lrx="2092" lry="1661" cert="0.93"/>
+      <zone xml:id="zuerich-zb-angst_p002_l020" type="line" ulx="1401" uly="1689" lrx="1917" lry="1728" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p002_l021" type="line" ulx="1298" uly="1748" lrx="2027" lry="1789" cert="0.93"/>
+      <zone xml:id="zuerich-zb-angst_p002_l022" type="line" ulx="520" uly="1958" lrx="849" lry="1993" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l023" type="line" ulx="1016" uly="2043" lrx="1600" lry="2093" cert="0.91"/>
+      <zone xml:id="zuerich-zb-angst_p002_l024" type="line" ulx="512" uly="2157" lrx="2108" lry="2203" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p002_l025" type="line" ulx="597" uly="2214" lrx="2109" lry="2262" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p002_l026" type="line" ulx="595" uly="2270" lrx="1408" lry="2315" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p002_l027" type="line" ulx="505" uly="2339" lrx="2114" lry="2382" cert="0.93"/>
+      <zone xml:id="zuerich-zb-angst_p002_l028" type="line" ulx="501" uly="2398" lrx="2115" lry="2453" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p002_l029" type="line" ulx="587" uly="2468" lrx="1009" lry="2511" cert="0.92"/>
+      <zone xml:id="zuerich-zb-angst_p002_l030" type="line" ulx="498" uly="2535" lrx="2119" lry="2582" cert="0.97"/>
+      <zone xml:id="zuerich-zb-angst_p002_l031" type="line" ulx="586" uly="2594" lrx="1194" lry="2637" cert="0.94"/>
+      <zone xml:id="zuerich-zb-angst_p002_l032" type="line" ulx="493" uly="2656" lrx="2120" lry="2708" cert="0.95"/>
+      <zone xml:id="zuerich-zb-angst_p002_l033" type="line" ulx="579" uly="2721" lrx="1559" lry="2765" cert="0.96"/>
+      <zone xml:id="zuerich-zb-angst_p002_l034" type="line" ulx="1597" uly="2782" lrx="2031" lry="2825" cert="0.94"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#zuerich-zb-angst_p001" xml:id="zuerich-zb-angst_pb001" cert="0.94"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#zuerich-zb-angst_p001_l001"/>HAMBURG, <date when="1911-11-17">17. November 1911</date>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#zuerich-zb-angst_p001_l002"/>An die
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#zuerich-zb-angst_p001_l003"/>Mitglieder des Museen-Verbandes
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#zuerich-zb-angst_p001_l004"/>Veruntreuung des Gemäldes von Böcklin
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#zuerich-zb-angst_p001_l005"/>„Pan im Kinderreigen“
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#zuerich-zb-angst_p001_l006"/>Unser Mitglied, Herr Osthaus in Hagen, bittet mich die
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#zuerich-zb-angst_p001_l007"/>unten abgedruckte Mitteilung an die Mitglieder des Verbandes
+        <lb facs="#zuerich-zb-angst_p001_l008"/>weiterzugeben.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#zuerich-zb-angst_p001_l009"/>JUSTUS BRINCKMANN Dr.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#zuerich-zb-angst_p001_l010"/>Briefadresse: Hamburg 5
+        <lb facs="#zuerich-zb-angst_p001_l011"/>Telegrammadresse: Kaki Hamburg.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#zuerich-zb-angst_p001_l012"/>Hagen i. W., <date when="1911-11-16">16. Nov. 1911</date>
+      </ab>
+      <ab type="ocr" n="14.2">
+        <lb facs="#zuerich-zb-angst_p001_l013"/>Die inzwischen aufgelöste Kunsthandlung Berliner Galerie Franke &amp; Co.
+        <lb facs="#zuerich-zb-angst_p001_l014"/>(früher Berlin, Unter den Linden 10) hat das Gemälde „Pan im Kinderreigen“ |
+        <lb facs="#zuerich-zb-angst_p001_l015"/>von Arnold Böcklin, abgebildet am Schluß des vierten Bandes des Böcklin-
+        <lb facs="#zuerich-zb-angst_p001_l016"/>Werkes, veruntreut. Der Verbleib des Bildes ist unbekannt. Kollegen, denen
+        <lb facs="#zuerich-zb-angst_p001_l017"/>es angeboten werden sollte, oder die über seinen Verbleib etwas erfahren,
+        <lb facs="#zuerich-zb-angst_p001_l018"/>werden gebeten, Herrn Justizrat Paul Jonas, Berlin W.9, Schellingstraße <unclear cert="0.37">4,</unclear>
+        <lb facs="#zuerich-zb-angst_p001_l019"/>telegraphisch davon Mitteilung zu machen. Alle Unkosten werden erstattet.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#zuerich-zb-angst_p001_l020"/>Karl Ernst Osthaus.
+      </ab>
+      <pb n="2" facs="#zuerich-zb-angst_p002" xml:id="zuerich-zb-angst_pb002" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#zuerich-zb-angst_p002_l001"/>Ha
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#zuerich-zb-angst_p002_l002"/>\ <unclear cert="0.42">Antwort</unclear> <unclear cert="0.42">gell</unclear>
+        <lb facs="#zuerich-zb-angst_p002_l003"/>| Mufeum für
+        <lb facs="#zuerich-zb-angst_p002_l004"/>| Hambur:
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#zuerich-zb-angst_p002_l005"/><unclear cert="0.02">f</unclear>
+        <lb facs="#zuerich-zb-angst_p002_l006"/>I
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#zuerich-zb-angst_p002_l007"/>HAMBURG, <date when="1911-10-29">29. Oktober 1911.</date>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#zuerich-zb-angst_p002_l008"/>|
+        <lb facs="#zuerich-zb-angst_p002_l009"/>An die |
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#zuerich-zb-angst_p002_l010"/>Mitglieder des Museen-Verbandes.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#zuerich-zb-angst_p002_l011"/>Diehstahl eines Dolches im Kgl. Zeughaus
+        <lb facs="#zuerich-zb-angst_p002_l012"/>zu Berlin.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#zuerich-zb-angst_p002_l013"/>Nachdem Herr Dr. von Ubisch nunmehr in den Ruhe-
+        <lb facs="#zuerich-zb-angst_p002_l014"/>stand getreten, ist Herr Dr. Otto Kümmel mit der Leitung
+        <lb facs="#zuerich-zb-angst_p002_l015"/>des Kgl. Zeughauses beauftragt worden. Ich erhalte heute von
+        <lb facs="#zuerich-zb-angst_p002_l016"/>ihm die Anzeige, daß der unten näher beschriebene Dolch am
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#zuerich-zb-angst_p002_l017"/>27. ds. Mts. aus dem Zeughaus gestohlen worden ist. Ich bitte
+        <lb facs="#zuerich-zb-angst_p002_l018"/>Umschau zu halten.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#zuerich-zb-angst_p002_l019"/>JUSTUS BRINCKMANN Dr.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#zuerich-zb-angst_p002_l020"/>Briefadresse: Hamburg 5.
+        <lb facs="#zuerich-zb-angst_p002_l021"/>Telegrammadresse: Kaki Hamburg.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#zuerich-zb-angst_p002_l022"/>Inv.-Nr. 07. 896.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#zuerich-zb-angst_p002_l023"/>Orientalischer Dolch.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#zuerich-zb-angst_p002_l024"/>Klinge: angelförmig spitz zulaufend. Jederseits zwei Nuten, welche sich
+        <lb facs="#zuerich-zb-angst_p002_l025"/>decken. Auf der Vorderseite zwei undeutliche, eingeschlagene Marken
+        <lb facs="#zuerich-zb-angst_p002_l026"/>sowie zwei goldtauschierte Inschriften.
+      </ab>
+      <ab type="ocr" n="14.2">
+        <lb facs="#zuerich-zb-angst_p002_l027"/>Griff: Elfenbein mit ausgeschnittener Handlage, glatt, ovaler Durchschnitt.
+      </ab>
+      <ab type="ocr" n="14.3">
+        <lb facs="#zuerich-zb-angst_p002_l028"/>Scheide: schwarz, Leder gepreßt. Silberkappe und Schuh, nielliert auf ge-
+        <lb facs="#zuerich-zb-angst_p002_l029"/>punzter Strichelung.
+      </ab>
+      <ab type="ocr" n="14.4">
+        <lb facs="#zuerich-zb-angst_p002_l030"/>Länge der Klinge: 29,5 cm; Scheide lang: 30 cm; Gesamtlänge: 41,5 cm;
+        <lb facs="#zuerich-zb-angst_p002_l031"/>Gewicht des Dolches: 385 g.
+      </ab>
+      <ab type="ocr" n="14.5">
+        <lb facs="#zuerich-zb-angst_p002_l032"/>Inschrift in moderner russischer, sehr unorthographischer Schrift; in Über-
+        <lb facs="#zuerich-zb-angst_p002_l033"/>setzung: „Stirb Bösewicht von meiner Hand“.
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#zuerich-zb-angst_p002_l034"/>Kaukasus, 19. Jahrh.
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

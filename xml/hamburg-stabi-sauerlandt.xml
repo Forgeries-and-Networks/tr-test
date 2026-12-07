@@ -1,0 +1,1023 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hamburg-stabi-sauerlandt" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Hamburg, Staatsbibliothek – Nachlass Max Sauerlandt</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="12">12 Seiten</measure>
+        <measure unit="words" quantity="1166">1166 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Hamburg</settlement>
+            <repository>Staats- und Universitätsbibliothek Hamburg</repository>
+            <collection>Nachlass Max Sauerlandt (848)</collection>
+            <idno type="dateiname">Hamburg_Nachlass Max Sauerlandt_Staatsbibliothek848Diebstahlanzeige Kopie.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="hamburg-stabi-sauerlandt_p001" n="1" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p001.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l001" type="line" ulx="993" uly="0" lrx="2523" lry="166" cert="0.12"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l002" type="line" ulx="1028" uly="148" lrx="2374" lry="179" cert="0.26"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l003" type="line" ulx="1178" uly="287" lrx="1967" lry="333" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l004" type="line" ulx="1174" uly="340" lrx="2535" lry="468" cert="0.83"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l005" type="line" ulx="304" uly="505" lrx="2548" lry="615" cert="0.65"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l006" type="line" ulx="177" uly="826" lrx="1831" lry="955" cert="0.42"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l007" type="line" ulx="779" uly="996" lrx="2084" lry="1045" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l008" type="line" ulx="658" uly="1054" lrx="2086" lry="1105" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l009" type="line" ulx="657" uly="1107" lrx="2550" lry="1237" cert="0.68"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l010" type="line" ulx="593" uly="1318" lrx="1478" lry="1374" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l011" type="line" ulx="651" uly="1379" lrx="1477" lry="1433" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l012" type="line" ulx="649" uly="1437" lrx="1477" lry="1488" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l013" type="line" ulx="149" uly="1447" lrx="1475" lry="1542" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l014" type="line" ulx="645" uly="1556" lrx="1473" lry="1610" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l015" type="line" ulx="140" uly="1575" lrx="1473" lry="1661" cert="0.87"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l016" type="line" ulx="642" uly="1673" lrx="1472" lry="1725" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l017" type="line" ulx="111" uly="1685" lrx="828" lry="1784" cert="0.68"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l018" type="line" ulx="106" uly="1801" lrx="2387" lry="1908" cert="0.60"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l019" type="line" ulx="285" uly="1934" lrx="2388" lry="2002" cert="0.63"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l020" type="line" ulx="92" uly="1922" lrx="2391" lry="2075" cert="0.67"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l021" type="line" ulx="624" uly="2056" lrx="2549" lry="2164" cert="0.89"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l022" type="line" ulx="82" uly="2068" lrx="2459" lry="2222" cert="0.65"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l023" type="line" ulx="259" uly="2179" lrx="2400" lry="2292" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l024" type="line" ulx="88" uly="2184" lrx="2401" lry="2323" cert="0.70"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l025" type="line" ulx="77" uly="2338" lrx="335" lry="2472" cert="0.01"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l026" type="line" ulx="55" uly="2461" lrx="1545" lry="2570" cert="0.38"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l027" type="line" ulx="541" uly="2553" lrx="1469" lry="2622" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l028" type="line" ulx="22" uly="2588" lrx="1463" lry="2683" cert="0.71"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p001_l029" type="line" ulx="600" uly="2678" lrx="1189" lry="2744" cert="0.84"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p002" n="2" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p002.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l001" type="line" ulx="2287" uly="952" lrx="2550" lry="991" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l002" type="line" ulx="2375" uly="1011" lrx="2550" lry="1047" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l003" type="line" ulx="2289" uly="1131" lrx="2550" lry="1168" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l004" type="line" ulx="2377" uly="1190" lrx="2550" lry="1227" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l005" type="line" ulx="2086" uly="1127" lrx="2105" lry="1231" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l006" type="line" ulx="677" uly="1308" lrx="2550" lry="1357" cert="0.85"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l007" type="line" ulx="2379" uly="1371" lrx="2550" lry="1407" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l008" type="line" ulx="2290" uly="1490" lrx="2508" lry="1526" cert="0.90"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l009" type="line" ulx="2381" uly="1551" lrx="2548" lry="1599" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l010" type="line" ulx="2381" uly="1612" lrx="2550" lry="1659" cert="0.62"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l011" type="line" ulx="2293" uly="2196" lrx="2547" lry="2238" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l012" type="line" ulx="2384" uly="2262" lrx="2550" lry="2312" cert="0.83"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l013" type="line" ulx="2383" uly="2320" lrx="2549" lry="2375" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l014" type="line" ulx="2388" uly="2388" lrx="2550" lry="2428" cert="0.17"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p002_l015" type="line" ulx="1694" uly="2832" lrx="1776" lry="2867" cert="0.00"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p003" n="3" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p003.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l001" type="line" ulx="474" uly="0" lrx="476" lry="10" cert="0.56"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l002" type="line" ulx="468" uly="78" lrx="2049" lry="142" cert="0.69"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l003" type="line" ulx="402" uly="113" lrx="459" lry="125" cert="0.22"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l004" type="line" ulx="140" uly="61" lrx="2323" lry="134" cert="0.30"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l005" type="line" ulx="2337" uly="171" lrx="2460" lry="216" cert="0.15"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l006" type="line" ulx="374" uly="315" lrx="2421" lry="402" cert="0.48"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l007" type="line" ulx="0" uly="341" lrx="1822" lry="533" cert="0.40"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l008" type="line" ulx="1467" uly="515" lrx="1963" lry="581" cert="0.38"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l009" type="line" ulx="1508" uly="694" lrx="1818" lry="762" cert="0.31"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l010" type="line" ulx="1667" uly="815" lrx="2456" lry="879" cert="0.81"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l011" type="line" ulx="2322" uly="903" lrx="2459" lry="939" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l012" type="line" ulx="192" uly="944" lrx="2053" lry="1051" cert="0.89"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l013" type="line" ulx="213" uly="1015" lrx="1355" lry="1112" cert="0.82"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l014" type="line" ulx="270" uly="1068" lrx="323" lry="1108" cert="0.48"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l015" type="line" ulx="271" uly="1123" lrx="2050" lry="1247" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l016" type="line" ulx="570" uly="1212" lrx="1089" lry="1271" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l017" type="line" ulx="479" uly="1334" lrx="2047" lry="1426" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l018" type="line" ulx="560" uly="1395" lrx="814" lry="1439" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l019" type="line" ulx="469" uly="1518" lrx="2045" lry="1605" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l020" type="line" ulx="552" uly="1579" lrx="2047" lry="1672" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l021" type="line" ulx="548" uly="1639" lrx="1259" lry="1712" cert="0.90"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l022" type="line" ulx="436" uly="2242" lrx="1279" lry="2301" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l023" type="line" ulx="517" uly="2311" lrx="1277" lry="2366" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l024" type="line" ulx="512" uly="2374" lrx="1275" lry="2447" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l025" type="line" ulx="253" uly="2386" lrx="1272" lry="2512" cert="0.58"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p003_l026" type="line" ulx="1425" uly="3005" lrx="1475" lry="3012" cert="0.00"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p004" n="4" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p004.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l001" type="line" ulx="561" uly="1731" lrx="2135" lry="1800" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l002" type="line" ulx="556" uly="1906" lrx="610" lry="1940" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l003" type="line" ulx="551" uly="2080" lrx="605" lry="2113" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l004" type="line" ulx="537" uly="2441" lrx="595" lry="2476" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l005" type="line" ulx="531" uly="2616" lrx="573" lry="2652" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l006" type="line" ulx="644" uly="1792" lrx="1205" lry="1848" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l007" type="line" ulx="642" uly="1904" lrx="2135" lry="1972" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l008" type="line" ulx="639" uly="1966" lrx="2135" lry="2043" cert="0.82"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l009" type="line" ulx="637" uly="2078" lrx="2136" lry="2156" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l010" type="line" ulx="634" uly="2140" lrx="2136" lry="2219" cert="0.81"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l011" type="line" ulx="632" uly="2202" lrx="2135" lry="2284" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l012" type="line" ulx="631" uly="2264" lrx="2134" lry="2360" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l013" type="line" ulx="632" uly="2329" lrx="846" lry="2375" cert="0.30"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l014" type="line" ulx="626" uly="2441" lrx="2133" lry="2544" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l015" type="line" ulx="624" uly="2503" lrx="1370" lry="2576" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l016" type="line" ulx="620" uly="2613" lrx="2132" lry="2731" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l017" type="line" ulx="617" uly="2690" lrx="2132" lry="2795" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l018" type="line" ulx="616" uly="2739" lrx="1180" lry="2813" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l019" type="line" ulx="2336" uly="634" lrx="2346" lry="906" cert="0.28"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p004_l020" type="line" ulx="2516" uly="75" lrx="2550" lry="108" cert="0.51"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p005" n="5" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p005.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l001" type="line" ulx="2136" uly="0" lrx="2449" lry="17" cert="0.20"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l002" type="line" ulx="2062" uly="0" lrx="2381" lry="29" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l003" type="line" ulx="581" uly="398" lrx="2550" lry="506" cert="0.86"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l004" type="line" ulx="884" uly="454" lrx="2545" lry="634" cert="0.88"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l005" type="line" ulx="658" uly="454" lrx="830" lry="487" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l006" type="line" ulx="652" uly="560" lrx="2506" lry="641" cert="0.79"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l007" type="line" ulx="567" uly="570" lrx="621" lry="600" cert="0.23"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l008" type="line" ulx="645" uly="619" lrx="1721" lry="687" cert="0.60"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l009" type="line" ulx="635" uly="724" lrx="2058" lry="808" cert="0.84"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l010" type="line" ulx="2343" uly="847" lrx="2492" lry="876" cert="0.59"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l011" type="line" ulx="636" uly="787" lrx="2055" lry="873" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l012" type="line" ulx="627" uly="844" lrx="2055" lry="926" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l013" type="line" ulx="624" uly="902" lrx="2052" lry="985" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l014" type="line" ulx="618" uly="953" lrx="2455" lry="1056" cert="0.79"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l015" type="line" ulx="554" uly="737" lrx="608" lry="768" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l016" type="line" ulx="513" uly="1251" lrx="1613" lry="1345" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l017" type="line" ulx="598" uly="1310" lrx="1023" lry="1379" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l018" type="line" ulx="2329" uly="1504" lrx="2499" lry="1541" cert="0.89"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l019" type="line" ulx="2327" uly="1565" lrx="2502" lry="1601" cert="0.86"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l020" type="line" ulx="475" uly="1766" lrx="1412" lry="1836" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l021" type="line" ulx="556" uly="1834" lrx="1409" lry="1908" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l022" type="line" ulx="552" uly="1875" lrx="964" lry="1953" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l023" type="line" ulx="0" uly="1939" lrx="113" lry="1978" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l024" type="line" ulx="0" uly="2113" lrx="110" lry="2151" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l025" type="line" ulx="4" uly="2176" lrx="668" lry="2246" cert="0.10"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l026" type="line" ulx="642" uly="2240" lrx="2017" lry="2372" cert="0.89"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l027" type="line" ulx="0" uly="2285" lrx="2014" lry="2422" cert="0.83"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l028" type="line" ulx="17" uly="2353" lrx="1462" lry="2469" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l029" type="line" ulx="46" uly="2425" lrx="933" lry="2489" cert="0.53"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l030" type="line" ulx="1561" uly="2543" lrx="1947" lry="2612" cert="0.90"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p005_l031" type="line" ulx="1623" uly="2613" lrx="1879" lry="2656" cert="0.91"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p006" n="6" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p006.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l001" type="line" ulx="39" uly="0" lrx="1511" lry="64" cert="0.06"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l002" type="line" ulx="0" uly="0" lrx="1048" lry="203" cert="0.13"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l003" type="line" ulx="161" uly="137" lrx="1229" lry="240" cert="0.37"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l004" type="line" ulx="1088" uly="338" lrx="1870" lry="388" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l005" type="line" ulx="1085" uly="394" lrx="1990" lry="439" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l006" type="line" ulx="626" uly="560" lrx="1955" lry="628" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l007" type="line" ulx="60" uly="888" lrx="1748" lry="1008" cert="0.66"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l008" type="line" ulx="0" uly="1024" lrx="2000" lry="1157" cert="0.87"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l009" type="line" ulx="0" uly="1086" lrx="2001" lry="1222" cert="0.77"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l010" type="line" ulx="339" uly="1159" lrx="803" lry="1220" cert="0.88"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l011" type="line" ulx="524" uly="1377" lrx="1407" lry="1424" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l012" type="line" ulx="217" uly="1389" lrx="1407" lry="1502" cert="0.89"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l013" type="line" ulx="582" uly="1493" lrx="1408" lry="1543" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l014" type="line" ulx="265" uly="1551" lrx="1407" lry="1644" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l015" type="line" ulx="0" uly="1594" lrx="1407" lry="1685" cert="0.73"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l016" type="line" ulx="577" uly="1670" lrx="1408" lry="1722" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l017" type="line" ulx="580" uly="1728" lrx="1408" lry="1778" cert="0.70"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l018" type="line" ulx="578" uly="1794" lrx="767" lry="1843" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l019" type="line" ulx="509" uly="1986" lrx="1533" lry="2036" cert="0.75"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l020" type="line" ulx="287" uly="2043" lrx="1533" lry="2111" cert="0.79"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l021" type="line" ulx="27" uly="2093" lrx="1534" lry="2164" cert="0.88"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l022" type="line" ulx="332" uly="2168" lrx="1536" lry="2225" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l023" type="line" ulx="568" uly="2231" lrx="1537" lry="2284" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l024" type="line" ulx="568" uly="2300" lrx="754" lry="2350" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l025" type="line" ulx="105" uly="2594" lrx="1422" lry="2690" cert="0.82"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l026" type="line" ulx="565" uly="2672" lrx="1418" lry="2722" cert="0.90"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l027" type="line" ulx="14" uly="2729" lrx="1146" lry="2848" cert="0.83"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l028" type="line" ulx="102" uly="2796" lrx="323" lry="2948" cert="0.45"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p006_l029" type="line" ulx="7" uly="2912" lrx="326" lry="2985" cert="0.50"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p007" n="7" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p007.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l001" type="line" ulx="523" uly="372" lrx="1495" lry="470" cert="0.77"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l002" type="line" ulx="587" uly="441" lrx="1366" lry="523" cert="0.76"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l003" type="line" ulx="586" uly="495" lrx="1491" lry="584" cert="0.76"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l004" type="line" ulx="583" uly="564" lrx="1490" lry="651" cert="0.85"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l005" type="line" ulx="582" uly="627" lrx="1491" lry="712" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l006" type="line" ulx="579" uly="695" lrx="1323" lry="774" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l007" type="line" ulx="502" uly="1116" lrx="1374" lry="1164" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l008" type="line" ulx="564" uly="1183" lrx="1374" lry="1234" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l009" type="line" ulx="562" uly="1247" lrx="1371" lry="1299" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l010" type="line" ulx="561" uly="1308" lrx="1371" lry="1369" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l011" type="line" ulx="558" uly="1376" lrx="1308" lry="1430" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l012" type="line" ulx="485" uly="1806" lrx="1624" lry="1879" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l013" type="line" ulx="548" uly="1870" lrx="1624" lry="1939" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l014" type="line" ulx="545" uly="1934" lrx="1133" lry="1995" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l015" type="line" ulx="798" uly="2604" lrx="812" lry="2667" cert="0.38"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l016" type="line" ulx="813" uly="2657" lrx="820" lry="2669" cert="0.76"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l017" type="line" ulx="2529" uly="2497" lrx="2550" lry="2882" cert="0.23"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l018" type="line" ulx="2539" uly="2922" lrx="2550" lry="3020" cert="0.44"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l019" type="line" ulx="461" uly="2945" lrx="1323" lry="3036" cert="0.69"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p007_l020" type="line" ulx="524" uly="3019" lrx="1102" lry="3096" cert="0.71"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p008" n="8" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p008.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l001" type="line" ulx="478" uly="2482" lrx="2190" lry="2572" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l002" type="line" ulx="520" uly="2554" lrx="2189" lry="2655" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l003" type="line" ulx="519" uly="2623" lrx="2189" lry="2718" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l004" type="line" ulx="517" uly="2693" lrx="2187" lry="2781" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l005" type="line" ulx="515" uly="2764" lrx="2186" lry="2851" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l006" type="line" ulx="512" uly="2838" lrx="2186" lry="2924" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l007" type="line" ulx="509" uly="2905" lrx="2188" lry="3003" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p008_l008" type="line" ulx="506" uly="2977" lrx="2088" lry="3066" cert="0.95"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p009" n="9" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p009.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p009_l001" type="line" ulx="1775" uly="1458" lrx="1936" lry="1492" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p009_l002" type="line" ulx="702" uly="1455" lrx="826" lry="1488" cert="0.80"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p009_l003" type="line" ulx="1196" uly="3080" lrx="1343" lry="3122" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p009_l004" type="line" ulx="1173" uly="3170" lrx="2116" lry="3288" cert="0.83"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p009_l005" type="line" ulx="480" uly="3121" lrx="1169" lry="3208" cert="0.91"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p010" n="10" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p010.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l001" type="line" ulx="290" uly="102" lrx="298" lry="163" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l002" type="line" ulx="268" uly="121" lrx="297" lry="183" cert="0.37"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l003" type="line" ulx="459" uly="1050" lrx="516" lry="1084" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l004" type="line" ulx="459" uly="1238" lrx="515" lry="1273" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l005" type="line" ulx="459" uly="1428" lrx="516" lry="1462" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l006" type="line" ulx="459" uly="1616" lrx="517" lry="1652" cert="0.87"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l007" type="line" ulx="254" uly="2382" lrx="261" lry="2401" cert="0.44"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l008" type="line" ulx="252" uly="2428" lrx="259" lry="2437" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l009" type="line" ulx="253" uly="2461" lrx="259" lry="2476" cert="0.18"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l010" type="line" ulx="253" uly="2478" lrx="259" lry="2491" cert="0.67"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l011" type="line" ulx="253" uly="2493" lrx="259" lry="2505" cert="0.45"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l012" type="line" ulx="431" uly="2350" lrx="527" lry="2387" cert="0.08"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l013" type="line" ulx="544" uly="2403" lrx="1322" lry="2473" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l014" type="line" ulx="545" uly="2463" lrx="1324" lry="2534" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l015" type="line" ulx="436" uly="0" lrx="653" lry="104" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l016" type="line" ulx="642" uly="3" lrx="827" lry="109" cert="0.32"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l017" type="line" ulx="837" uly="0" lrx="1024" lry="121" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l018" type="line" ulx="1030" uly="0" lrx="1155" lry="83" cert="0.36"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l019" type="line" ulx="548" uly="1030" lrx="2058" lry="1089" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l020" type="line" ulx="546" uly="1103" lrx="1348" lry="1154" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l021" type="line" ulx="547" uly="1217" lrx="2061" lry="1281" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l022" type="line" ulx="546" uly="1295" lrx="1083" lry="1344" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l023" type="line" ulx="547" uly="1401" lrx="2065" lry="1472" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l024" type="line" ulx="548" uly="1487" lrx="811" lry="1525" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l025" type="line" ulx="550" uly="1594" lrx="2069" lry="1660" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l026" type="line" ulx="550" uly="1656" lrx="2073" lry="1725" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l027" type="line" ulx="549" uly="1733" lrx="1276" lry="1790" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l028" type="line" ulx="548" uly="2335" lrx="1322" lry="2387" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p010_l029" type="line" ulx="711" uly="2534" lrx="1353" lry="2597" cert="0.45"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p011" n="11" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p011.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l001" type="line" ulx="1964" uly="214" lrx="1967" lry="224" cert="0.56"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l002" type="line" ulx="1834" uly="226" lrx="1965" lry="279" cert="0.36"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l003" type="line" ulx="1586" uly="933" lrx="1601" lry="1012" cert="0.26"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l004" type="line" ulx="770" uly="1025" lrx="779" lry="1108" cert="0.20"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l005" type="line" ulx="1276" uly="1051" lrx="1299" lry="1134" cert="0.31"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l006" type="line" ulx="1293" uly="916" lrx="1313" lry="1120" cert="0.37"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l007" type="line" ulx="1592" uly="975" lrx="1604" lry="1040" cert="0.29"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l008" type="line" ulx="1270" uly="1073" lrx="1289" lry="1101" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l009" type="line" ulx="1440" uly="989" lrx="1455" lry="1143" cert="0.40"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l010" type="line" ulx="1456" uly="1049" lrx="1472" lry="1128" cert="0.07"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l011" type="line" ulx="1623" uly="1068" lrx="1639" lry="1079" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l012" type="line" ulx="1636" uly="1080" lrx="1655" lry="1110" cert="0.12"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l013" type="line" ulx="461" uly="1879" lrx="1907" lry="1926" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l014" type="line" ulx="538" uly="1938" lrx="1060" lry="1984" cert="0.75"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l015" type="line" ulx="455" uly="2043" lrx="1911" lry="2091" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l016" type="line" ulx="533" uly="2102" lrx="1914" lry="2151" cert="0.85"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l017" type="line" ulx="451" uly="2209" lrx="1917" lry="2260" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l018" type="line" ulx="529" uly="2267" lrx="1920" lry="2315" cert="0.85"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l019" type="line" ulx="526" uly="2325" lrx="1920" lry="2376" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l020" type="line" ulx="525" uly="2383" lrx="1922" lry="2447" cert="0.89"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l021" type="line" ulx="526" uly="2445" lrx="727" lry="2488" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l022" type="line" ulx="435" uly="2551" lrx="1926" lry="2628" cert="0.88"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l023" type="line" ulx="516" uly="2610" lrx="1217" lry="2669" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l024" type="line" ulx="428" uly="2721" lrx="1929" lry="2802" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l025" type="line" ulx="509" uly="2788" lrx="1931" lry="2864" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l026" type="line" ulx="507" uly="2842" lrx="1040" lry="2901" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l027" type="line" ulx="1979" uly="97" lrx="1983" lry="112" cert="0.87"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l028" type="line" ulx="1992" uly="0" lrx="2004" lry="33" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l029" type="line" ulx="1985" uly="34" lrx="1992" lry="76" cert="0.82"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l030" type="line" ulx="2002" uly="267" lrx="2007" lry="278" cert="0.81"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l031" type="line" ulx="1973" uly="136" lrx="2008" lry="158" cert="0.46"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l032" type="line" ulx="1971" uly="165" lrx="1973" lry="173" cert="0.85"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l033" type="line" ulx="2287" uly="0" lrx="2459" lry="13" cert="0.37"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l034" type="line" ulx="2053" uly="258" lrx="2056" lry="274" cert="0.00"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l035" type="line" ulx="2202" uly="372" lrx="2550" lry="416" cert="0.76"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l036" type="line" ulx="2289" uly="425" lrx="2545" lry="464" cert="0.86"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l037" type="line" ulx="2209" uly="529" lrx="2550" lry="572" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l038" type="line" ulx="2297" uly="585" lrx="2527" lry="628" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l039" type="line" ulx="2216" uly="688" lrx="2550" lry="732" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l040" type="line" ulx="2309" uly="743" lrx="2550" lry="787" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l041" type="line" ulx="2308" uly="798" lrx="2521" lry="835" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l042" type="line" ulx="2310" uly="853" lrx="2514" lry="890" cert="0.91"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l043" type="line" ulx="2313" uly="907" lrx="2550" lry="944" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l044" type="line" ulx="2239" uly="1187" lrx="2550" lry="1226" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l045" type="line" ulx="2331" uly="1245" lrx="2550" lry="1283" cert="0.78"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l046" type="line" ulx="2259" uly="1687" lrx="2542" lry="1724" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l047" type="line" ulx="2352" uly="1746" lrx="2550" lry="1793" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l048" type="line" ulx="2354" uly="1806" lrx="2550" lry="1854" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l049" type="line" ulx="2492" uly="2159" lrx="2550" lry="2195" cert="0.84"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l050" type="line" ulx="2369" uly="2220" lrx="2550" lry="2258" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p011_l051" type="line" ulx="2372" uly="2281" lrx="2550" lry="2319" cert="0.96"/>
+    </surface>
+    <surface xml:id="hamburg-stabi-sauerlandt_p012" n="12" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/hamburg-stabi-sauerlandt/p012.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l001" type="line" ulx="0" uly="1905" lrx="86" lry="1942" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l002" type="line" ulx="6" uly="2079" lrx="81" lry="2116" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l003" type="line" ulx="5" uly="2151" lrx="79" lry="2178" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l004" type="line" ulx="0" uly="2261" lrx="74" lry="2291" cert="0.43"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l005" type="line" ulx="3" uly="2318" lrx="72" lry="2355" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l006" type="line" ulx="0" uly="2380" lrx="66" lry="2418" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l007" type="line" ulx="9" uly="2447" lrx="63" lry="2491" cert="0.65"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l008" type="line" ulx="319" uly="895" lrx="327" lry="935" cert="0.52"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l009" type="line" ulx="458" uly="0" lrx="2394" lry="260" cert="0.25"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l010" type="line" ulx="1262" uly="234" lrx="1496" lry="254" cert="0.64"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l011" type="line" ulx="496" uly="357" lrx="1947" lry="418" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l012" type="line" ulx="488" uly="527" lrx="544" lry="556" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l013" type="line" ulx="480" uly="690" lrx="537" lry="721" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l014" type="line" ulx="459" uly="1198" lrx="517" lry="1230" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l015" type="line" ulx="440" uly="1710" lrx="500" lry="1743" cert="0.97"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l016" type="line" ulx="578" uly="416" lrx="1067" lry="458" cert="0.96"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l017" type="line" ulx="576" uly="521" lrx="1952" lry="576" cert="0.93"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l018" type="line" ulx="571" uly="574" lrx="1632" lry="622" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l019" type="line" ulx="565" uly="683" lrx="1958" lry="733" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l020" type="line" ulx="567" uly="738" lrx="1960" lry="794" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l021" type="line" ulx="560" uly="793" lrx="1963" lry="843" cert="0.90"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l022" type="line" ulx="558" uly="850" lrx="1962" lry="898" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l023" type="line" ulx="556" uly="906" lrx="1492" lry="959" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l024" type="line" ulx="547" uly="1193" lrx="1557" lry="1250" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l025" type="line" ulx="545" uly="1252" lrx="974" lry="1305" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l026" type="line" ulx="533" uly="1706" lrx="1381" lry="1752" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l027" type="line" ulx="527" uly="1767" lrx="1381" lry="1815" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l028" type="line" ulx="525" uly="1828" lrx="939" lry="1878" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l029" type="line" ulx="641" uly="2185" lrx="1995" lry="2236" cert="0.94"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l030" type="line" ulx="513" uly="2249" lrx="1997" lry="2298" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l031" type="line" ulx="513" uly="2313" lrx="1458" lry="2364" cert="0.95"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l032" type="line" ulx="1563" uly="2427" lrx="1941" lry="2472" cert="0.92"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l033" type="line" ulx="1447" uly="2494" lrx="1877" lry="2526" cert="0.77"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l034" type="line" ulx="2365" uly="3003" lrx="2504" lry="3044" cert="0.56"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l035" type="line" ulx="2336" uly="3040" lrx="2550" lry="3091" cert="0.10"/>
+      <zone xml:id="hamburg-stabi-sauerlandt_p012_l036" type="line" ulx="2325" uly="3091" lrx="2358" lry="3130" cert="0.91"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#hamburg-stabi-sauerlandt_p001" xml:id="hamburg-stabi-sauerlandt_pb001" cert="0.76"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l001"/><unclear cert="0.00">padı</unclear> <unclear cert="0.00">Hpeitle</unclear> <unclear cert="0.09">Wis</unclear> <unclear cert="0.09">fahr</unclear> <unclear cert="0.43">May</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l002"/><unclear cert="0.23">HLR</unclear> <unclear cert="0.30">SI</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l003"/>HAMBURG 5, den <date when="1933-03-25">25. März 1933.</date>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l004"/>Museum für Kunst und Gewerbe, Steinthorplatz. <unclear cert="0.09">nl</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l005"/><unclear cert="0.11">1</unclear> Internationaler Verband von Museumsbeamten. <unclear cert="0.06">97297</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l006"/><unclear cert="0.26">Vo</unclear> <unclear cert="0.00">tuQ</unclear> Großer <unclear cert="0.48">Museumsiliehstahl.</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l007"/>Im Museum für Kunst und Gewerbe, Hamburg, sind am
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l008"/>24. März zwischen 17'/ und 18 Uhr nachstehende Gegenstände
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l009"/>gestohlen: <unclear cert="0.41">or:</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l010"/>1. Vogel aus Goldblech geschnitten,
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l011"/>nur Hals und Kopf rund getrieben,
+      </ab>
+      <ab type="ocr" n="9.3">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l012"/>mit aufgelötetem gedrehten Golddraht
+      </ab>
+      <ab type="ocr" n="9.4">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l013"/><unclear cert="0.47">Y</unclear> X ıu ausgeziert und auf der Rückenfläche
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l014"/>mit vier spitzmandelförmigen flach
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l015"/>f X gewölbten weinroten Granaten besetzt.
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l016"/>Kaukasus, 2. bis <unclear cert="0.41">3.</unclear> <unclear cert="0.41">Jahrhundert</unclear> n.Chr.
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l017"/><unclear cert="0.25">Sx</unclear> iu (Abb. 1).
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l018"/><unclear cert="0.29">ru</unclear> |
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l019"/><unclear cert="0.00">D</unclear> 2. Goldener Fingerring mit antiker <unclear cert="0.28">E02.</unclear> <unclear cert="0.00">n</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l020"/><unclear cert="0.45">Ix</unclear> <unclear cert="0.24">IA</unclear> Gemme und Almandinen,langobardisch, 2 |
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l021"/>6. bis 7. Jahrhundert n. Chr. In den Stein | <unclear cert="0.48">Ms</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l022"/><unclear cert="0.41">IR</unclear> <unclear cert="0.32">mn“</unclear> eingeschnitten die Figur eines nach rechts <unclear cert="0.44">AN)</unclear> <unclear cert="0.00">0</unclear> <unclear cert="0.27">6</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l023"/><unclear cert="0.35">Ber</unclear> eilenden Kriegers mit Schild und Lanze <unclear cert="0.12">ei,</unclear> |
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l024"/>Ix <unclear cert="0.45">a4</unclear> (Abb. 2). <unclear cert="0.41">ä</unclear> N
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l025"/><unclear cert="0.01">Ixen</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l026"/><unclear cert="0.12">HK</unclear> |
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l027"/>3. Goldbrakteat mit behelmtem Kopf
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l028"/><unclear cert="0.07">I</unclear> <unclear cert="0.36">N</unclear> in geperltem Silberrand; 6. Jahr-
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p001_l029"/>hundert n. Chr. (Abb. <unclear cert="0.40">3%</unclear>
+      </ab>
+      <pb n="2" facs="#hamburg-stabi-sauerlandt_p002" xml:id="hamburg-stabi-sauerlandt_pb002" cert="0.73"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l001"/>12. Massiv
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l002"/>hundert
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l003"/>13. Golder
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l004"/><unclear cert="0.00">Völkerı</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l005"/><unclear cert="0.00">ee</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l006"/>Abb. 9 Abb. 10 14. Finger
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l007"/>Bronze:
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l008"/>15. Zwei
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l009"/>Steigbü
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l010"/>profilie
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l011"/>16. Kreuz
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l012"/>mit gol
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l013"/>goldete
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l014"/><unclear cert="0.11">Ir</unclear> <unclear cert="0.23">bis</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p002_l015"/><unclear cert="0.00">‚oe</unclear>
+      </ab>
+      <pb n="3" facs="#hamburg-stabi-sauerlandt_p003" xml:id="hamburg-stabi-sauerlandt_pb003" cert="0.78"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l001"/>u
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l002"/>| <unclear cert="0.50">TIIAMDIIDN</unclear> K Aan <unclear cert="0.33">9E</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l003"/><unclear cert="0.22">a</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l004"/>Ä <unclear cert="0.27">MAar</unclear> <unclear cert="0.12">1n992</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l005"/><unclear cert="0.15">)rplatz.</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l006"/>| <unclear cert="0.07">De</unclear> ‚en.
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l007"/>/ <unclear cert="0.24">EN</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l008"/><unclear cert="0.38">(en</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l009"/><unclear cert="0.24">DM</unclear> <unclear cert="0.37">7,</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l010"/>5 ıd am
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l011"/>stände
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l012"/>nn 12. Massiv-goldene Gürtelschnalle, langobardisch, 6. bis 8. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l013"/><unclear cert="0.35">nl</unclear> | hundert; Länge 9,4 cm (Abb. 12).
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l014"/><unclear cert="0.48">A</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l015"/>| 13. Goldener Fingerring mit oval-abgerundetem Almandin.
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l016"/>Völkerwanderungszeit.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l017"/>14. Fingerring aus einer doppelten Goldspirale. Ungarn,
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l018"/>Bronzezeit.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l019"/>15. Zwei sog. Lockenringe länglicher Form aus Ösenartig in
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l020"/>Steigbügelform zusammengebogenem Golde mit dachförmig
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l021"/>profilierten Hakenendigungen.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l022"/>16. Kreuz aus blauem Glasfluß
+      </ab>
+      <ab type="ocr" n="11.2">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l023"/>mit goldenem Kruzifix und ver-
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l024"/>goldeter Fassung; byzantinisch,
+      </ab>
+      <ab type="ocr" n="11.3">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l025"/>| <unclear cert="0.04">11.</unclear> <unclear cert="0.04">bis</unclear> 12. Jahrhundert (Abb. <unclear cert="0.40">3):</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p003_l026"/><unclear cert="0.00">Ve</unclear>
+      </ab>
+      <pb n="4" facs="#hamburg-stabi-sauerlandt_p004" xml:id="hamburg-stabi-sauerlandt_pb004" cert="0.89"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l001"/>17. Schachfigur eines Reiters aus Bergkristall; 11. Jahrhundert.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l002"/>18.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l003"/>19.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l004"/>20.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l005"/>21
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l006"/>Höhe 10,9 cm (Abb. 14).
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l007"/>Goldener Fingerring ausspiraligen Drähten gedreht. Gefunden
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l008"/>bei Aurich. Nordisch, 9. bis 10. Jahrhundert. Innere Weite <unclear cert="0.29">2,1</unclear> <unclear cert="0.29">cm.</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l009"/>Drei langobardische Goldmünzen des 8. Jahrhunderts.
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l010"/>Vorderseitig je mit <unclear cert="0.19">roh</unclear> stilisiertem Herrscherbrustbild mit
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l011"/>Reichsapfel. Rückseitig mit dem Stufenkreuz und Initial des
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l012"/>Herrschers. Süditalienische Münzprägung. Durchmesser: 1,4;
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l013"/>1,6; <unclear cert="0.00">2iem:</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l014"/>Goldener Fingerring mit viereckigem Smaragd. 13.bis14. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l015"/>hundert. Durchmesser: 1,4 cm.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l016"/>Zwei Goldohrgehänge mit eingelegten Almandinen, Filigran-
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l017"/>rosetten und rückseitig gestanztem Pfauenpaar. Byzanz, 7. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l018"/>hundert. Länge 7,3 cm.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l019"/><unclear cert="0.28">Te</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p004_l020"/>2:
+      </ab>
+      <pb n="5" facs="#hamburg-stabi-sauerlandt_p005" xml:id="hamburg-stabi-sauerlandt_pb005" cert="0.81"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l001"/><unclear cert="0.16">on</unclear> <unclear cert="0.21">a</unclear> <unclear cert="0.23">ET</unclear> <unclear cert="0.19">Aa</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l002"/><unclear cert="0.00">EITET</unclear> <unclear cert="0.00">EEEEE</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l003"/>22. Goldene Amulettkapsel aus Podgerica, byzantinisch, 12. Jahr- 4 <unclear cert="0.20">Aa</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l004"/>Länge 4 cm. if
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l005"/>hundert.
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l006"/>Frühchristlicher Reliquienanhänger. Gold, Spitzoval mit <unclear cert="0.11">ERBEN.</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l007"/><unclear cert="0.23">Del</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l008"/>eingelegter Heiligenfigur. Durchmesser <unclear cert="0.23">BT</unclear> <unclear cert="0.00">Stiı</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l009"/>Zwei schüsselförmige <unclear cert="0.39">byzantinische</unclear> Goldmünzen des
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l010"/>ıorplatz.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l011"/>11. Jahrhunderts. Die eine vorderseitig mit der Madonna, den
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l012"/>stehenden Kaiser krönend, rückseitig Christus auf einer Bank
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l013"/>thronend. Die andere mit Brustbild des Kaisers Michael VII
+      </ab>
+      <ab type="ocr" n="8.2">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l014"/>Ducas. Rückseitig mit Brustbild Christi. <unclear cert="0.05">ten.</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l015"/>24.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l016"/>25. Kleines Goldkreuz mit Almandin. Lango-
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l017"/>bardisch (Abb. 15).
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l018"/>ind am
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l019"/>:nstände
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l020"/>26. Kleiner rechteckiger Goldanhän-
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l021"/>ger mit Kreuz. Langobardisch
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l022"/>(Abb. 16a und b).
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l023"/>ndert
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l024"/>nden
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l025"/><unclear cert="0.16">I</unclear> <unclear cert="0.16">cm.</unclear> <unclear cert="0.00">a</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l026"/>Zweckdienliche Mitteilungen erbeten an die Geschäfts-
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l027"/>erts. <unclear cert="0.46">es</unclear> Internationalen Museenverbandes Hamburg 5, Museum
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l028"/><unclear cert="0.15">er</unclear> nst und Gewerbe, Steinthorplatz.
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l029"/>es <unclear cert="0.16">ic</unclear>
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l030"/>Dr.K. Hüseler,
+        <lb facs="#hamburg-stabi-sauerlandt_p005_l031"/>Schriftführer,
+      </ab>
+      <pb n="6" facs="#hamburg-stabi-sauerlandt_p006" xml:id="hamburg-stabi-sauerlandt_pb006" cert="0.80"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l001"/><unclear cert="0.00">V</unclear> <unclear cert="0.00">4</unclear> <unclear cert="0.30">DIA</unclear> <unclear cert="0.00">RESE</unclear> <unclear cert="0.00">REN.</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l002"/><unclear cert="0.00">Kuplilp</unclear> <unclear cert="0.40">HF</unclear> <unclear cert="0.00">Y</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l003"/><unclear cert="0.44">Ä</unclear> di <unclear cert="0.00">I_.1444</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l004"/>HAMBURG 5, den <date when="1933-03-25">25. März 1933.</date>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l005"/>Museum für Kunst und Gewerbe, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l006"/>Internationaler Verband von Museumsbeamten.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l007"/><unclear cert="0.20">1</unclear> au Großer Museumsdiehstahl.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l008"/><unclear cert="0.06">aa</unclear> Im Museum für Kunst und Gewerbe, Hamburg, sind am
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l009"/><unclear cert="0.00">T</unclear> <unclear cert="0.03">1udau,</unclear> 24. März zwischen 17'/s und 18 Uhr nachstehende Gegenstände
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l010"/>\ gestohlen:
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l011"/>1. Vogel aus Goldblech geschnitten,
+      </ab>
+      <ab type="ocr" n="8.2">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l012"/><unclear cert="0.45">Au</unclear> nur Hals und Kopf rund getrieben,
+      </ab>
+      <ab type="ocr" n="8.3">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l013"/>mit aufgelötetem gedrehten Golddraht
+      </ab>
+      <ab type="ocr" n="8.4">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l014"/>7 ausgeziert und auf der Rückenfläche
+      </ab>
+      <ab type="ocr" n="8.5">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l015"/>/x HA <unclear cert="0.26">ir</unclear> mit vier spitzmandelförmigen flach
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l016"/>gewölbten weinroten Granaten besetzt.
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l017"/>Kaukasus, 2. bis <unclear cert="0.18">3.</unclear> <unclear cert="0.18">Jahrhundert</unclear> n.Chr.
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l018"/>(Abb. 1).
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l019"/>2. Goldener Fingerring mit <unclear cert="0.00">antiker</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l020"/><unclear cert="0.40">TR</unclear> Gemme und Almandinen,langobardisch,
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l021"/>x m J 6. bis 7. Jahrhundert n. Chr. In den Stein
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l022"/>| eingeschnitten die Figur eines nach rechts
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l023"/>eilenden Kriegers mit Schild und Lanze
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l024"/>(Abb. 2).
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l025"/>= 9) 4 3. Goldbrakteat mit behelmtem Kopf
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l026"/>in geperltem Silberrand; 6. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l027"/>x <unclear cert="0.25">on</unclear> hundert n. Chr. (Abb. 3).
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l028"/><unclear cert="0.29">l</unclear> N
+        <lb facs="#hamburg-stabi-sauerlandt_p006_l029"/><unclear cert="0.39">x</unclear> I
+      </ab>
+      <pb n="7" facs="#hamburg-stabi-sauerlandt_p007" xml:id="hamburg-stabi-sauerlandt_pb007" cert="0.83"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l001"/>4. Goldbrakteat mit breiter, <unclear cert="0.20">Be.</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l002"/>Öse und geperltem Rand <unclear cert="0.00">(Da</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l003"/>etwa 2,6 cm). Stark stilisierte <unclear cert="0.00">Darste</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l004"/>lung: Reiter, vor dessen Gesicht eu
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l005"/>Vogel mit starkem Hakenschnabel sitzt.
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l006"/>6. Jahrhundert n. Chr. (Abb. 4).
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l007"/>5, Großer GoldbrakteatmitRollen-
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l008"/>öse und der Darstellung eines
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l009"/>Reiters, mit übergroßem Kopf in
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l010"/>ornamentaler Schmuckumrahmung.
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l011"/>6. Jahrhundert n. Chr. (Abb. 5).
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l012"/>6. Goldbrakteat mit Rollenöse und Flechtrand;
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l013"/>Darstellung eines Reiters nach links. 6. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l014"/>hundert n. Chr. (Abb. 6).
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l015"/><unclear cert="0.38">FR</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l016"/>£
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l017"/><unclear cert="0.08">N</unclear> <unclear cert="0.22">GE</unclear> <unclear cert="0.18">A</unclear> <unclear cert="0.44">7</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l018"/><unclear cert="0.44">N</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l019"/>7. Gewundener <unclear cert="0.00">goldener</unclear> Armri
+        <lb facs="#hamburg-stabi-sauerlandt_p007_l020"/><unclear cert="0.00">Sg.</unclear> „Torques« (Abb. 7).
+      </ab>
+      <pb n="8" facs="#hamburg-stabi-sauerlandt_p008" xml:id="hamburg-stabi-sauerlandt_pb008" cert="0.93"/>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l001"/>. Langobardischer Grabfund, 6. bis 8. Jahrhundert, umfassend:
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l002"/>a) glattes goldenes Beschlagstück mit Strich-Punktverzierungen,
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l003"/>b) Knäuel flachen Goldlahnes (dünnster Golddraht), c) kleines
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l004"/>Goldkreuz mit eingelegten Almandinplättchen und mit Perlen
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l005"/>behängt, d) aus dünnem Goldblech gestanztes Kreuz mit wurm-
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l006"/>artigem Bandornament auf den waagerechten Kreuzarmen und
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l007"/>der thronenden Madonna, e) Rundovaler Goldanhänger mit
+        <lb facs="#hamburg-stabi-sauerlandt_p008_l008"/>Darstellung der drei Grazien. Diese Stücke siehe Abb. 8.
+      </ab>
+      <pb n="9" facs="#hamburg-stabi-sauerlandt_p009" xml:id="hamburg-stabi-sauerlandt_pb009" cert="0.88"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p009_l001"/>Abb. 10
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p009_l002"/>Abb. 9
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p009_l003"/>Abb. 11
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p009_l004"/>he Goldblechkreuze (Abb.9 11).
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p009_l005"/>Drei dünne langobardise
+      </ab>
+      <pb n="10" facs="#hamburg-stabi-sauerlandt_p010" xml:id="hamburg-stabi-sauerlandt_pb010" cert="0.80"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l001"/><unclear cert="0.00">DAR.</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l002"/><unclear cert="0.37">ia</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l003"/>12.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l004"/>13.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l005"/>14.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l006"/>153
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l007"/><unclear cert="0.44">1</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l008"/><unclear cert="0.00">H</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l009"/><unclear cert="0.18">3</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l010"/>1
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l011"/><unclear cert="0.45">N</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l012"/><unclear cert="0.08">10%</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l013"/>mit goldenem Kruzifix und ver-
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l014"/>goldeter Fassung; byzantinisch,
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l015"/><unclear cert="0.00">n</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l016"/><unclear cert="0.32">S</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l017"/>R
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l018"/><unclear cert="0.36">S</unclear>
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l019"/>Massiv-goldene Gürtelschnalle, langobardisch, 6. bis 8. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l020"/>hundert; Länge 9,4 cm (Abb. 12).
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l021"/>Goldener Fingerring mit oval-abgerundetem Almandin.
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l022"/>Völkerwanderungszeit.
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l023"/>Fingerring aus einer doppelten Goldspirale. Ungarn,
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l024"/>Bronzezeit.
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l025"/>Zwei sog. Lockenringe länglicher Form aus ösenartig in
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l026"/>Steigbügelform zusammengebogenem Golde mit dachförmig
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l027"/>profilierten Hakenendigungen.
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l028"/>Kreuz aus blauem Glasfluß
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p010_l029"/>12. Jahrhundert <unclear cert="0.00">(Abb.</unclear> <unclear cert="0.00">13).</unclear>
+      </ab>
+      <pb n="11" facs="#hamburg-stabi-sauerlandt_p011" xml:id="hamburg-stabi-sauerlandt_pb011" cert="0.82"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l001"/>]
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l002"/><unclear cert="0.36">Es</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l003"/><unclear cert="0.26">ae</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l004"/><unclear cert="0.05">pi</unclear> <unclear cert="0.35">Zu</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l005"/><unclear cert="0.31">BIS</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l006"/><unclear cert="0.21">ia</unclear> &amp;:
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l007"/><unclear cert="0.29">RE</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l008"/><unclear cert="0.00">2)</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l009"/>2 <unclear cert="0.22">RER</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l010"/><unclear cert="0.07">A</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l011"/>4
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l012"/><unclear cert="0.12">er</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l013"/>17. Schachfigur eines Reiters aus Bergkristall; 11. Jahrhundert.
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l014"/>Höhe <unclear cert="0.44">10,9</unclear> <unclear cert="0.44">cm</unclear> (Abb. 14).
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l015"/>18. Goldener Fingerring ausspiraligen Drähtengedreht. Gefunden
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l016"/>bei Aurich. Nordisch, 9. bis 10. Jahrhundert. Innere Weite 2,1 cm.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l017"/>19. Drei langobardische Goldmünzen des 8. Jahrhunderts.
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l018"/>Vorderseitig .je mit roh <unclear cert="0.40">stilisiertem</unclear> Herrscherbrustbild mit
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l019"/>Reichsapfel. Rückseitig mit dem Stufenkreuz und Initial des
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l020"/>Herrschers. Süditalienische Münzprägung. Durchmesser: 1,4;
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l021"/>1,6; 2cm:
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l022"/>20. Goldener Fingerring mit viereckigem Smaragd. 13.bis 14. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l023"/>hundert. Durchmesser: 1,4 cm.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l024"/>21. Zwei Goldohrgehänge mit eingelegten Almandinen, Filigran-
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l025"/>rosetten und rückseitig gestanztem Pfauenpaar. Byzanz, 7. Jahr-
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l026"/>hundert. Länge 7,3 cm.
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l027"/>|
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l028"/><unclear cert="0.00">ı</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l029"/>|
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l030"/>|
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l031"/><unclear cert="0.46">Bi</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l032"/>|
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l033"/><unclear cert="0.32">TE</unclear> <unclear cert="0.43">ee</unclear>
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l034"/><unclear cert="0.00">l</unclear>
+      </ab>
+      <ab type="ocr" n="23.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l035"/>22. Goldene <unclear cert="0.37">A:</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l036"/>hundert. L
+      </ab>
+      <ab type="ocr" n="24.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l037"/>23. Frühchris
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l038"/>eingelegter
+      </ab>
+      <ab type="ocr" n="25.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l039"/>24. Zwei schi
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l040"/>11. Jahrhur
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l041"/>stehenden
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l042"/>thronend.
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l043"/>Ducas. Ri
+      </ab>
+      <ab type="ocr" n="26.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l044"/>25. Kleines (
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l045"/>bardisch (
+      </ab>
+      <ab type="ocr" n="27.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l046"/>26. Kleiner
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l047"/>ger m
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l048"/>(Abb. 16
+      </ab>
+      <ab type="ocr" n="28.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l049"/>ZN
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l050"/>stelle de
+        <lb facs="#hamburg-stabi-sauerlandt_p011_l051"/>für Kur
+      </ab>
+      <pb n="12" facs="#hamburg-stabi-sauerlandt_p012" xml:id="hamburg-stabi-sauerlandt_pb012" cert="0.87"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l001"/>lert.
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l002"/>den
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l003"/>cm.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l004"/><unclear cert="0.43">TS.</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l005"/>mit
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l006"/>des
+      </ab>
+      <ab type="ocr" n="3.2">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l007"/>„4;
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l008"/>ER
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l009"/><unclear cert="0.00">Uupiehjdntr</unclear> | <unclear cert="0.00">epfR</unclear> <unclear cert="0.00">haıc</unclear> <unclear cert="0.45">TE</unclear> <unclear cert="0.33">GL</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l010"/>12.17 498
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l011"/>22. Goldene Amulettkapsel aus Podgerica, byzantinisch, 12. Jahr-
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l012"/>23.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l013"/>24.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l014"/>25.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l015"/>26.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l016"/>hundert. Länge 4 cm.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l017"/>Frühchristlicher Reliquienanhänger. Gold, Spitzoval mit
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l018"/>eingelegter Heiligenfigur. Durchmesser 1,7 cm.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l019"/>Zwei schüsselförmige byzantinische Goldmünzen des
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l020"/>11. Jahrhunderts. Die eine vorderseitig mit der Madonna, den
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l021"/>stehenden Kaiser Krönend, rückseitig Christus auf einer Bank
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l022"/>thronend. Die andere mit Brustbild des Kaisers Michael VII
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l023"/>Ducas. Rückseitig mit Brustbild Christi.
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l024"/>Kleines Goldkreuz mit Almandin. Lango-
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l025"/>bardisch (Abb. 15).
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l026"/>Kleiner rechteckiger Goldanhän-
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l027"/>ger mit Kreuz. Langobardisch
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l028"/>(Abb. 16a und b).
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l029"/>Zweckdienliche Mitteilungen erbeten an die Geschäfts-
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l030"/>stelle des Internationalen Museenverbandes Hamburg 5, Museum
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l031"/>für Kunst und Gewerbe, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l032"/>Dr. K. Hüseler,
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l033"/>! Schriftführer.
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l034"/><unclear cert="0.18">a</unclear> 4 7
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l035"/><unclear cert="0.10">WVHLA-</unclear>
+        <lb facs="#hamburg-stabi-sauerlandt_p012_l036"/>7
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

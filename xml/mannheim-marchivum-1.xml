@@ -1,0 +1,2264 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="mannheim-marchivum-1" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Mannheim, MARCHIVUM (Teil 1)</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="26">26 Seiten</measure>
+        <measure unit="words" quantity="4007">4007 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Mannheim</settlement>
+            <repository>MARCHIVUM Mannheim</repository>
+            <collection>Diebstahlsanzeigen, Teil 1</collection>
+            <idno type="dateiname">Mannheim_Marchivum_Diebstahlanzeigen.pdf</idno>
+          </msIdentifier>
+          <physDesc>
+            <objectDesc>
+              <p>Im Fuß der Seiten steht der Dateiname des Archiv-Digitalisats (z. B. 31_1969_00026.pdf).</p>
+            </objectDesc>
+          </physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="mannheim-marchivum-1_p001" n="1" ulx="0" uly="0" lrx="2497" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p001.jpg" mimeType="image/jpeg" width="1176px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l001" type="line" ulx="425" uly="277" lrx="2029" lry="397" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l002" type="line" ulx="842" uly="484" lrx="1611" lry="602" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l003" type="line" ulx="317" uly="1157" lrx="2126" lry="1398" cert="0.48"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l004" type="line" ulx="316" uly="1552" lrx="489" lry="1628" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l005" type="line" ulx="1149" uly="2531" lrx="2089" lry="2570" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l006" type="line" ulx="1620" uly="2610" lrx="1979" lry="2657" cert="0.48"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l007" type="line" ulx="1148" uly="2628" lrx="2006" lry="2699" cert="0.22"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l008" type="line" ulx="316" uly="2790" lrx="2045" lry="2891" cert="0.67"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l009" type="line" ulx="317" uly="3123" lrx="475" lry="3175" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p001_l010" type="line" ulx="897" uly="3282" lrx="1585" lry="3355" cert="0.86"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p002" n="2" ulx="0" uly="0" lrx="2220" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p002.jpg" mimeType="image/jpeg" width="1045px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l001" type="line" ulx="0" uly="3348" lrx="103" lry="3396" cert="0.61"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l002" type="line" ulx="199" uly="278" lrx="1812" lry="365" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l003" type="line" ulx="773" uly="383" lrx="1358" lry="426" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l004" type="line" ulx="319" uly="463" lrx="1815" lry="496" cert="0.74"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l005" type="line" ulx="1069" uly="649" lrx="1799" lry="686" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l006" type="line" ulx="652" uly="875" lrx="1481" lry="1005" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l007" type="line" ulx="213" uly="971" lrx="260" lry="1019" cert="0.72"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l008" type="line" ulx="163" uly="1054" lrx="1878" lry="1172" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l009" type="line" ulx="252" uly="1185" lrx="1877" lry="1241" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l010" type="line" ulx="254" uly="1255" lrx="541" lry="1301" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l011" type="line" ulx="258" uly="1370" lrx="1879" lry="1435" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l012" type="line" ulx="331" uly="1439" lrx="1874" lry="1484" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l013" type="line" ulx="328" uly="1507" lrx="1877" lry="1562" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l014" type="line" ulx="329" uly="1576" lrx="1877" lry="1631" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l015" type="line" ulx="327" uly="1644" lrx="1794" lry="1699" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l016" type="line" ulx="252" uly="1781" lrx="1878" lry="1836" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l017" type="line" ulx="327" uly="1849" lrx="1876" lry="1907" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l018" type="line" ulx="328" uly="1918" lrx="1875" lry="1972" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l019" type="line" ulx="327" uly="1986" lrx="1876" lry="2041" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l020" type="line" ulx="334" uly="2054" lrx="1877" lry="2102" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l021" type="line" ulx="328" uly="2124" lrx="1508" lry="2175" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l022" type="line" ulx="147" uly="2261" lrx="1877" lry="2377" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l023" type="line" ulx="255" uly="2388" lrx="1877" lry="2444" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l024" type="line" ulx="255" uly="2457" lrx="1255" lry="2504" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l025" type="line" ulx="1359" uly="2595" lrx="1875" lry="2646" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p002_l026" type="line" ulx="741" uly="3283" lrx="1419" lry="3354" cert="0.86"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p003" n="3" ulx="0" uly="0" lrx="2177" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p003.jpg" mimeType="image/jpeg" width="1025px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l001" type="line" ulx="0" uly="3348" lrx="91" lry="3396" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l002" type="line" ulx="310" uly="240" lrx="1819" lry="296" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l003" type="line" ulx="210" uly="289" lrx="256" lry="331" cert="0.11"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l004" type="line" ulx="769" uly="348" lrx="1360" lry="391" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l005" type="line" ulx="309" uly="427" lrx="1819" lry="461" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l006" type="line" ulx="1067" uly="615" lrx="1805" lry="652" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l007" type="line" ulx="645" uly="848" lrx="1485" lry="970" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l008" type="line" ulx="201" uly="949" lrx="248" lry="991" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l009" type="line" ulx="139" uly="1046" lrx="1883" lry="1146" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l010" type="line" ulx="243" uly="1156" lrx="1883" lry="1212" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l011" type="line" ulx="244" uly="1227" lrx="534" lry="1271" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l012" type="line" ulx="243" uly="1341" lrx="1885" lry="1398" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l013" type="line" ulx="320" uly="1412" lrx="1881" lry="1460" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l014" type="line" ulx="319" uly="1481" lrx="1882" lry="1537" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l015" type="line" ulx="317" uly="1550" lrx="1882" lry="1607" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l016" type="line" ulx="317" uly="1620" lrx="1799" lry="1675" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l017" type="line" ulx="241" uly="1757" lrx="1883" lry="1813" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l018" type="line" ulx="318" uly="1827" lrx="1883" lry="1885" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l019" type="line" ulx="319" uly="1897" lrx="1881" lry="1954" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l020" type="line" ulx="318" uly="1965" lrx="1883" lry="2024" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l021" type="line" ulx="323" uly="2035" lrx="1882" lry="2082" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l022" type="line" ulx="322" uly="2105" lrx="1510" lry="2156" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l023" type="line" ulx="331" uly="2300" lrx="1882" lry="2359" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l024" type="line" ulx="244" uly="2369" lrx="1882" lry="2425" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l025" type="line" ulx="243" uly="2439" lrx="1254" lry="2487" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l026" type="line" ulx="1358" uly="2578" lrx="1881" lry="2632" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p003_l027" type="line" ulx="735" uly="3281" lrx="1420" lry="3353" cert="0.48"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p004" n="4" ulx="0" uly="0" lrx="2153" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p004.jpg" mimeType="image/jpeg" width="1014px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l001" type="line" ulx="0" uly="3347" lrx="78" lry="3396" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l002" type="line" ulx="328" uly="249" lrx="1815" lry="304" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l003" type="line" ulx="195" uly="298" lrx="237" lry="342" cert="0.40"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l004" type="line" ulx="818" uly="349" lrx="1335" lry="396" cert="0.65"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l005" type="line" ulx="340" uly="435" lrx="1807" lry="469" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l006" type="line" ulx="1128" uly="584" lrx="1812" lry="620" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l007" type="line" ulx="1394" uly="816" lrx="1413" lry="835" cert="0.74"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l008" type="line" ulx="615" uly="815" lrx="1537" lry="932" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l009" type="line" ulx="187" uly="955" lrx="234" lry="998" cert="0.69"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l010" type="line" ulx="140" uly="1001" lrx="1681" lry="1126" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l011" type="line" ulx="797" uly="1128" lrx="1358" lry="1219" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l012" type="line" ulx="381" uly="1287" lrx="1893" lry="1347" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l013" type="line" ulx="261" uly="1354" lrx="1893" lry="1413" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l014" type="line" ulx="261" uly="1425" lrx="1898" lry="1485" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l015" type="line" ulx="260" uly="1495" lrx="1897" lry="1550" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l016" type="line" ulx="261" uly="1562" lrx="1340" lry="1623" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l017" type="line" ulx="403" uly="2747" lrx="1894" lry="2802" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l018" type="line" ulx="268" uly="2815" lrx="1896" lry="2872" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l019" type="line" ulx="265" uly="2885" lrx="1090" lry="2940" cert="0.75"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l020" type="line" ulx="1305" uly="2967" lrx="1893" lry="3008" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p004_l021" type="line" ulx="727" uly="3281" lrx="1412" lry="3354" cert="0.46"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p005" n="5" ulx="0" uly="0" lrx="2185" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p005.jpg" mimeType="image/jpeg" width="1028px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l001" type="line" ulx="0" uly="3348" lrx="104" lry="3396" cert="0.62"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l002" type="line" ulx="350" uly="304" lrx="1835" lry="360" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l003" type="line" ulx="857" uly="405" lrx="1355" lry="444" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l004" type="line" ulx="360" uly="490" lrx="1826" lry="525" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l005" type="line" ulx="1201" uly="636" lrx="1832" lry="683" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l006" type="line" ulx="635" uly="869" lrx="1552" lry="988" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l007" type="line" ulx="420" uly="1077" lrx="1909" lry="1118" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l008" type="line" ulx="288" uly="1145" lrx="1909" lry="1194" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l009" type="line" ulx="287" uly="1213" lrx="1910" lry="1268" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l010" type="line" ulx="287" uly="1283" lrx="1570" lry="1338" cert="0.62"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l011" type="line" ulx="423" uly="1364" lrx="1759" lry="1421" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l012" type="line" ulx="706" uly="1778" lrx="819" lry="1825" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l013" type="line" ulx="636" uly="1792" lrx="1438" lry="1945" cert="0.27"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l014" type="line" ulx="596" uly="1904" lrx="1450" lry="2027" cert="0.27"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l015" type="line" ulx="584" uly="1972" lrx="1504" lry="2141" cert="0.36"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l016" type="line" ulx="590" uly="2112" lrx="1121" lry="2245" cert="0.23"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l017" type="line" ulx="1164" uly="2467" lrx="1169" lry="2481" cert="0.08"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l018" type="line" ulx="1015" uly="2478" lrx="1065" lry="2503" cert="0.46"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l019" type="line" ulx="422" uly="2770" lrx="1909" lry="2824" cert="0.76"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l020" type="line" ulx="287" uly="2837" lrx="1906" lry="2893" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l021" type="line" ulx="286" uly="2905" lrx="1795" lry="2949" cert="0.73"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l022" type="line" ulx="1456" uly="2987" lrx="1907" lry="3042" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p005_l023" type="line" ulx="751" uly="3282" lrx="1434" lry="3353" cert="0.85"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p006" n="6" ulx="0" uly="0" lrx="2189" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p006.jpg" mimeType="image/jpeg" width="1030px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l001" type="line" ulx="0" uly="3348" lrx="107" lry="3396" cert="0.70"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l002" type="line" ulx="355" uly="226" lrx="1831" lry="289" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l003" type="line" ulx="846" uly="330" lrx="1347" lry="377" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l004" type="line" ulx="368" uly="410" lrx="1826" lry="452" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l005" type="line" ulx="1367" uly="565" lrx="1829" lry="603" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l006" type="line" ulx="638" uly="787" lrx="1554" lry="910" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l007" type="line" ulx="290" uly="970" lrx="1910" lry="1025" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l008" type="line" ulx="289" uly="1038" lrx="1911" lry="1099" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l009" type="line" ulx="285" uly="1106" lrx="1906" lry="1174" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l010" type="line" ulx="286" uly="1175" lrx="1906" lry="1235" cert="0.73"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l011" type="line" ulx="286" uly="1244" lrx="1906" lry="1306" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l012" type="line" ulx="414" uly="2763" lrx="1898" lry="2823" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l013" type="line" ulx="279" uly="2830" lrx="1891" lry="2891" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l014" type="line" ulx="279" uly="2898" lrx="1730" lry="2959" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l015" type="line" ulx="1446" uly="2987" lrx="1894" lry="3042" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p006_l016" type="line" ulx="750" uly="3283" lrx="1428" lry="3354" cert="0.81"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p007" n="7" ulx="0" uly="0" lrx="2172" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p007.jpg" mimeType="image/jpeg" width="1022px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l001" type="line" ulx="0" uly="3348" lrx="83" lry="3395" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l002" type="line" ulx="322" uly="238" lrx="1807" lry="295" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l003" type="line" ulx="828" uly="326" lrx="1330" lry="366" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l004" type="line" ulx="333" uly="402" lrx="1803" lry="436" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l005" type="line" ulx="1280" uly="519" lrx="1823" lry="550" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l006" type="line" ulx="608" uly="714" lrx="1530" lry="828" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l007" type="line" ulx="257" uly="886" lrx="1889" lry="945" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l008" type="line" ulx="298" uly="944" lrx="1868" lry="987" cert="0.66"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l009" type="line" ulx="254" uly="1001" lrx="1891" lry="1056" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l010" type="line" ulx="255" uly="1060" lrx="1892" lry="1115" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l011" type="line" ulx="255" uly="1114" lrx="1889" lry="1177" cert="0.71"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l012" type="line" ulx="543" uly="2483" lrx="558" lry="2603" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l013" type="line" ulx="262" uly="2657" lrx="1895" lry="2704" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l014" type="line" ulx="265" uly="2715" lrx="1892" lry="2777" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l015" type="line" ulx="261" uly="2778" lrx="1017" lry="2821" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l016" type="line" ulx="401" uly="2868" lrx="1896" lry="2925" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l017" type="line" ulx="264" uly="2925" lrx="1895" lry="2984" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l018" type="line" ulx="263" uly="2986" lrx="1719" lry="3043" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l019" type="line" ulx="1443" uly="3065" lrx="1895" lry="3117" cert="0.62"/>
+      <zone xml:id="mannheim-marchivum-1_p007_l020" type="line" ulx="727" uly="3282" lrx="1410" lry="3354" cert="0.74"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p008" n="8" ulx="0" uly="0" lrx="2225" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p008.jpg" mimeType="image/jpeg" width="1047px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l001" type="line" ulx="0" uly="3348" lrx="128" lry="3396" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l002" type="line" ulx="368" uly="217" lrx="1841" lry="276" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l003" type="line" ulx="851" uly="304" lrx="1365" lry="355" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l004" type="line" ulx="377" uly="378" lrx="1833" lry="416" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l005" type="line" ulx="1294" uly="509" lrx="1852" lry="545" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l006" type="line" ulx="649" uly="725" lrx="1561" lry="847" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l007" type="line" ulx="303" uly="896" lrx="1913" lry="950" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l008" type="line" ulx="245" uly="961" lrx="1914" lry="1022" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l009" type="line" ulx="299" uly="1031" lrx="1913" lry="1095" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l010" type="line" ulx="301" uly="1101" lrx="1779" lry="1158" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l011" type="line" ulx="296" uly="2636" lrx="1901" lry="2703" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l012" type="line" ulx="429" uly="2765" lrx="1906" lry="2825" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l013" type="line" ulx="293" uly="2828" lrx="1905" lry="2892" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l014" type="line" ulx="296" uly="2901" lrx="1729" lry="2952" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l015" type="line" ulx="1455" uly="2987" lrx="1902" lry="3038" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p008_l016" type="line" ulx="774" uly="3283" lrx="1454" lry="3353" cert="0.42"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p009" n="9" ulx="0" uly="0" lrx="2191" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p009.jpg" mimeType="image/jpeg" width="1031px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l001" type="line" ulx="332" uly="227" lrx="1813" lry="283" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l002" type="line" ulx="227" uly="311" lrx="1336" lry="372" cert="0.68"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l003" type="line" ulx="344" uly="388" lrx="1804" lry="423" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l004" type="line" ulx="1294" uly="515" lrx="1824" lry="549" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l005" type="line" ulx="617" uly="750" lrx="1534" lry="867" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l006" type="line" ulx="265" uly="922" lrx="1887" lry="978" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l007" type="line" ulx="269" uly="992" lrx="1885" lry="1034" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l008" type="line" ulx="269" uly="1060" lrx="1886" lry="1102" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l009" type="line" ulx="266" uly="1127" lrx="1889" lry="1187" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l010" type="line" ulx="266" uly="1195" lrx="1889" lry="1238" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l011" type="line" ulx="268" uly="1261" lrx="1886" lry="1329" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l012" type="line" ulx="403" uly="2729" lrx="1886" lry="2784" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l013" type="line" ulx="264" uly="2797" lrx="1889" lry="2854" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l014" type="line" ulx="273" uly="2866" lrx="1884" lry="2923" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l015" type="line" ulx="272" uly="2935" lrx="1274" lry="2993" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l016" type="line" ulx="1431" uly="2993" lrx="1883" lry="3048" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p009_l017" type="line" ulx="754" uly="3282" lrx="1432" lry="3355" cert="0.86"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p010" n="10" ulx="0" uly="0" lrx="2723" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p010.jpg" mimeType="image/jpeg" width="1282px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l001" type="line" ulx="1619" uly="323" lrx="2183" lry="371" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l002" type="line" ulx="514" uly="627" lrx="2020" lry="701" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l003" type="line" ulx="556" uly="799" lrx="1442" lry="841" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l004" type="line" ulx="561" uly="885" lrx="2188" lry="950" cert="0.76"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l005" type="line" ulx="516" uly="941" lrx="2126" lry="1007" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l006" type="line" ulx="559" uly="1019" lrx="1222" lry="1064" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l007" type="line" ulx="518" uly="1077" lrx="1224" lry="1120" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l008" type="line" ulx="517" uly="1130" lrx="1223" lry="1173" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l009" type="line" ulx="518" uly="1184" lrx="1223" lry="1231" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l010" type="line" ulx="520" uly="1237" lrx="1224" lry="1289" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l011" type="line" ulx="519" uly="1296" lrx="1224" lry="1343" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l012" type="line" ulx="519" uly="1350" lrx="1223" lry="1391" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l013" type="line" ulx="521" uly="1402" lrx="1223" lry="1452" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l014" type="line" ulx="522" uly="1456" lrx="1224" lry="1501" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l015" type="line" ulx="522" uly="1508" lrx="1223" lry="1562" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l016" type="line" ulx="521" uly="1570" lrx="1223" lry="1609" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l017" type="line" ulx="522" uly="1620" lrx="1225" lry="1676" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l018" type="line" ulx="521" uly="1672" lrx="1224" lry="1720" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l019" type="line" ulx="522" uly="1724" lrx="1224" lry="1772" cert="0.60"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l020" type="line" ulx="522" uly="1781" lrx="1226" lry="1831" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l021" type="line" ulx="524" uly="1836" lrx="1227" lry="1881" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l022" type="line" ulx="522" uly="1891" lrx="1227" lry="1936" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l023" type="line" ulx="522" uly="1942" lrx="1228" lry="1988" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l024" type="line" ulx="525" uly="1997" lrx="1226" lry="2044" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l025" type="line" ulx="522" uly="2053" lrx="1229" lry="2099" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l026" type="line" ulx="526" uly="2105" lrx="1230" lry="2152" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l027" type="line" ulx="526" uly="2161" lrx="1083" lry="2212" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l028" type="line" ulx="570" uly="2215" lrx="1232" lry="2260" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l029" type="line" ulx="525" uly="2277" lrx="828" lry="2318" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l030" type="line" ulx="570" uly="2315" lrx="2196" lry="2387" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l031" type="line" ulx="525" uly="2370" lrx="2197" lry="2438" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l032" type="line" ulx="526" uly="2422" lrx="2197" lry="2490" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l033" type="line" ulx="526" uly="2487" lrx="1758" lry="2543" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l034" type="line" ulx="572" uly="2542" lrx="2198" lry="2609" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l035" type="line" ulx="529" uly="2597" lrx="2198" lry="2671" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l036" type="line" ulx="528" uly="2682" lrx="809" lry="2723" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p010_l037" type="line" ulx="1006" uly="3292" lrx="1768" lry="3372" cert="0.81"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p011" n="11" ulx="0" uly="0" lrx="2726" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p011.jpg" mimeType="image/jpeg" width="1283px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p011_l001" type="line" ulx="526" uly="353" lrx="2192" lry="381" cert="0.61"/>
+      <zone xml:id="mannheim-marchivum-1_p011_l002" type="line" ulx="526" uly="386" lrx="1067" lry="415" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p011_l003" type="line" ulx="534" uly="2863" lrx="2194" lry="2890" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p011_l004" type="line" ulx="537" uly="2899" lrx="1034" lry="2919" cert="0.52"/>
+      <zone xml:id="mannheim-marchivum-1_p011_l005" type="line" ulx="534" uly="3006" lrx="2197" lry="3049" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p011_l006" type="line" ulx="964" uly="3292" lrx="1724" lry="3372" cert="0.84"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p012" n="12" ulx="0" uly="0" lrx="2722" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p012.jpg" mimeType="image/jpeg" width="1281px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l001" type="line" ulx="430" uly="380" lrx="2062" lry="405" cert="0.75"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l002" type="line" ulx="432" uly="413" lrx="1926" lry="442" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l003" type="line" ulx="968" uly="890" lrx="1014" lry="898" cert="0.63"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l004" type="line" ulx="699" uly="893" lrx="1614" lry="948" cert="0.17"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l005" type="line" ulx="674" uly="914" lrx="1598" lry="982" cert="0.32"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l006" type="line" ulx="1760" uly="1209" lrx="1766" lry="1220" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l007" type="line" ulx="1759" uly="1312" lrx="1792" lry="1326" cert="0.37"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l008" type="line" ulx="1760" uly="1351" lrx="1805" lry="1453" cert="0.52"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l009" type="line" ulx="1791" uly="1420" lrx="1796" lry="1431" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l010" type="line" ulx="1777" uly="1467" lrx="1798" lry="1490" cert="0.38"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l011" type="line" ulx="1776" uly="1592" lrx="1794" lry="1602" cert="0.61"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l012" type="line" ulx="1773" uly="1618" lrx="1788" lry="1628" cert="0.13"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l013" type="line" ulx="1752" uly="1650" lrx="1765" lry="1664" cert="0.48"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l014" type="line" ulx="1760" uly="1705" lrx="1796" lry="1771" cert="0.37"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l015" type="line" ulx="1790" uly="1700" lrx="1800" lry="1739" cert="0.47"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l016" type="line" ulx="1759" uly="1774" lrx="1800" lry="1834" cert="0.35"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l017" type="line" ulx="1756" uly="1840" lrx="1813" lry="2024" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l018" type="line" ulx="425" uly="2876" lrx="2051" lry="2904" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l019" type="line" ulx="425" uly="2909" lrx="1980" lry="2935" cert="0.75"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l020" type="line" ulx="425" uly="3015" lrx="2076" lry="3072" cert="0.22"/>
+      <zone xml:id="mannheim-marchivum-1_p012_l021" type="line" ulx="964" uly="3293" lrx="1718" lry="3373" cert="0.81"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p013" n="13" ulx="0" uly="0" lrx="2734" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p013.jpg" mimeType="image/jpeg" width="1287px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l001" type="line" ulx="559" uly="328" lrx="1090" lry="370" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l002" type="line" ulx="562" uly="576" lrx="2021" lry="645" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l003" type="line" ulx="611" uly="731" lrx="1959" lry="783" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l004" type="line" ulx="605" uly="830" lrx="2245" lry="893" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l005" type="line" ulx="566" uly="886" lrx="2245" lry="944" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l006" type="line" ulx="572" uly="955" lrx="1070" lry="998" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l007" type="line" ulx="1577" uly="1006" lrx="2246" lry="1052" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l008" type="line" ulx="1536" uly="1061" lrx="2246" lry="1107" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l009" type="line" ulx="1537" uly="1116" lrx="2245" lry="1154" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l010" type="line" ulx="1537" uly="1170" lrx="2245" lry="1216" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l011" type="line" ulx="1539" uly="1224" lrx="2247" lry="1264" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l012" type="line" ulx="1537" uly="1279" lrx="2248" lry="1324" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l013" type="line" ulx="1540" uly="1336" lrx="2246" lry="1374" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l014" type="line" ulx="1539" uly="1388" lrx="2248" lry="1429" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l015" type="line" ulx="1543" uly="1443" lrx="2248" lry="1484" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l016" type="line" ulx="1539" uly="1498" lrx="2250" lry="1539" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l017" type="line" ulx="1539" uly="1553" lrx="2248" lry="1599" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l018" type="line" ulx="1539" uly="1607" lrx="2250" lry="1647" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l019" type="line" ulx="1539" uly="1661" lrx="2252" lry="1712" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l020" type="line" ulx="1540" uly="1717" lrx="2251" lry="1758" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l021" type="line" ulx="1541" uly="1770" lrx="2252" lry="1815" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l022" type="line" ulx="1542" uly="1826" lrx="2251" lry="1869" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l023" type="line" ulx="1542" uly="1879" lrx="2252" lry="1924" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l024" type="line" ulx="1542" uly="1935" lrx="2252" lry="1973" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l025" type="line" ulx="1542" uly="1989" lrx="2253" lry="2034" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l026" type="line" ulx="1539" uly="2044" lrx="2254" lry="2096" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l027" type="line" ulx="1542" uly="2101" lrx="2092" lry="2138" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l028" type="line" ulx="1584" uly="2154" lrx="2252" lry="2192" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l029" type="line" ulx="1584" uly="2207" lrx="2254" lry="2253" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l030" type="line" ulx="1543" uly="2262" lrx="2248" lry="2306" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l031" type="line" ulx="581" uly="2316" lrx="2255" lry="2369" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l032" type="line" ulx="583" uly="2370" lrx="2256" lry="2424" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l033" type="line" ulx="582" uly="2426" lrx="2107" lry="2475" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l034" type="line" ulx="623" uly="2491" lrx="2258" lry="2537" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l035" type="line" ulx="584" uly="2548" lrx="2258" lry="2600" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l036" type="line" ulx="583" uly="2612" lrx="962" lry="2654" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l037" type="line" ulx="1619" uly="2998" lrx="2259" lry="3030" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p013_l038" type="line" ulx="955" uly="3292" lrx="1716" lry="3373" cert="0.87"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p014" n="14" ulx="0" uly="0" lrx="2184" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p014.jpg" mimeType="image/jpeg" width="1028px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l001" type="line" ulx="340" uly="269" lrx="1831" lry="324" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l002" type="line" ulx="828" uly="358" lrx="1347" lry="405" cert="0.67"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l003" type="line" ulx="348" uly="432" lrx="1822" lry="467" cert="0.64"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l004" type="line" ulx="1292" uly="573" lrx="1911" lry="617" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l005" type="line" ulx="626" uly="766" lrx="1550" lry="886" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l006" type="line" ulx="271" uly="942" lrx="1912" lry="998" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l007" type="line" ulx="271" uly="1010" lrx="1909" lry="1065" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l008" type="line" ulx="271" uly="1075" lrx="1909" lry="1134" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l009" type="line" ulx="271" uly="1148" lrx="1911" lry="1205" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l010" type="line" ulx="275" uly="1218" lrx="894" lry="1271" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l011" type="line" ulx="276" uly="2758" lrx="1907" lry="2813" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l012" type="line" ulx="274" uly="2826" lrx="1909" lry="2883" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l013" type="line" ulx="275" uly="2897" lrx="1907" lry="2952" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l014" type="line" ulx="1458" uly="2979" lrx="1908" lry="3035" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p014_l015" type="line" ulx="754" uly="3299" lrx="1437" lry="3371" cert="0.62"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p015" n="15" ulx="0" uly="0" lrx="2195" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p015.jpg" mimeType="image/jpeg" width="1033px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l001" type="line" ulx="354" uly="312" lrx="1826" lry="368" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l002" type="line" ulx="365" uly="476" lrx="1458" lry="503" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l003" type="line" ulx="856" uly="400" lrx="1346" lry="437" cert="0.43"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l004" type="line" ulx="1562" uly="476" lrx="1818" lry="507" cert="0.66"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l005" type="line" ulx="1243" uly="613" lrx="1907" lry="655" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l006" type="line" ulx="640" uly="807" lrx="1551" lry="924" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l007" type="line" ulx="232" uly="970" lrx="1904" lry="1023" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l008" type="line" ulx="294" uly="1033" lrx="1904" lry="1090" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l009" type="line" ulx="295" uly="1107" lrx="1182" lry="1160" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l010" type="line" ulx="433" uly="1570" lrx="469" lry="1611" cert="0.43"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l011" type="line" ulx="385" uly="1671" lrx="429" lry="1741" cert="0.45"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l012" type="line" ulx="406" uly="1754" lrx="460" lry="1804" cert="0.04"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l013" type="line" ulx="508" uly="1516" lrx="541" lry="1559" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l014" type="line" ulx="498" uly="1841" lrx="528" lry="1885" cert="0.30"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l015" type="line" ulx="593" uly="1489" lrx="630" lry="1532" cert="0.61"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l016" type="line" ulx="685" uly="1522" lrx="708" lry="1556" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l017" type="line" ulx="592" uly="1880" lrx="620" lry="1885" cert="0.14"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l018" type="line" ulx="594" uly="1890" lrx="631" lry="1923" cert="0.49"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l019" type="line" ulx="1039" uly="1335" lrx="1908" lry="1386" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l020" type="line" ulx="1036" uly="1408" lrx="1906" lry="1461" cert="0.75"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l021" type="line" ulx="1035" uly="1477" lrx="1907" lry="1528" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l022" type="line" ulx="1035" uly="1547" lrx="1908" lry="1598" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l023" type="line" ulx="1039" uly="1615" lrx="1908" lry="1666" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l024" type="line" ulx="1035" uly="1683" lrx="1909" lry="1723" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l025" type="line" ulx="1036" uly="1752" lrx="1910" lry="1792" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l026" type="line" ulx="1037" uly="1821" lrx="1911" lry="1873" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l027" type="line" ulx="1037" uly="1890" lrx="1910" lry="1941" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l028" type="line" ulx="1037" uly="1958" lrx="1910" lry="2011" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l029" type="line" ulx="1037" uly="2026" lrx="1908" lry="2081" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l030" type="line" ulx="1037" uly="2095" lrx="1909" lry="2147" cert="0.71"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l031" type="line" ulx="1042" uly="2164" lrx="1909" lry="2214" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l032" type="line" ulx="1037" uly="2231" lrx="1908" lry="2272" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l033" type="line" ulx="1039" uly="2299" lrx="1911" lry="2353" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l034" type="line" ulx="1040" uly="2369" lrx="1907" lry="2424" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l035" type="line" ulx="1040" uly="2471" lrx="1912" lry="2526" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l036" type="line" ulx="1041" uly="2539" lrx="1808" lry="2593" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l037" type="line" ulx="303" uly="2755" lrx="1912" lry="2816" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l038" type="line" ulx="302" uly="2824" lrx="1914" lry="2884" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l039" type="line" ulx="307" uly="2894" lrx="1912" lry="2955" cert="0.69"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l040" type="line" ulx="311" uly="2971" lrx="623" lry="3022" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l041" type="line" ulx="1471" uly="2997" lrx="1914" lry="3050" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p015_l042" type="line" ulx="770" uly="3300" lrx="1447" lry="3371" cert="0.85"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p016" n="16" ulx="0" uly="0" lrx="2474" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p016.jpg" mimeType="image/jpeg" width="1165px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l001" type="line" ulx="258" uly="378" lrx="2092" lry="433" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l002" type="line" ulx="256" uly="476" lrx="1979" lry="528" cert="0.71"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l003" type="line" ulx="700" uly="510" lrx="708" lry="519" cert="0.53"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l004" type="line" ulx="960" uly="590" lrx="1010" lry="615" cert="0.46"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l005" type="line" ulx="749" uly="578" lrx="2124" lry="631" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l006" type="line" ulx="339" uly="1065" lrx="2267" lry="1121" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l007" type="line" ulx="252" uly="1165" lrx="2257" lry="1229" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l008" type="line" ulx="253" uly="1262" lrx="2206" lry="1324" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l009" type="line" ulx="251" uly="1360" lrx="2234" lry="1422" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l010" type="line" ulx="247" uly="1459" lrx="2115" lry="1517" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l011" type="line" ulx="250" uly="1558" lrx="1727" lry="1606" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l012" type="line" ulx="331" uly="1655" lrx="2232" lry="1710" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l013" type="line" ulx="249" uly="1755" lrx="441" lry="1786" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l014" type="line" ulx="334" uly="1851" lrx="2291" lry="1909" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l015" type="line" ulx="245" uly="1947" lrx="2170" lry="2008" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l016" type="line" ulx="242" uly="2043" lrx="1226" lry="2094" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l017" type="line" ulx="1353" uly="2304" lrx="1721" lry="2342" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p016_l018" type="line" ulx="893" uly="3300" lrx="1574" lry="3372" cert="0.84"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p017" n="17" ulx="0" uly="0" lrx="2462" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p017.jpg" mimeType="image/jpeg" width="1159px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l001" type="line" ulx="251" uly="306" lrx="1292" lry="344" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l002" type="line" ulx="249" uly="449" lrx="1297" lry="497" cert="0.68"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l003" type="line" ulx="743" uly="531" lrx="1293" lry="566" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l004" type="line" ulx="1183" uly="580" lrx="1292" lry="618" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l005" type="line" ulx="655" uly="726" lrx="1259" lry="760" cert="0.23"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l006" type="line" ulx="334" uly="867" lrx="1291" lry="916" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l007" type="line" ulx="248" uly="942" lrx="1320" lry="1041" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l008" type="line" ulx="542" uly="1027" lrx="589" lry="1045" cert="0.48"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l009" type="line" ulx="536" uly="1030" lrx="589" lry="1057" cert="0.21"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l010" type="line" ulx="245" uly="1017" lrx="492" lry="1124" cert="0.53"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l011" type="line" ulx="246" uly="1085" lrx="292" lry="1129" cert="0.74"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l012" type="line" ulx="629" uly="1020" lrx="999" lry="1054" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l013" type="line" ulx="573" uly="1044" lrx="589" lry="1051" cert="0.44"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l014" type="line" ulx="716" uly="1091" lrx="818" lry="1104" cert="0.22"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l015" type="line" ulx="713" uly="1098" lrx="822" lry="1125" cert="0.01"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l016" type="line" ulx="783" uly="1143" lrx="845" lry="1153" cert="0.15"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l017" type="line" ulx="773" uly="1156" lrx="875" lry="1172" cert="0.05"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l018" type="line" ulx="393" uly="1092" lrx="1289" lry="1135" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l019" type="line" ulx="419" uly="1139" lrx="728" lry="1183" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l020" type="line" ulx="890" uly="1095" lrx="1057" lry="1136" cert="0.68"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l021" type="line" ulx="1302" uly="309" lrx="2109" lry="353" cert="0.63"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l022" type="line" ulx="1299" uly="457" lrx="1995" lry="495" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l023" type="line" ulx="1301" uly="532" lrx="1351" lry="562" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l024" type="line" ulx="1301" uly="580" lrx="2259" lry="626" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l025" type="line" ulx="1297" uly="730" lrx="1665" lry="771" cert="0.32"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l026" type="line" ulx="1301" uly="876" lrx="2229" lry="914" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l027" type="line" ulx="1325" uly="951" lrx="2347" lry="993" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l028" type="line" ulx="1299" uly="1095" lrx="2279" lry="1136" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l029" type="line" ulx="420" uly="1190" lrx="2197" lry="1236" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l030" type="line" ulx="832" uly="1242" lrx="2101" lry="1286" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l031" type="line" ulx="248" uly="1330" lrx="2227" lry="1384" cert="0.64"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l032" type="line" ulx="422" uly="1385" lrx="1543" lry="1422" cert="0.64"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l033" type="line" ulx="419" uly="1434" lrx="2301" lry="1525" cert="0.71"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l034" type="line" ulx="420" uly="1465" lrx="2256" lry="1531" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l035" type="line" ulx="425" uly="1531" lrx="1336" lry="1575" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l036" type="line" ulx="244" uly="1624" lrx="2208" lry="1719" cert="0.69"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l037" type="line" ulx="1150" uly="1686" lrx="2254" lry="1726" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l038" type="line" ulx="1140" uly="1735" lrx="1258" lry="1764" cert="0.35"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l039" type="line" ulx="422" uly="1778" lrx="1290" lry="1852" cert="0.69"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l040" type="line" ulx="245" uly="1915" lrx="1132" lry="1971" cert="0.61"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l041" type="line" ulx="416" uly="1975" lrx="1288" lry="2021" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l042" type="line" ulx="419" uly="2024" lrx="1152" lry="2064" cert="0.53"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l043" type="line" ulx="419" uly="2075" lrx="940" lry="2109" cert="0.70"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l044" type="line" ulx="420" uly="2122" lrx="897" lry="2157" cert="0.45"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l045" type="line" ulx="1291" uly="1724" lrx="2222" lry="1772" cert="0.74"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l046" type="line" ulx="1911" uly="1763" lrx="1974" lry="1777" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l047" type="line" ulx="1648" uly="1737" lrx="1727" lry="1769" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l048" type="line" ulx="1297" uly="1772" lrx="2340" lry="1823" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l049" type="line" ulx="1390" uly="1931" lrx="2039" lry="1968" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l050" type="line" ulx="1440" uly="1976" lrx="2249" lry="2023" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l051" type="line" ulx="1471" uly="2029" lrx="2309" lry="2067" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l052" type="line" ulx="1325" uly="2079" lrx="2250" lry="2116" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l053" type="line" ulx="1365" uly="2126" lrx="2242" lry="2175" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l054" type="line" ulx="1824" uly="1988" lrx="1867" lry="1996" cert="0.30"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l055" type="line" ulx="1763" uly="1992" lrx="1870" lry="2014" cert="0.43"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l056" type="line" ulx="1321" uly="1981" lrx="1402" lry="2010" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l057" type="line" ulx="245" uly="2214" lrx="1781" lry="2268" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l058" type="line" ulx="244" uly="2266" lrx="289" lry="2309" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l059" type="line" ulx="413" uly="2321" lrx="2333" lry="2372" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l060" type="line" ulx="419" uly="2369" lrx="2239" lry="2431" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l061" type="line" ulx="416" uly="2419" lrx="2218" lry="2508" cert="0.72"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l062" type="line" ulx="419" uly="2451" lrx="2192" lry="2516" cert="0.67"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l063" type="line" ulx="416" uly="2519" lrx="1309" lry="2556" cert="0.56"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l064" type="line" ulx="241" uly="2608" lrx="934" lry="2656" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l065" type="line" ulx="412" uly="2658" lrx="2335" lry="2713" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l066" type="line" ulx="418" uly="2712" lrx="2068" lry="2758" cert="0.62"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l067" type="line" ulx="241" uly="2802" lrx="1508" lry="2850" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l068" type="line" ulx="409" uly="2858" lrx="2275" lry="2904" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l069" type="line" ulx="415" uly="2870" lrx="2189" lry="2961" cert="0.63"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l070" type="line" ulx="419" uly="2950" lrx="2326" lry="3028" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l071" type="line" ulx="416" uly="2990" lrx="1514" lry="3048" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l072" type="line" ulx="2106" uly="3057" lrx="2150" lry="3102" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p017_l073" type="line" ulx="896" uly="3299" lrx="1580" lry="3372" cert="0.73"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p018" n="18" ulx="0" uly="0" lrx="2459" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p018.jpg" mimeType="image/jpeg" width="1158px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l001" type="line" ulx="237" uly="333" lrx="1938" lry="381" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l002" type="line" ulx="498" uly="382" lrx="2305" lry="432" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l003" type="line" ulx="500" uly="435" lrx="2277" lry="480" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l004" type="line" ulx="500" uly="482" lrx="2306" lry="528" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l005" type="line" ulx="502" uly="531" lrx="2219" lry="578" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l006" type="line" ulx="500" uly="581" lrx="2366" lry="627" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l007" type="line" ulx="504" uly="629" lrx="2356" lry="677" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l008" type="line" ulx="187" uly="725" lrx="2249" lry="776" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l009" type="line" ulx="500" uly="777" lrx="2300" lry="824" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l010" type="line" ulx="500" uly="828" lrx="2218" lry="872" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l011" type="line" ulx="503" uly="875" lrx="2277" lry="922" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l012" type="line" ulx="504" uly="927" lrx="2307" lry="974" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l013" type="line" ulx="534" uly="974" lrx="1656" lry="1020" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l014" type="line" ulx="241" uly="1069" lrx="2248" lry="1120" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l015" type="line" ulx="506" uly="1121" lrx="2298" lry="1165" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l016" type="line" ulx="501" uly="1169" lrx="2277" lry="1216" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l017" type="line" ulx="504" uly="1220" lrx="2249" lry="1276" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l018" type="line" ulx="507" uly="1270" lrx="2149" lry="1316" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l019" type="line" ulx="502" uly="1318" lrx="1449" lry="1360" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l020" type="line" ulx="244" uly="1412" lrx="1943" lry="1459" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l021" type="line" ulx="501" uly="1462" lrx="2335" lry="1525" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l022" type="line" ulx="506" uly="1502" lrx="2247" lry="1568" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l023" type="line" ulx="507" uly="1550" lrx="2301" lry="1606" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l024" type="line" ulx="503" uly="1612" lrx="2130" lry="1656" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l025" type="line" ulx="504" uly="1664" lrx="837" lry="1705" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l026" type="line" ulx="245" uly="1757" lrx="2097" lry="1804" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l027" type="line" ulx="507" uly="1811" lrx="1073" lry="1845" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l028" type="line" ulx="504" uly="1859" lrx="2215" lry="1905" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l029" type="line" ulx="1322" uly="1908" lrx="2276" lry="1984" cert="0.67"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l030" type="line" ulx="1350" uly="1957" lrx="2216" lry="1993" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l031" type="line" ulx="1348" uly="1972" lrx="2362" lry="2048" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l032" type="line" ulx="1352" uly="2056" lrx="2386" lry="2126" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l033" type="line" ulx="1658" uly="2107" lrx="2276" lry="2148" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l034" type="line" ulx="2138" uly="1764" lrx="2305" lry="1803" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l035" type="line" ulx="507" uly="1900" lrx="1253" lry="1950" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l036" type="line" ulx="504" uly="1957" lrx="1187" lry="1993" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l037" type="line" ulx="504" uly="2005" lrx="1171" lry="2049" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l038" type="line" ulx="508" uly="2052" lrx="1312" lry="2099" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l039" type="line" ulx="709" uly="2098" lrx="1314" lry="2140" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l040" type="line" ulx="1364" uly="1932" lrx="1373" lry="1940" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l041" type="line" ulx="1408" uly="1921" lrx="1421" lry="1968" cert="0.71"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l042" type="line" ulx="1424" uly="1920" lrx="1431" lry="1946" cert="0.54"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l043" type="line" ulx="1524" uly="1919" lrx="1538" lry="1941" cert="0.44"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l044" type="line" ulx="246" uly="2253" lrx="295" lry="2286" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l045" type="line" ulx="818" uly="2250" lrx="2356" lry="2294" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l046" type="line" ulx="808" uly="2289" lrx="2303" lry="2347" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l047" type="line" ulx="827" uly="2352" lrx="2332" lry="2396" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l048" type="line" ulx="825" uly="2401" lrx="2242" lry="2441" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l049" type="line" ulx="828" uly="2446" lrx="1133" lry="2482" cert="0.21"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l050" type="line" ulx="390" uly="2520" lrx="2334" lry="2565" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l051" type="line" ulx="390" uly="2540" lrx="2335" lry="2632" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l052" type="line" ulx="390" uly="2618" lrx="1516" lry="2662" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l053" type="line" ulx="1671" uly="2718" lrx="1867" lry="2753" cert="0.54"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l054" type="line" ulx="1582" uly="2788" lrx="1974" lry="2825" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p018_l055" type="line" ulx="889" uly="3299" lrx="1572" lry="3372" cert="0.45"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p019" n="19" ulx="0" uly="0" lrx="2435" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p019.jpg" mimeType="image/jpeg" width="1146px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l001" type="line" ulx="438" uly="235" lrx="2007" lry="294" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l002" type="line" ulx="256" uly="331" lrx="1469" lry="396" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l003" type="line" ulx="482" uly="403" lrx="1965" lry="457" cert="0.69"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l004" type="line" ulx="1433" uly="548" lrx="2072" lry="585" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l005" type="line" ulx="745" uly="752" lrx="1708" lry="872" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l006" type="line" ulx="387" uly="930" lrx="2073" lry="992" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l007" type="line" ulx="199" uly="1002" lrx="2073" lry="1103" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l008" type="line" ulx="379" uly="1074" lrx="2072" lry="1136" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l009" type="line" ulx="381" uly="1150" lrx="766" lry="1193" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l010" type="line" ulx="382" uly="1217" lrx="2072" lry="1265" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l011" type="line" ulx="382" uly="1289" lrx="2072" lry="1347" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l012" type="line" ulx="383" uly="1360" lrx="2074" lry="1423" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l013" type="line" ulx="383" uly="1435" lrx="1075" lry="1480" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l014" type="line" ulx="390" uly="2875" lrx="2074" lry="2937" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l015" type="line" ulx="388" uly="2947" lrx="2074" lry="3008" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l016" type="line" ulx="392" uly="3023" lrx="1119" lry="3080" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l017" type="line" ulx="1486" uly="3067" lrx="2073" lry="3117" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p019_l018" type="line" ulx="887" uly="3298" lrx="1572" lry="3371" cert="0.47"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p020" n="20" ulx="0" uly="0" lrx="2397" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p020.jpg" mimeType="image/jpeg" width="1128px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l001" type="line" ulx="403" uly="273" lrx="1973" lry="328" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l002" type="line" ulx="943" uly="370" lrx="1433" lry="414" cert="0.42"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l003" type="line" ulx="448" uly="441" lrx="1929" lry="477" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l004" type="line" ulx="1398" uly="622" lrx="2037" lry="659" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l005" type="line" ulx="709" uly="938" lrx="1671" lry="1063" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l006" type="line" ulx="311" uly="1145" lrx="1845" lry="1198" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l007" type="line" ulx="411" uly="1220" lrx="2059" lry="1272" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l008" type="line" ulx="478" uly="1299" lrx="2060" lry="1346" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l009" type="line" ulx="482" uly="1376" lrx="2060" lry="1432" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l010" type="line" ulx="487" uly="1443" lrx="2061" lry="1509" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l011" type="line" ulx="487" uly="1533" lrx="2055" lry="1588" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l012" type="line" ulx="479" uly="1606" lrx="1318" lry="1669" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p020_l013" type="line" ulx="860" uly="3299" lrx="1540" lry="3370" cert="0.81"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p021" n="21" ulx="0" uly="0" lrx="2452" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p021.jpg" mimeType="image/jpeg" width="1154px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l001" type="line" ulx="413" uly="246" lrx="2064" lry="303" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l002" type="line" ulx="486" uly="327" lrx="2064" lry="382" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l003" type="line" ulx="490" uly="405" lrx="2064" lry="447" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l004" type="line" ulx="486" uly="480" lrx="2067" lry="535" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l005" type="line" ulx="483" uly="557" lrx="2064" lry="615" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l006" type="line" ulx="490" uly="638" lrx="1112" lry="689" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l007" type="line" ulx="373" uly="794" lrx="892" lry="849" cert="0.97"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l008" type="line" ulx="415" uly="868" lrx="2065" lry="931" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l009" type="line" ulx="484" uly="947" lrx="2066" lry="1001" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l010" type="line" ulx="490" uly="1026" lrx="2064" lry="1076" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l011" type="line" ulx="488" uly="1109" lrx="653" lry="1147" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l012" type="line" ulx="445" uly="1211" lrx="2066" lry="1266" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l013" type="line" ulx="491" uly="1288" lrx="2064" lry="1338" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l014" type="line" ulx="484" uly="1367" lrx="1126" lry="1423" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l015" type="line" ulx="380" uly="2650" lrx="2065" lry="2717" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l016" type="line" ulx="378" uly="2733" lrx="2066" lry="2795" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l017" type="line" ulx="378" uly="2809" lrx="2065" lry="2873" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l018" type="line" ulx="1612" uly="2904" lrx="2068" lry="2959" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l019" type="line" ulx="475" uly="2965" lrx="481" lry="2984" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p021_l020" type="line" ulx="879" uly="3299" lrx="1558" lry="3370" cert="0.83"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p022" n="22" ulx="0" uly="0" lrx="2430" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p022.jpg" mimeType="image/jpeg" width="1144px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l001" type="line" ulx="190" uly="741" lrx="221" lry="777" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l002" type="line" ulx="496" uly="350" lrx="2037" lry="390" cert="0.69"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l003" type="line" ulx="752" uly="448" lrx="1538" lry="484" cert="0.25"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l004" type="line" ulx="731" uly="568" lrx="1509" lry="612" cert="0.26"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l005" type="line" ulx="228" uly="667" lrx="2006" lry="714" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l006" type="line" ulx="725" uly="769" lrx="1685" lry="810" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l007" type="line" ulx="1134" uly="867" lrx="1917" lry="911" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l008" type="line" ulx="315" uly="1160" lrx="2183" lry="1204" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l009" type="line" ulx="1366" uly="1231" lrx="1375" lry="1246" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l010" type="line" ulx="230" uly="1260" lrx="2211" lry="1307" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l011" type="line" ulx="228" uly="1358" lrx="2182" lry="1409" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l012" type="line" ulx="228" uly="1457" lrx="853" lry="1494" cert="0.71"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l013" type="line" ulx="343" uly="1550" lrx="2203" lry="1607" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l014" type="line" ulx="432" uly="1656" lrx="1470" lry="1699" cert="0.65"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l015" type="line" ulx="346" uly="1748" lrx="2122" lry="1795" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l016" type="line" ulx="432" uly="1853" lrx="2210" lry="1900" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l017" type="line" ulx="461" uly="1951" lrx="709" lry="1973" cert="0.40"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l018" type="line" ulx="446" uly="1970" lrx="487" lry="1984" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l019" type="line" ulx="373" uly="2043" lrx="2174" lry="2094" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l020" type="line" ulx="433" uly="2145" lrx="1467" lry="2190" cert="0.61"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l021" type="line" ulx="311" uly="2243" lrx="2151" lry="2291" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l022" type="line" ulx="227" uly="2341" lrx="2118" lry="2388" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l023" type="line" ulx="228" uly="2442" lrx="2267" lry="2485" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l024" type="line" ulx="228" uly="2538" lrx="507" lry="2584" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l025" type="line" ulx="316" uly="2639" lrx="2238" lry="2687" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l026" type="line" ulx="228" uly="2735" lrx="2209" lry="2787" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l027" type="line" ulx="228" uly="2837" lrx="2120" lry="2884" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l028" type="line" ulx="230" uly="2929" lrx="857" lry="2979" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l029" type="line" ulx="1598" uly="3035" lrx="1730" lry="3079" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l030" type="line" ulx="1511" uly="3135" lrx="1907" lry="3171" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p022_l031" type="line" ulx="892" uly="3299" lrx="1571" lry="3371" cert="0.83"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p023" n="23" ulx="0" uly="0" lrx="2426" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p023.jpg" mimeType="image/jpeg" width="1142px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l001" type="line" ulx="414" uly="241" lrx="1981" lry="300" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l002" type="line" ulx="955" uly="339" lrx="1443" lry="384" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l003" type="line" ulx="459" uly="409" lrx="1936" lry="449" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l004" type="line" ulx="1528" uly="525" lrx="2032" lry="571" cert="0.45"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l005" type="line" ulx="1598" uly="573" lrx="2039" lry="601" cert="0.62"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l006" type="line" ulx="1715" uly="564" lrx="1921" lry="593" cert="0.24"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l007" type="line" ulx="1317" uly="584" lrx="2041" lry="642" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l008" type="line" ulx="714" uly="865" lrx="1676" lry="987" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l009" type="line" ulx="350" uly="1096" lrx="2039" lry="1155" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l010" type="line" ulx="350" uly="1166" lrx="2038" lry="1228" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l011" type="line" ulx="348" uly="1238" lrx="1275" lry="1294" cert="0.76"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l012" type="line" ulx="349" uly="1343" lrx="2037" lry="1404" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l013" type="line" ulx="349" uly="1418" lrx="2038" lry="1473" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l014" type="line" ulx="348" uly="1489" lrx="2035" lry="1548" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l015" type="line" ulx="353" uly="1561" lrx="856" lry="1603" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l016" type="line" ulx="348" uly="1668" lrx="2036" lry="1730" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l017" type="line" ulx="348" uly="1739" lrx="2034" lry="1786" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l018" type="line" ulx="347" uly="1808" lrx="1834" lry="1875" cert="0.66"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l019" type="line" ulx="679" uly="3068" lrx="1687" lry="3096" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p023_l020" type="line" ulx="873" uly="3300" lrx="1552" lry="3371" cert="0.76"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p024" n="24" ulx="0" uly="0" lrx="2457" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p024.jpg" mimeType="image/jpeg" width="1157px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l001" type="line" ulx="396" uly="245" lrx="2090" lry="306" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l002" type="line" ulx="399" uly="315" lrx="2093" lry="368" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l003" type="line" ulx="402" uly="387" lrx="2093" lry="440" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l004" type="line" ulx="398" uly="461" lrx="2092" lry="518" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l005" type="line" ulx="404" uly="532" lrx="2091" lry="593" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l006" type="line" ulx="405" uly="638" lrx="2094" lry="703" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l007" type="line" ulx="400" uly="712" lrx="2093" lry="762" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l008" type="line" ulx="403" uly="783" lrx="2093" lry="842" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l009" type="line" ulx="1213" uly="1920" lrx="1317" lry="1947" cert="0.44"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l010" type="line" ulx="422" uly="2778" lrx="2107" lry="2846" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l011" type="line" ulx="422" uly="2850" lrx="2107" lry="2914" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l012" type="line" ulx="422" uly="2922" lrx="2107" lry="2990" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l013" type="line" ulx="424" uly="3002" lrx="1318" lry="3063" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l014" type="line" ulx="1551" uly="3055" lrx="2052" lry="3096" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p024_l015" type="line" ulx="895" uly="3300" lrx="1575" lry="3372" cert="0.83"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p025" n="25" ulx="0" uly="0" lrx="2441" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p025.jpg" mimeType="image/jpeg" width="1149px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l001" type="line" ulx="525" uly="255" lrx="1833" lry="303" cert="0.76"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l002" type="line" ulx="870" uly="449" lrx="1361" lry="458" cert="0.00"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l003" type="line" ulx="228" uly="500" lrx="1859" lry="554" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l004" type="line" ulx="224" uly="575" lrx="835" lry="620" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l005" type="line" ulx="226" uly="635" lrx="2385" lry="669" cert="0.09"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l006" type="line" ulx="1189" uly="707" lrx="2118" lry="755" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l007" type="line" ulx="602" uly="777" lrx="1562" lry="825" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l008" type="line" ulx="603" uly="833" lrx="1589" lry="861" cert="0.27"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l009" type="line" ulx="313" uly="897" lrx="2297" lry="956" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l010" type="line" ulx="227" uly="945" lrx="2235" lry="1003" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l011" type="line" ulx="221" uly="993" lrx="2236" lry="1053" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l012" type="line" ulx="225" uly="1043" lrx="2351" lry="1098" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l013" type="line" ulx="223" uly="1092" lrx="2344" lry="1157" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l014" type="line" ulx="283" uly="1138" lrx="562" lry="1188" cert="0.89"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l015" type="line" ulx="368" uly="1193" lrx="1818" lry="1252" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l016" type="line" ulx="1009" uly="1243" lrx="2167" lry="1300" cert="0.28"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l017" type="line" ulx="284" uly="1287" lrx="1961" lry="1352" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l018" type="line" ulx="1013" uly="1346" lrx="2313" lry="1398" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l019" type="line" ulx="1007" uly="1396" lrx="1262" lry="1433" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l020" type="line" ulx="282" uly="1433" lrx="2230" lry="1498" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l021" type="line" ulx="1945" uly="1505" lrx="2224" lry="1542" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l022" type="line" ulx="1013" uly="1543" lrx="2107" lry="1589" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l023" type="line" ulx="279" uly="1579" lrx="1880" lry="1645" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l024" type="line" ulx="1009" uly="1634" lrx="2280" lry="1692" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l025" type="line" ulx="282" uly="1676" lrx="2340" lry="1741" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l026" type="line" ulx="1010" uly="1730" lrx="2338" lry="1787" cert="0.85"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l027" type="line" ulx="279" uly="1773" lrx="2347" lry="1836" cert="0.87"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l028" type="line" ulx="1009" uly="1832" lrx="2191" lry="1894" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l029" type="line" ulx="277" uly="1870" lrx="2345" lry="1939" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l030" type="line" ulx="1006" uly="1935" lrx="2345" lry="1986" cert="0.67"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l031" type="line" ulx="1006" uly="1983" lrx="1403" lry="2028" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l032" type="line" ulx="278" uly="2020" lrx="2283" lry="2086" cert="0.82"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l033" type="line" ulx="1006" uly="2076" lrx="2283" lry="2133" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l034" type="line" ulx="1008" uly="2132" lrx="1402" lry="2177" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l035" type="line" ulx="279" uly="2167" lrx="2372" lry="2238" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l036" type="line" ulx="1006" uly="2231" lrx="2338" lry="2284" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l037" type="line" ulx="1006" uly="2283" lrx="2303" lry="2337" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l038" type="line" ulx="1004" uly="2327" lrx="2242" lry="2386" cert="0.80"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l039" type="line" ulx="1001" uly="2375" lrx="2244" lry="2435" cert="0.70"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l040" type="line" ulx="1003" uly="2427" lrx="2331" lry="2485" cert="0.55"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l041" type="line" ulx="1001" uly="2475" lrx="2329" lry="2533" cert="0.73"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l042" type="line" ulx="1003" uly="2525" lrx="1836" lry="2576" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l043" type="line" ulx="244" uly="2559" lrx="2183" lry="2624" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l044" type="line" ulx="1003" uly="2624" lrx="1805" lry="2669" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l045" type="line" ulx="242" uly="2658" lrx="2278" lry="2720" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l046" type="line" ulx="998" uly="2723" lrx="1921" lry="2768" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l047" type="line" ulx="243" uly="2757" lrx="1921" lry="2820" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l048" type="line" ulx="242" uly="2807" lrx="2328" lry="2876" cert="0.53"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l049" type="line" ulx="216" uly="2862" lrx="1685" lry="2913" cert="0.62"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l050" type="line" ulx="241" uly="2904" lrx="2180" lry="2967" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l051" type="line" ulx="1026" uly="2969" lrx="1336" lry="3013" cert="0.58"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l052" type="line" ulx="240" uly="3031" lrx="2322" lry="3100" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l053" type="line" ulx="239" uly="3082" lrx="2185" lry="3139" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l054" type="line" ulx="238" uly="3130" lrx="2149" lry="3191" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l055" type="line" ulx="1330" uly="3215" lrx="1389" lry="3225" cert="0.28"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l056" type="line" ulx="1315" uly="3218" lrx="2003" lry="3262" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p025_l057" type="line" ulx="892" uly="3299" lrx="1573" lry="3373" cert="0.83"/>
+    </surface>
+    <surface xml:id="mannheim-marchivum-1_p026" n="26" ulx="0" uly="0" lrx="2449" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/mannheim-marchivum-1/p026.jpg" mimeType="image/jpeg" width="1153px" height="1600px"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l001" type="line" ulx="255" uly="357" lrx="1971" lry="431" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l002" type="line" ulx="256" uly="451" lrx="1884" lry="488" cert="0.14"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l003" type="line" ulx="757" uly="531" lrx="1429" lry="602" cert="0.73"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l004" type="line" ulx="257" uly="636" lrx="2010" lry="708" cert="0.83"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l005" type="line" ulx="251" uly="701" lrx="2202" lry="789" cert="0.78"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l006" type="line" ulx="1524" uly="763" lrx="2211" lry="853" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l007" type="line" ulx="579" uly="875" lrx="1926" lry="951" cert="0.77"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l008" type="line" ulx="586" uly="965" lrx="1930" lry="998" cert="0.24"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l009" type="line" ulx="240" uly="1009" lrx="2133" lry="1114" cert="0.75"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l010" type="line" ulx="251" uly="1089" lrx="2089" lry="1182" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l011" type="line" ulx="252" uly="1186" lrx="521" lry="1233" cert="0.42"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l012" type="line" ulx="251" uly="1282" lrx="1297" lry="1352" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l013" type="line" ulx="338" uly="1341" lrx="1646" lry="1418" cert="0.79"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l014" type="line" ulx="511" uly="1414" lrx="1427" lry="1492" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l015" type="line" ulx="341" uly="1511" lrx="1836" lry="1597" cert="0.94"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l016" type="line" ulx="337" uly="1615" lrx="2089" lry="1693" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l017" type="line" ulx="459" uly="1697" lrx="2129" lry="1759" cert="0.91"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l018" type="line" ulx="460" uly="1764" lrx="2082" lry="1825" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l019" type="line" ulx="460" uly="1828" lrx="1383" lry="1898" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l020" type="line" ulx="339" uly="1920" lrx="2092" lry="1994" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l021" type="line" ulx="501" uly="1998" lrx="2011" lry="2067" cert="0.81"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l022" type="line" ulx="343" uly="2090" lrx="2093" lry="2168" cert="0.72"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l023" type="line" ulx="503" uly="2171" lrx="936" lry="2222" cert="0.90"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l024" type="line" ulx="342" uly="2258" lrx="1925" lry="2332" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l025" type="line" ulx="501" uly="2336" lrx="2048" lry="2401" cert="0.93"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l026" type="line" ulx="500" uly="2404" lrx="773" lry="2455" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l027" type="line" ulx="263" uly="2504" lrx="2120" lry="2580" cert="0.88"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l028" type="line" ulx="336" uly="2603" lrx="2039" lry="2685" cert="0.92"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l029" type="line" ulx="461" uly="2711" lrx="2009" lry="2776" cert="0.95"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l030" type="line" ulx="342" uly="2797" lrx="2007" lry="2862" cert="0.86"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l031" type="line" ulx="340" uly="2864" lrx="1263" lry="2929" cert="0.74"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l032" type="line" ulx="429" uly="3006" lrx="446" lry="3020" cert="0.67"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l033" type="line" ulx="1647" uly="3012" lrx="1836" lry="3079" cert="0.84"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l034" type="line" ulx="1649" uly="3080" lrx="2202" lry="3135" cert="0.96"/>
+      <zone xml:id="mannheim-marchivum-1_p026_l035" type="line" ulx="888" uly="3299" lrx="1571" lry="3370" cert="0.57"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#mannheim-marchivum-1_p001" xml:id="mannheim-marchivum-1_pb001" cert="0.61"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p001_l001"/>Städtische Kunsthalle
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p001_l002"/>Mannheim
+        <lb facs="#mannheim-marchivum-1_p001_l003"/>Rubr.: <unclear cert="0.40">hf</unclear> <unclear cert="0.00">LATPED</unclear> H Bir <unclear cert="0.22">TEEN</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p001_l004"/>Nr.:
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p001_l005"/>STADTARCHIV MANNHEIM
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p001_l006"/>24 [ <unclear cert="0.13">Ü</unclear> &gt;
+        <lb facs="#mannheim-marchivum-1_p001_l007"/>Archivolien-Zugäng <unclear cert="0.00">31</unclear> <unclear cert="0.00">19.</unclear> <unclear cert="0.08">Nr.</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p001_l008"/>Rubr. Jahr: A <unclear cert="0.00">g</unclear> 3 <unclear cert="0.40">Y</unclear>
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#mannheim-marchivum-1_p001_l009"/>Fasz.
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#mannheim-marchivum-1_p001_l010"/>31_1969_00026.pdf
+      </ab>
+      <pb n="2" facs="#mannheim-marchivum-1_p002" xml:id="mannheim-marchivum-1_pb002" cert="0.90"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p002_l001"/>N
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p002_l002"/><unclear cert="0.32">P</unclear> Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p002_l003"/>(Museenverband)
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p002_l004"/>Geschäftsstelle Schloßmnsenm, Berlin C 2, <unclear cert="0.06">Scehloßfreiheiı</unclear> 1 Fernspr. 524939
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p002_l005"/>Berlin C 2, den <date when="1938-12-16">16. Dezember 1938</date>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p002_l006"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p002_l007"/>&gt;
+        <lb facs="#mannheim-marchivum-1_p002_l008"/><unclear cert="0.16">u</unclear> Im Schloßmuseum Mannheim wurden nachfolgend be-
+        <lb facs="#mannheim-marchivum-1_p002_l009"/>schriebene zwei Gegenstände aus einem Tischschaukasten
+        <lb facs="#mannheim-marchivum-1_p002_l010"/>entwendet:
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p002_l011"/>I) Katalog- Nr. Vb 215: Kurfürst Carl Theodor von der Pfalz,
+        <lb facs="#mannheim-marchivum-1_p002_l012"/>Miniatur in Brosche. Brustbild, Dreiviertel en face in
+        <lb facs="#mannheim-marchivum-1_p002_l013"/>weißer Uniform mit blauem Aufschlag und rotem Ordens-
+        <lb facs="#mannheim-marchivum-1_p002_l014"/>band. Ovale Einfassung mit kleinen, geschliffenen Glas-
+        <lb facs="#mannheim-marchivum-1_p002_l015"/>steinen besetzt. Metallfassung. Um 17%. Höhe 3 cm.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p002_l016"/>2) Katalog - Nr. Vb 217: Carl II. von Zweibrücken-Birkenfeld,
+        <lb facs="#mannheim-marchivum-1_p002_l017"/>gest. 1795. Miniatur auf runder Deckeldose, Brustbild,
+        <lb facs="#mannheim-marchivum-1_p002_l018"/>Gesicht nahezu von vorn, Oberkörper nach rechts gedreht.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p002_l019"/>Grauer, bestickter Rock mit Ordensstern. Hintergrund aus
+        <lb facs="#mannheim-marchivum-1_p002_l020"/>Bäumen bestehend. Bez. M. Klotz 1786. Durchm. der
+        <lb facs="#mannheim-marchivum-1_p002_l021"/>Dose 7,5 em, Durchm. der Miniatur 4,5 cm.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p002_l022"/>a Mitteilungen erbeten an die Geschäftsstelle des Verbandes
+        <lb facs="#mannheim-marchivum-1_p002_l023"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an das
+        <lb facs="#mannheim-marchivum-1_p002_l024"/>Städtische Schloßmuseum Mannheim.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p002_l025"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p002_l026"/>31_1969_00026.pdf
+      </ab>
+      <pb n="3" facs="#mannheim-marchivum-1_p003" xml:id="mannheim-marchivum-1_pb003" cert="0.91"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p003_l001"/>Ih
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p003_l002"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p003_l003"/><unclear cert="0.11">[2</unclear>
+        <lb facs="#mannheim-marchivum-1_p003_l004"/>(Museenverband)
+        <lb facs="#mannheim-marchivum-1_p003_l005"/><unclear cert="0.45">Geschäftsstelle</unclear> Schloßmuseum, Berlin C 2, Schloßfreiheit 1 Fernspr, 524939
+        <lb facs="#mannheim-marchivum-1_p003_l006"/>Berlin C 2, den <date when="1938-12-16">16. Dezember 1938</date>
+        <lb facs="#mannheim-marchivum-1_p003_l007"/>Diebstahlsanzeige
+        <lb facs="#mannheim-marchivum-1_p003_l008"/>=
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p003_l009"/><unclear cert="0.20">u</unclear> Im Schloßmuseum Mannheim wurden nachfolgend be-
+        <lb facs="#mannheim-marchivum-1_p003_l010"/>schriebene zwei Gegenstände aus einem Tischschaukasten
+        <lb facs="#mannheim-marchivum-1_p003_l011"/>entwendet:
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p003_l012"/>1) Katalog- Nr. Vb 215; Kurfürst Carl Theodor von der Pfalz,
+        <lb facs="#mannheim-marchivum-1_p003_l013"/>Miniatur in Brosche. Brustbild, Dreiviertel en face in
+        <lb facs="#mannheim-marchivum-1_p003_l014"/>weißer Uniform mit blauem Aufschlag und rotem Ordens-
+        <lb facs="#mannheim-marchivum-1_p003_l015"/>band. Ovale Einfassung mit kleinen, geschliffenen Glas-
+        <lb facs="#mannheim-marchivum-1_p003_l016"/>steinen besetzt. Metallfassung. Um 179%. Höhe 3 cm.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p003_l017"/>2) Katalog - Nr. Vb 217: Carl II. von Zweibrücken-Birkenfeld,
+        <lb facs="#mannheim-marchivum-1_p003_l018"/>gest. 1795. Miniatur auf runder Deckeldose, Brustbild,
+        <lb facs="#mannheim-marchivum-1_p003_l019"/>Gesicht nahezu von vorn, Oberkörper nach rechts gedreht.
+        <lb facs="#mannheim-marchivum-1_p003_l020"/>Grauer, bestickter Rock mit Ordensstern. Hintergrund aus
+        <lb facs="#mannheim-marchivum-1_p003_l021"/>Bäumen bestehend. Bez. M. Klotz 1786. Durchm. der
+        <lb facs="#mannheim-marchivum-1_p003_l022"/>Dose 7,5 em. Durchm. der Miniatur 4,5 cm.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p003_l023"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes
+        <lb facs="#mannheim-marchivum-1_p003_l024"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an das
+        <lb facs="#mannheim-marchivum-1_p003_l025"/>Städtische Schloßmuseum Mannheim.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p003_l026"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p003_l027"/><unclear cert="0.48">31_1969_00026.pdf</unclear>
+      </ab>
+      <pb n="4" facs="#mannheim-marchivum-1_p004" xml:id="mannheim-marchivum-1_pb004" cert="0.87"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p004_l001"/>Ih
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p004_l002"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p004_l003"/><unclear cert="0.40">[3</unclear>
+        <lb facs="#mannheim-marchivum-1_p004_l004"/>(Museenverband)
+      </ab>
+      <ab type="ocr" n="4.2">
+        <lb facs="#mannheim-marchivum-1_p004_l005"/><unclear cert="0.44">Gerebäftsstelle</unclear> Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fernapr. 524939
+        <lb facs="#mannheim-marchivum-1_p004_l006"/>Berlin © 2, den <date when="1938-12-13">13. Dezember 1938</date>
+      </ab>
+      <ab type="ocr" n="4.3">
+        <lb facs="#mannheim-marchivum-1_p004_l007"/>.
+      </ab>
+      <ab type="ocr" n="4.4">
+        <lb facs="#mannheim-marchivum-1_p004_l008"/>Diebstahlsanzeige
+        <lb facs="#mannheim-marchivum-1_p004_l009"/>“
+        <lb facs="#mannheim-marchivum-1_p004_l010"/>» einer wertvollen Plastık im Dom
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p004_l011"/>zu Magdeburg.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p004_l012"/>Wie bereits dureli die <unclear cert="0.46">deutsche</unclear> Presse gemeldet, ist vor einigen
+        <lb facs="#mannheim-marchivum-1_p004_l013"/>Tagen der sog. „Schäferkopf“, eine Plastik aus der Zeit von <unclear cert="0.48">1240</unclear> <unclear cert="0.48">—45,</unclear>
+        <lb facs="#mannheim-marchivum-1_p004_l014"/>aus dem Magdeburger Dom gestohlen worden. Der Kopf hat nicht
+        <lb facs="#mannheim-marchivum-1_p004_l015"/>ganz natürliche Größe und besteht aus Sandstein. Beistehende Abbil-
+        <lb facs="#mannheim-marchivum-1_p004_l016"/>dung soll zur genauen <unclear cert="0.19">Identifizierung</unclear> (dienen.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p004_l017"/>Mitteilungen erbeien an die Geschäftsstelle des Verbandes
+        <lb facs="#mannheim-marchivum-1_p004_l018"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an das Preußische
+        <lb facs="#mannheim-marchivum-1_p004_l019"/>Staatshochbauamt I in Magdeburg.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p004_l020"/>R. Schmidt, Vorsitzender.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p004_l021"/><unclear cert="0.46">31_1969_00026.pdf</unclear>
+      </ab>
+      <pb n="5" facs="#mannheim-marchivum-1_p005" xml:id="mannheim-marchivum-1_pb005" cert="0.75"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p005_l001"/>N
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p005_l002"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p005_l003"/>Museenverband)
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p005_l004"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fernspr. 524939
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p005_l005"/>Berlin C 2, den <date when="1939-01-16">16. Januar 1939</date>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p005_l006"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p005_l007"/>Aus dem <unclear cert="0.27">Staatlichen</unclear> Historischen Museum zu Stockholm
+        <lb facs="#mannheim-marchivum-1_p005_l008"/>(Schweden) ist Ende November 1138 der berühmte, aus der Zeit um
+        <lb facs="#mannheim-marchivum-1_p005_l009"/>500 n.Chr. stammende goldene sog. Vadstena-Brakteat mit der älteren
+        <lb facs="#mannheim-marchivum-1_p005_l010"/>Runen-Reihe verschwunden, <unclear cert="0.23">d.h.</unclear> <unclear cert="0.04">jedenfalls</unclear> gestohlen.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p005_l011"/>Der Durchmesser beträg! 3,1 cın; das Gewicht ist 6,12 g.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p005_l012"/><unclear cert="0.00">P-</unclear>
+        <lb facs="#mannheim-marchivum-1_p005_l013"/>A Pr <unclear cert="0.12">m</unclear> <unclear cert="0.00">F,</unclear> <unclear cert="0.10">78</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p005_l014"/><unclear cert="0.25">A</unclear> <unclear cert="0.15">5;</unclear> <unclear cert="0.42">Ki</unclear>
+        <lb facs="#mannheim-marchivum-1_p005_l015"/><unclear cert="0.40">A</unclear> <unclear cert="0.08">li</unclear> &gt; <unclear cert="0.00">3</unclear> Ir <unclear cert="0.42">2</unclear>
+        <lb facs="#mannheim-marchivum-1_p005_l016"/><unclear cert="0.00">1</unclear> <unclear cert="0.44">A</unclear> <unclear cert="0.24">A</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p005_l017"/><unclear cert="0.08">h</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p005_l018"/><unclear cert="0.46">A</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p005_l019"/>Mitteilungen erheten an die <unclear cert="0.46">(Geschäftsstelle</unclear> des <unclear cert="0.16">Verbandes</unclear>
+        <lb facs="#mannheim-marchivum-1_p005_l020"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an die Direktion
+        <lb facs="#mannheim-marchivum-1_p005_l021"/>des Staatlichen Historischen Museums in <unclear cert="0.00">Stockholın</unclear> (Schweden.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p005_l022"/>Klar, Sehriftführer.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p005_l023"/>31_1969_00026.pdf
+      </ab>
+      <pb n="6" facs="#mannheim-marchivum-1_p006" xml:id="mannheim-marchivum-1_pb006" cert="0.87"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p006_l001"/>N
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p006_l002"/>Internationaler Verband von Museumsbeamten
+        <lb facs="#mannheim-marchivum-1_p006_l003"/>(Museenverband
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p006_l004"/>Geschäftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.35">Schloßfreiheit</unclear> <unclear cert="0.35">1</unclear> — Fernspr. 5249 39
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p006_l005"/>Berlin, den <date when="1939-05-02">2. Mai 1939</date>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p006_l006"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p006_l007"/>!n den Schausammlungen des Germanischen Nationalmuseums Nürn-
+        <lb facs="#mannheim-marchivum-1_p006_l008"/>berg ıst das unten abgebildete Karolingische Beschlugstück aus ver-
+      </ab>
+      <ab type="ocr" n="6.2">
+        <lb facs="#mannheim-marchivum-1_p006_l009"/>goldeter Bronze mil geschnitienem Ornamen! von Blumen und \ögeln
+        <lb facs="#mannheim-marchivum-1_p006_l010"/>abhanden gekommen. <unclear cert="0.02">Hlöhe</unclear> 4,6 em. Möglicherweise befindet sich
+      </ab>
+      <ab type="ocr" n="6.3">
+        <lb facs="#mannheim-marchivum-1_p006_l011"/>«lie Katalognummer: F. G. 1971 auf der Rückseite noch aufgemalt.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p006_l012"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes
+        <lb facs="#mannheim-marchivum-1_p006_l013"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an die Direktion
+        <lb facs="#mannheim-marchivum-1_p006_l014"/>des Germanischen Nutionalmuseums Nürnberg, <unclear cert="0.43">Kornmaurkt</unclear> 1.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p006_l015"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p006_l016"/>31_1969_00026.pdf
+      </ab>
+      <pb n="7" facs="#mannheim-marchivum-1_p007" xml:id="mannheim-marchivum-1_pb007" cert="0.85"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p007_l001"/>Ih
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p007_l002"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p007_l003"/>Museenverband)
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p007_l004"/>Geschüftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.42">Schloßfreiheitll</unclear> Fernspr. 524939
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p007_l005"/>Berlin C2, den 8. Junı 1939
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p007_l006"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p007_l007"/>In der <unclear cert="0.17">\ntikensaminlung</unclear> des Kunsthistorischen Museums in Wien
+        <lb facs="#mannheim-marchivum-1_p007_l008"/>urden in <unclear cert="0.08">letzter</unclear> Zeit von einem <unclear cert="0.13">Bronze-Dreifuh;</unclear> <unclear cert="0.39">"römische</unclear> Kaiserzeit
+        <lb facs="#mannheim-marchivum-1_p007_l009"/>zweiderdieSchäfte bekrönenden Mänadenbüsichen abgerissen unden!-
+        <lb facs="#mannheim-marchivum-1_p007_l010"/>wendet. An der Rückseite jeder der Büsten <unclear cert="0.43">belindel</unclear> sich ein Haken, der
+        <lb facs="#mannheim-marchivum-1_p007_l011"/><unclear cert="0.49">vechtwinkligaufgebogen</unclear> ist. Die Köple sind <unclear cert="0.13">ni!</unclear> \Veinreben geschmückt.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p007_l012"/>|
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p007_l013"/>An dem einen Stück wurde beim Abbrechen «ie eine Schmalseite des
+        <lb facs="#mannheim-marchivum-1_p007_l014"/><unclear cert="0.46">kapitelllörmigen</unclear> Sockels ausgerissen, so daß das entwendete Stück
+        <lb facs="#mannheim-marchivum-1_p007_l015"/>dort eine Lücke aufweisen muß.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p007_l016"/>Mitteilungen erbeten an die Geschäftsstelle des Verbundes
+        <lb facs="#mannheim-marchivum-1_p007_l017"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit I) oder an die Antiken-
+        <lb facs="#mannheim-marchivum-1_p007_l018"/>sammlung des <unclear cert="0.45">Kunsthistoris-hen</unclear> Museums, |Vien I, Burgring
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p007_l019"/><unclear cert="0.27">hlar,</unclear> Schriftführer.
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#mannheim-marchivum-1_p007_l020"/>31_1969_00026.pdf
+      </ab>
+      <pb n="8" facs="#mannheim-marchivum-1_p008" xml:id="mannheim-marchivum-1_pb008" cert="0.86"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p008_l001"/>h
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p008_l002"/>Internationaler Verband von Museumsbeamten
+        <lb facs="#mannheim-marchivum-1_p008_l003"/>(Museenverband)
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p008_l004"/>Geschäftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.40">Schloßfreiheiti</unclear> — Fernspr. 52 49 39
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p008_l005"/>Berlin <unclear cert="0.30">C2,</unclear> den <date when="1939-06-21">21. Juni 1939</date>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p008_l006"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p008_l007"/>In der Separalistenzeit 1923 ist aus dem Rathaus in Koblenz ein
+      </ab>
+      <ab type="ocr" n="8.2">
+        <lb facs="#mannheim-marchivum-1_p008_l008"/>@ <unclear cert="0.14">(;emälde</unclear> (es Koblenzer Malers Simon Meister,das den Architekten Jean
+      </ab>
+      <ab type="ocr" n="8.3">
+        <lb facs="#mannheim-marchivum-1_p008_l009"/>Claude <unclear cert="0.36">(de</unclear> <unclear cert="0.36">Lassaulx</unclear> darstellt, gestohlen worden. Alle Nachforschungen
+        <lb facs="#mannheim-marchivum-1_p008_l010"/>nach dem Verbleib «des Bildes sind bisher ergebnislos verlaufen.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p008_l011"/>Die Größe des Bildes olıne Rahmen beträg! wahrscheinlich 65x54 cm.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p008_l012"/>Mitteilungen erbeten an die <unclear cert="0.06">Geschäftsstelle</unclear> des Verbandes
+        <lb facs="#mannheim-marchivum-1_p008_l013"/>(Schloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an den Herrn
+        <lb facs="#mannheim-marchivum-1_p008_l014"/>Oberbürgermeister der Stadt hoblenz, Abt. VII 8. in Koblenz.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p008_l015"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#mannheim-marchivum-1_p008_l016"/><unclear cert="0.42">31_1969_00026.pdf</unclear>
+      </ab>
+      <pb n="9" facs="#mannheim-marchivum-1_p009" xml:id="mannheim-marchivum-1_pb009" cert="0.90"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p009_l001"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p009_l002"/>[3 (Museenverband)
+        <lb facs="#mannheim-marchivum-1_p009_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fermspr. 524939
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p009_l004"/>Berlin C2, den <date when="1939-07-06">6. Juli 1939</date>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p009_l005"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p009_l006"/>Seit Mitte <date when="1939-05">Mai 1939</date> wird im Meimatmuseum Ramsdorf (Kreis Borken,
+        <lb facs="#mannheim-marchivum-1_p009_l007"/><unclear cert="0.12">Provinz</unclear> Westfalen) ein silberner Becher vermißt. Der Becher ist etwa
+        <lb facs="#mannheim-marchivum-1_p009_l008"/>10 cm hoch, hat einen unteren Durchmesser von etwa5 cm und einen
+        <lb facs="#mannheim-marchivum-1_p009_l009"/>oberen von etwa 6 cm. Der Boden zeig! eine Darstellung: „Lasset die
+        <lb facs="#mannheim-marchivum-1_p009_l010"/>Kindlein zu mir kommen“ mit <unclear cert="0.39">Inschriften</unclear> und Stifterzeichen HBundET
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p009_l011"/>und «der Jahreszahl 169. Vergleiche die untenstehende Abbildung.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p009_l012"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes
+        <lb facs="#mannheim-marchivum-1_p009_l013"/>(Sehloßmuseum, Berlin C 2, Schloßfreiheit 1) oder an die Vereinigung
+        <lb facs="#mannheim-marchivum-1_p009_l014"/>Westfälischer Museen, Geschäftsstelle: Landesmuseum der Provinz
+        <lb facs="#mannheim-marchivum-1_p009_l015"/>Westfalen, Münster (Westf.), Domplatz 10.
+      </ab>
+      <ab type="ocr" n="12.2">
+        <lb facs="#mannheim-marchivum-1_p009_l016"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p009_l017"/>31_1969_00026.pdf
+      </ab>
+      <pb n="10" facs="#mannheim-marchivum-1_p010" xml:id="mannheim-marchivum-1_pb010" cert="0.88"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p010_l001"/>Office International des Musees
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p010_l002"/>Disparition d’un tableau de Watteau, au Musee du Louvre.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p010_l003"/>La Direction da Musee du Louvre communique :
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p010_l004"/>Un panneau d’Antoine Watteau, repr&amp;sentant <unclear cert="0.16">I’Indifferent</unclear> <unclear cert="0.48">(n*</unclear> 984 du catalogue Briere) a
+        <lb facs="#mannheim-marchivum-1_p010_l005"/>disparu des salles du Musde du Louvre, le dimanche I juin 1939, entre I5 et 16 heures.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p010_l006"/>Ce tableau entre au Louvre avec la
+        <lb facs="#mannheim-marchivum-1_p010_l007"/>Collection La Caze, en 1869, mesure
+        <lb facs="#mannheim-marchivum-1_p010_l008"/>0 m. 26 de haut, sur 0 m. 20 de large
+        <lb facs="#mannheim-marchivum-1_p010_l009"/>et 3 mm. d’epaisseur. Le tableau est
+        <lb facs="#mannheim-marchivum-1_p010_l010"/>sur panneau de ch@ne et <unclear cert="0.14">parquet&amp;</unclear> de
+        <lb facs="#mannheim-marchivum-1_p010_l011"/>cing traverses horizontales et trois
+        <lb facs="#mannheim-marchivum-1_p010_l012"/>traverses verticales. Ce parquetage a
+        <lb facs="#mannheim-marchivum-1_p010_l013"/>une <unclear cert="0.04">&amp;paisseur</unclear> d’environ 0 m. 015 pour
+        <lb facs="#mannheim-marchivum-1_p010_l014"/>les traverses horizontales et 0 m. 010
+        <lb facs="#mannheim-marchivum-1_p010_l015"/>pour les traverses verticales. Sur la
+        <lb facs="#mannheim-marchivum-1_p010_l016"/>troisıtme et la quatriöme traverse en
+        <lb facs="#mannheim-marchivum-1_p010_l017"/>partant du haut, figure le numero
+        <lb facs="#mannheim-marchivum-1_p010_l018"/>d’inventaire peint en <unclear cert="0.38">rouge:</unclear> M. I. sur
+        <lb facs="#mannheim-marchivum-1_p010_l019"/>la troısıtme traverse horizontale, <unclear cert="0.02">i.122</unclear>
+        <lb facs="#mannheim-marchivum-1_p010_l020"/>sur la quatrieme. Sur la seconde tra-
+        <lb facs="#mannheim-marchivum-1_p010_l021"/>verse horizontale, en partant du haut se
+        <lb facs="#mannheim-marchivum-1_p010_l022"/>trouve une dtiquette portant le <unclear cert="0.50">numdro</unclear>
+        <lb facs="#mannheim-marchivum-1_p010_l023"/>446 du classement d’entree de la col-
+        <lb facs="#mannheim-marchivum-1_p010_l024"/>lection La Caze au Musde du Louvre.
+        <lb facs="#mannheim-marchivum-1_p010_l025"/>Sur la deuxieme, troisitme et quatrie-
+        <lb facs="#mannheim-marchivum-1_p010_l026"/>me traverse horizontale, des fragments
+        <lb facs="#mannheim-marchivum-1_p010_l027"/>de journaux sont encore colles.
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#mannheim-marchivum-1_p010_l028"/>Le cadre mesure O m. 36 de haut sur
+        <lb facs="#mannheim-marchivum-1_p010_l029"/>0 m. 30 de large.
+      </ab>
+      <ab type="ocr" n="7.3">
+        <lb facs="#mannheim-marchivum-1_p010_l030"/>Le jeune homme <unclear cert="0.46">represent€</unclear> porte un habit en satin bleu tres clair, des bas roses,
+        <lb facs="#mannheim-marchivum-1_p010_l031"/>et des souliers jaune-rose, une cape rouge <unclear cert="0.42">doublöe</unclear> de bleu sur le bras droit, un chapeau
+        <lb facs="#mannheim-marchivum-1_p010_l032"/>bleu avee un <unclear cert="0.00">ne&amp;ud</unclear> rose, un <unclear cert="0.09">neud</unclear> sernblable se trouve aussi sur <unclear cert="0.43">l’&amp;paule</unclear> gauche. Fond
+        <lb facs="#mannheim-marchivum-1_p010_l033"/>d’arbres montant vers la gauche, ciel de soleil couchant vers la droite.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p010_l034"/>La direction du Musee du Louvre et <unclear cert="0.46">l’Office</unclear> International des Musdes (2, rue de Mont-
+        <lb facs="#mannheim-marchivum-1_p010_l035"/>pensier ä Paris) seront reconnaissants de tout renseignement pouvant faciliter la restitution du
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p010_l036"/>tableau disparu.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p010_l037"/>31_1969_00026.pdf
+      </ab>
+      <pb n="11" facs="#mannheim-marchivum-1_p011" xml:id="mannheim-marchivum-1_pb011" cert="0.75"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p011_l001"/>RENERS DU <unclear cert="0.23">PANNFAU</unclear> DE <unclear cert="0.46">L’INDIFFERENT</unclear> DE WATTFAU, <unclear cert="0.09">MONTIANT</unclear> <unclear cert="0.43">N'ABPECT</unclear> ET LA <unclear cert="0.01">LIRPOSITION</unclear>
+        <lb facs="#mannheim-marchivum-1_p011_l002"/>DES ELEMENTS DU PARUUETAGE.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p011_l003"/>BACK OF TUE PANEL-PAINTING ! L’INDIFFERENT BY WATTRAU, SHOWING TIIE ASPECT AND
+        <lb facs="#mannheim-marchivum-1_p011_l004"/><unclear cert="0.12">ASSPMBLING</unclear> OF THE <unclear cert="0.34">BATTENS.</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p011_l005"/>OFFICE INTERNATIONAL DES MUSEES
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p011_l006"/>31_1969_00026.pdf
+      </ab>
+      <pb n="12" facs="#mannheim-marchivum-1_p012" xml:id="mannheim-marchivum-1_pb012" cert="0.57"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p012_l001"/>CADRE DU TABLFAU DE WATTBAL LA FINETTI . <unclear cert="0.34">QUI</unclear> FAISAIT PENDANT A L’INDIPFÜKENT
+        <lb facs="#mannheim-marchivum-1_p012_l002"/>DISPARU DU MUSEE DU LOUVHR. <unclear cert="0.19">L.KS</unclear> CADRES DE CES DEUX TABLEAUX SONT IDENTIQUES
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p012_l003"/>um
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p012_l004"/><unclear cert="0.43">2</unclear> <unclear cert="0.21">u;</unclear> <unclear cert="0.00">ig</unclear> <unclear cert="0.00">n._.LzeT</unclear> <unclear cert="0.46">un</unclear> <unclear cert="0.07">urn</unclear> <unclear cert="0.00">j.</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l005"/><unclear cert="0.25">x</unclear> <unclear cert="0.21">denne</unclear> <unclear cert="0.20">Nee</unclear> <unclear cert="0.45">ei</unclear> Minden. <unclear cert="0.24">nn</unclear> <unclear cert="0.39">Mi</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p012_l006"/><unclear cert="0.00">E</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l007"/><unclear cert="0.37">Non</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l008"/>2
+        <lb facs="#mannheim-marchivum-1_p012_l009"/><unclear cert="0.00">j</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l010"/><unclear cert="0.38">4</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l011"/>-
+        <lb facs="#mannheim-marchivum-1_p012_l012"/><unclear cert="0.13">er</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l013"/><unclear cert="0.48">[7</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p012_l014"/><unclear cert="0.37">u:</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l015"/><unclear cert="0.47">wo</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p012_l016"/><unclear cert="0.35">A</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p012_l017"/><unclear cert="0.00">PERSD</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p012_l018"/>FRAME OF THE PAINTING 1.A FINEITE BY WATTEAU, THE FELLOW-PICTURE TO <unclear cert="0.09">L’INDIFFÄRENT</unclear>
+        <lb facs="#mannheim-marchivum-1_p012_l019"/>STOLEN FROM THE LOUVRE MUSEUM THE FRAMES <unclear cert="0.38">Or</unclear> <unclear cert="0.40">TIESE</unclear> <unclear cert="0.43">TWO</unclear> PAINTINGS ARB IDENTICAL
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p012_l020"/><unclear cert="0.00">ENEBN</unclear> <unclear cert="0.00">ATI</unclear> <unclear cert="0.00">ENA</unclear> LEN <unclear cert="0.50">USEUME</unclear> <unclear cert="0.00">HER</unclear> <unclear cert="0.32">ETE</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p012_l021"/>31_1969_00026.pdf
+      </ab>
+      <pb n="13" facs="#mannheim-marchivum-1_p013" xml:id="mannheim-marchivum-1_pb013" cert="0.92"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p013_l001"/>International Museums Office
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p013_l002"/>A painting by Watteau stolen from the Louvre Museum.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p013_l003"/>The Directorate of the Louvre Museum has issued the following communique :
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p013_l004"/>A panel-painting by Antoine Watteau, known under the title of L'Indifferent (No. 984 ın
+        <lb facs="#mannheim-marchivum-1_p013_l005"/>the Briere Catalogue) was abstracted <unclear cert="0.44">[rom</unclear> the galleries of the Louvre Museum on June <unclear cert="0.49">I</unclear> <unclear cert="0.49">Ith,</unclear>
+        <lb facs="#mannheim-marchivum-1_p013_l006"/>ı939, between 3 and 4 p.m.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p013_l007"/>This painting, which was acquired
+        <lb facs="#mannheim-marchivum-1_p013_l008"/>by the Louvre with the La Caze Col-
+        <lb facs="#mannheim-marchivum-1_p013_l009"/>lection in 1869, measures 26 cms. in
+        <lb facs="#mannheim-marchivum-1_p013_l010"/>height, 20 cms. in width and 3 mms.
+        <lb facs="#mannheim-marchivum-1_p013_l011"/>in thickness. It is executed on a
+        <lb facs="#mannheim-marchivum-1_p013_l012"/>cross-battened oak panel made up of
+        <lb facs="#mannheim-marchivum-1_p013_l013"/>five horizontal battens about 15 mms.
+        <lb facs="#mannheim-marchivum-1_p013_l014"/>thick and 3 vertical battens about
+        <lb facs="#mannheim-marchivum-1_p013_l015"/>10 mms. thick. The third and fourth
+        <lb facs="#mannheim-marchivum-1_p013_l016"/>horizontal battens, counting from the
+        <lb facs="#mannheim-marchivum-1_p013_l017"/>top, bear the inventory number paint-
+        <lb facs="#mannheim-marchivum-1_p013_l018"/>ed in red : M. I. on the third, and
+        <lb facs="#mannheim-marchivum-1_p013_l019"/>the figures 1122 on the fourth. To
+        <lb facs="#mannheim-marchivum-1_p013_l020"/>the second horizontal batten, counting
+        <lb facs="#mannheim-marchivum-1_p013_l021"/>from the top, is <unclear cert="0.40">affıxed</unclear> a label bear-
+        <lb facs="#mannheim-marchivum-1_p013_l022"/>ing the classification number 446 as-
+        <lb facs="#mannheim-marchivum-1_p013_l023"/>signed to the painting when it entered
+        <lb facs="#mannheim-marchivum-1_p013_l024"/>the Louvre Museum with the La
+        <lb facs="#mannheim-marchivum-1_p013_l025"/>Caze Collection. Fragments of news-
+        <lb facs="#mannheim-marchivum-1_p013_l026"/>paper still adhere to the second, third
+        <lb facs="#mannheim-marchivum-1_p013_l027"/>and fourth hozirontal battens.
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#mannheim-marchivum-1_p013_l028"/>The frame measures 36 cms X 30cms.
+      </ab>
+      <ab type="ocr" n="7.3">
+        <lb facs="#mannheim-marchivum-1_p013_l029"/>The young man represented, as
+        <lb facs="#mannheim-marchivum-1_p013_l030"/>shown in the accompanying photo-
+        <lb facs="#mannheim-marchivum-1_p013_l031"/>graph, is dressed in a very pale blue satin coat, pink stockings and yellowish pink shoes, a
+        <lb facs="#mannheim-marchivum-1_p013_l032"/>red cape lined with blue on his right arm ; a blue hat with a pink bow, and a similar bow
+        <lb facs="#mannheim-marchivum-1_p013_l033"/>on the left shoulder. Background: trees <unclear cert="0.00">rising</unclear> on the left, a sunset sky on the right.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p013_l034"/>The Directorate of the Louvre Museun: and the International Museums Office (2, rue de
+        <lb facs="#mannheim-marchivum-1_p013_l035"/>Montpensier, Paris) will be grateful for ary information of a nature to facilitate the recovery
+        <lb facs="#mannheim-marchivum-1_p013_l036"/>of the stolen picture.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p013_l037"/>IMP, UNION, 13, RUE MECHAIN, PARIS,
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p013_l038"/>31_1969_00026.pdf
+      </ab>
+      <pb n="14" facs="#mannheim-marchivum-1_p014" xml:id="mannheim-marchivum-1_pb014" cert="0.89"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p014_l001"/>Internationaler Verband von Museumsbeamten
+        <lb facs="#mannheim-marchivum-1_p014_l002"/>(Museenverband)
+        <lb facs="#mannheim-marchivum-1_p014_l003"/>Geschäftsstelle <unclear cert="0.43">Schlobmuseum,</unclear> Berlin C2, <unclear cert="0.27">Schloßfreiheırtll</unclear> <unclear cert="0.40">Fernspr.</unclear> 524939
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p014_l004"/>Berlin C 2, den <date when="1939-08-29">29. August 1939</date>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p014_l005"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p014_l006"/>Aus der Staatsgemäldesammlung im Residenzmuseum zu Bamberg
+        <lb facs="#mannheim-marchivum-1_p014_l007"/>wurde in der Nacht vom 19. zum 20. August ein Gemälde von
+        <lb facs="#mannheim-marchivum-1_p014_l008"/>J.A.Angermeyer (1674 — um 1740) „Haselnußzweig‘‘, Öl/Holz,
+        <lb facs="#mannheim-marchivum-1_p014_l009"/>h. 15, br. <unclear cert="0.48">8</unclear> <unclear cert="0.48">cm,</unclear> Inv.-Nr. 5850 (1855) entwendet. Vergleiche die
+        <lb facs="#mannheim-marchivum-1_p014_l010"/>untenstehende Abbildung.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p014_l011"/>Mitteilungen erbeten an die <unclear cert="0.29">Geschäftsstelle</unclear> des Verbandes (Schloß-
+        <lb facs="#mannheim-marchivum-1_p014_l012"/>museum, Berlin C 2, Schloßfreiheit 1) oder an die Direktion der
+        <lb facs="#mannheim-marchivum-1_p014_l013"/>Bayerischen Staatsgemäldesammlungen, München 2, Barerstraße 27.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p014_l014"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p014_l015"/>31_1969_00026.pdf
+      </ab>
+      <pb n="15" facs="#mannheim-marchivum-1_p015" xml:id="mannheim-marchivum-1_pb015" cert="0.85"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p015_l001"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p015_l002"/>Geschäftsstelle Schloßmuseum, Berlin C2, Sehloßfreiheitll
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p015_l003"/><unclear cert="0.43">Museenverband</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p015_l004"/><unclear cert="0.42">Fernspr.</unclear> 524939
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p015_l005"/>Berlin C 2, den <date when="1940-09-14">14. September 1940</date>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p015_l006"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p015_l007"/>% Am <date when="1944-09-08">8. September 1944</date> wurde aus dem Herzog Anton Ulrich-Museum
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p015_l008"/>zu Braunschweig während der Öffnungszeit von <unclear cert="0.00">11-13</unclear> Uhr die so-
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p015_l009"/>genannte Zahnstangenuhr entwendet.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p015_l010"/><unclear cert="0.43">I}</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p015_l011"/><unclear cert="0.45">“u</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p015_l012"/><unclear cert="0.04">EI)</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p015_l013"/><unclear cert="0.00">Pr}</unclear>
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p015_l014"/><unclear cert="0.30">im</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p015_l015"/>kei
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#mannheim-marchivum-1_p015_l016"/>I
+        <lb facs="#mannheim-marchivum-1_p015_l017"/><unclear cert="0.14">RE:</unclear>
+        <lb facs="#mannheim-marchivum-1_p015_l018"/><unclear cert="0.49">M</unclear>
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#mannheim-marchivum-1_p015_l019"/>Beschreibung der Uhr: Die Uhr
+        <lb facs="#mannheim-marchivum-1_p015_l020"/><unclear cert="0.50">(Nr.</unclear> <unclear cert="0.50">74</unclear> der kunstgewerblichen Gegen-
+        <lb facs="#mannheim-marchivum-1_p015_l021"/>stände des 17. und <unclear cert="0.49">18.</unclear> Jahrhunderts)
+        <lb facs="#mannheim-marchivum-1_p015_l022"/>besteht aus einem zvlinderförmigen
+        <lb facs="#mannheim-marchivum-1_p015_l023"/>Messinggehäuse mit einem Durch-
+        <lb facs="#mannheim-marchivum-1_p015_l024"/>messer von etwa 6 cm und einer
+        <lb facs="#mannheim-marchivum-1_p015_l025"/>Tiefe von ca. <unclear cert="0.39">(cm.</unclear> Die auf einer
+        <lb facs="#mannheim-marchivum-1_p015_l026"/>Seite mit Zähnen besetzte Stange ist
+        <lb facs="#mannheim-marchivum-1_p015_l027"/>30 cm lang. Der <unclear cert="0.00">«einzige</unclear> Stahlzeiger
+        <lb facs="#mannheim-marchivum-1_p015_l028"/>der Uhr ist ursprünglich nicht zu-
+        <lb facs="#mannheim-marchivum-1_p015_l029"/>gehörig; «die alten Zeiger sind ab-
+        <lb facs="#mannheim-marchivum-1_p015_l030"/>gebrochen. Römische <unclear cert="0.37">Bezillerung.</unclear>
+        <lb facs="#mannheim-marchivum-1_p015_l031"/>Das Werk wurde in Bewegung ge-
+        <lb facs="#mannheim-marchivum-1_p015_l032"/>setzt <unclear cert="0.31">«dadurch.</unclear> daß es sich durch
+        <lb facs="#mannheim-marchivum-1_p015_l033"/>das eigene Schwergewicht an der
+        <lb facs="#mannheim-marchivum-1_p015_l034"/>Z.ahnstange entlang abwärts bewegte.
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#mannheim-marchivum-1_p015_l035"/>Näheres ist aus der <unclear cert="0.21">leigegebenen</unclear> sche-
+        <lb facs="#mannheim-marchivum-1_p015_l036"/>matischen Zeichnung ersichtlich.
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#mannheim-marchivum-1_p015_l037"/>Mitteilungen erbeten an «die Geschäftsstelle des Verbandes (Schloß-
+        <lb facs="#mannheim-marchivum-1_p015_l038"/>museum, Berlin <unclear cert="0.50">C</unclear> <unclear cert="0.50">2,</unclear> Schloßfreiheit 1) oder an die Direktion des
+        <lb facs="#mannheim-marchivum-1_p015_l039"/>Herzog Anton <unclear cert="0.08">Ulrich-</unclear> <unclear cert="0.08">Museums,</unclear> Braunschweig, Museumsstraße 1,
+        <lb facs="#mannheim-marchivum-1_p015_l040"/>Fernruf 7295,
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#mannheim-marchivum-1_p015_l041"/>Klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#mannheim-marchivum-1_p015_l042"/>31_1969_00026.pdf
+      </ab>
+      <pb n="16" facs="#mannheim-marchivum-1_p016" xml:id="mannheim-marchivum-1_pb016" cert="0.88"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p016_l001"/>INTERNATIONALER VERBAND VON MUSEUMSBEAMTEN ( <unclear cert="0.36">MUSEENVERBAND</unclear> )
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p016_l002"/>Geschäftsstelle: Schlossmuseun,Berlin <unclear cert="0.31">GC</unclear> 2, Schlegfreiheit 1
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p016_l003"/>+
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p016_l004"/><unclear cert="0.46">a</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p016_l005"/>Fernsprecher: 52 4939 Berlin,den 15.Juni 194
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p016_l006"/>Seit dem Jahre 1937 vermißt Herr Dr. 6 rneper Vorsitzender
+        <lb facs="#mannheim-marchivum-1_p016_l007"/>des Deutschen Sprachvereins Gauverband Brandenburg in Frankfurt-Oder,
+        <lb facs="#mannheim-marchivum-1_p016_l008"/>Gubenerstrasse 36, eine zart kolorierte Silberstiftzei chnung ( 15 x
+        <lb facs="#mannheim-marchivum-1_p016_l009"/>10 cm) von Fr. Aug. <unclear cert="0.43">Junge</unclear> ( 1781 - 1841 ) ohne Signatur, darstellend
+        <lb facs="#mannheim-marchivum-1_p016_l010"/>Prof. W. Tr. Krug in Uniform <unclear cert="0.29">(1813),</unclear> rechts dessen Gattin, ihre
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#mannheim-marchivum-1_p016_l011"/>Schwester in der Mitte, alle drei am Tisch sitzend.
+      </ab>
+      <ab type="ocr" n="7.3">
+        <lb facs="#mannheim-marchivum-1_p016_l012"/>Anscheinend ist Aie Zeichnung aus häuslicher Verwahrung entwendet
+        <lb facs="#mannheim-marchivum-1_p016_l013"/>worden.
+      </ab>
+      <ab type="ocr" n="7.4">
+        <lb facs="#mannheim-marchivum-1_p016_l014"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Sohloss-
+        <lb facs="#mannheim-marchivum-1_p016_l015"/>museum, Berlin 0 2, Schloßfreiheit 1) oder an Herrn Dr. Groeper in
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p016_l016"/>Frankfurt-Oder, Gubenerstrasse 36.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p016_l017"/>Versitzender.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p016_l018"/>31_1969_00026.pdf
+      </ab>
+      <pb n="17" facs="#mannheim-marchivum-1_p017" xml:id="mannheim-marchivum-1_pb017" cert="0.76"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p017_l001"/>Internationaler Verband vi Mus
+        <lb facs="#mannheim-marchivum-1_p017_l002"/>Geschäftsstelle. Schlossmussum, Berli
+        <lb facs="#mannheim-marchivum-1_p017_l003"/>Fernsprecher; 52 49
+        <lb facs="#mannheim-marchivum-1_p017_l004"/>2 5 &amp;
+      </ab>
+      <ab type="ocr" n="2.2">
+        <lb facs="#mannheim-marchivum-1_p017_l005"/><unclear cert="0.10">HE</unclear> <unclear cert="0.13">SET</unclear> <unclear cert="0.13">En</unclear> <unclear cert="0.04">13</unclear> 8
+        <lb facs="#mannheim-marchivum-1_p017_l006"/><unclear cert="0.42">ön</unclear> der Nacht zum <date when="1942-08-03">3. August 1942</date> s
+        <lb facs="#mannheim-marchivum-1_p017_l007"/>in <unclear cert="0.42">ne</unclear> mittels Einbruch 14 Fi
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p017_l008"/><unclear cert="0.48">io</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p017_l009"/><unclear cert="0.21">Re</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p017_l010"/>net <unclear cert="0.09">er</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l011"/>1)
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p017_l012"/>tohlen worden
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p017_l013"/><unclear cert="0.44">G</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p017_l014"/><unclear cert="0.22">Een</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l015"/><unclear cert="0.01">kolGd</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p017_l016"/><unclear cert="0.15">714</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l017"/><unclear cert="0.05">ls.</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p017_l018"/>ingerring, 17. Jah
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p017_l019"/>Jahrb. XIX,
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p017_l020"/>Anfang
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#mannheim-marchivum-1_p017_l021"/><unclear cert="0.36">eunsbeanten</unclear> (Museenverband)
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#mannheim-marchivum-1_p017_l022"/>n C 2, Schlossfreiheit 1
+        <lb facs="#mannheim-marchivum-1_p017_l023"/>39
+        <lb facs="#mannheim-marchivum-1_p017_l024"/>01 Berlin,den <date when="1942-09-07">7.September 1942</date>
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#mannheim-marchivum-1_p017_l025"/><unclear cert="0.32">nzeige,.</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l026"/>ind in Schlossmuseum zu Schwerin
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#mannheim-marchivum-1_p017_l027"/>ngerringe, die unten näher bezeich-
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#mannheim-marchivum-1_p017_l028"/>rhundert, veröffentlicht im Weckl.
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#mannheim-marchivum-1_p017_l029"/>Beschreibung, filierte Ring ist auf der Schauseite mit
+        <lb facs="#mannheim-marchivum-1_p017_l030"/>? sich umschlingender Hände verziert.
+      </ab>
+      <ab type="ocr" n="22.2">
+        <lb facs="#mannheim-marchivum-1_p017_l031"/>2) <unclear cert="0.28">PFingerring,</unclear> Gold, <unclear cert="0.26">Di</unclear> cm, <unclear cert="0.21">RBr.:</unclear> 0,6 em, 15.dJahrhundert, ver-
+        <lb facs="#mannheim-marchivum-1_p017_l032"/><unclear cert="0.44">öffentiicht</unclear> ım <unclear cert="0.28">Necki</unclear> <unclear cert="0.28">."ahrb.</unclear> 27, S. 184,
+        <lb facs="#mannheim-marchivum-1_p017_l033"/>Beschreibung: Der durca Hederkraft sich schlisßende einfach <unclear cert="0.00">yanz</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l034"/>filierto <unclear cert="0.41">Bing</unclear> <unclear cert="0.36">räst</unclear> suf der Außenseite eingegraben die Jnschrif
+        <lb facs="#mannheim-marchivum-1_p017_l035"/>"halt ghe bot so helpt de got".
+      </ab>
+      <ab type="ocr" n="22.3">
+        <lb facs="#mannheim-marchivum-1_p017_l036"/>3) er Heiligen <unclear cert="0.23">un</unclear> <unclear cert="0.00">TIB,</unclear> 15. Jahrhundert.
+      </ab>
+      <ab type="ocr" n="22.4">
+        <lb facs="#mannheim-marchivum-1_p017_l037"/><unclear cert="0.44">Eche</unclear> Ges Ringes bildet die vertieft in
+      </ab>
+      <ab type="ocr" n="24.1">
+        <lb facs="#mannheim-marchivum-1_p017_l038"/><unclear cert="0.35">\ende</unclear>
+      </ab>
+      <ab type="ocr" n="25.1">
+        <lb facs="#mannheim-marchivum-1_p017_l039"/>In Knie W
+      </ab>
+      <ab type="ocr" n="28.1">
+        <lb facs="#mannheim-marchivum-1_p017_l040"/>4) Fingerring, Colä mit <unclear cert="0.00">KR.</unclear> <unclear cert="0.18">se.</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l041"/>Beschreibunz: Jer rit Laubwerk
+        <lb facs="#mannheim-marchivum-1_p017_l042"/>durchbrochen ; <unclear cert="0.00">By]</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l043"/>stalt, der <unclear cert="0.44">weiß</unclear> <unclear cert="0.48">au</unclear>
+      </ab>
+      <ab type="ocr" n="29.1">
+        <lb facs="#mannheim-marchivum-1_p017_l044"/>liches <unclear cert="0.00">Brustbild,</unclear>
+      </ab>
+      <ab type="ocr" n="34.1">
+        <lb facs="#mannheim-marchivum-1_p017_l045"/><unclear cert="0.41">Darstellung</unclear> Heilisen Familie
+      </ab>
+      <ab type="ocr" n="35.1">
+        <lb facs="#mannheim-marchivum-1_p017_l046"/><unclear cert="0.00">mui</unclear>
+      </ab>
+      <ab type="ocr" n="36.1">
+        <lb facs="#mannheim-marchivum-1_p017_l047"/>der
+      </ab>
+      <ab type="ocr" n="38.1">
+        <lb facs="#mannheim-marchivum-1_p017_l048"/>ird dies Schmuckstück durch 2 durch-
+        <lb facs="#mannheim-marchivum-1_p017_l049"/>‚kt cm, 18. Jahrhundert.
+      </ab>
+      <ab type="ocr" n="39.1">
+        <lb facs="#mannheim-marchivum-1_p017_l050"/>Blumen gezi Goldreif ist
+        <lb facs="#mannheim-marchivum-1_p017_l051"/>ziert ein Achat in ovaler Ge-
+      </ab>
+      <ab type="ocr" n="39.2">
+        <lb facs="#mannheim-marchivum-1_p017_l052"/>runde ein antikisierendes, männ-
+      </ab>
+      <ab type="ocr" n="39.3">
+        <lb facs="#mannheim-marchivum-1_p017_l053"/>ı Seite her aufgenommen, <unclear cert="0.40">trägt.</unclear>
+      </ab>
+      <ab type="ocr" n="40.1">
+        <lb facs="#mannheim-marchivum-1_p017_l054"/><unclear cert="0.30">Re</unclear>
+        <lb facs="#mannheim-marchivum-1_p017_l055"/><unclear cert="0.43">erTve</unclear>
+      </ab>
+      <ab type="ocr" n="41.1">
+        <lb facs="#mannheim-marchivum-1_p017_l056"/>und
+      </ab>
+      <ab type="ocr" n="42.1">
+        <lb facs="#mannheim-marchivum-1_p017_l057"/>5) Ein Paar Verlobungsringze hrfarhiges Gold, 1831
+      </ab>
+      <ab type="ocr" n="42.2">
+        <lb facs="#mannheim-marchivum-1_p017_l058"/>6)
+        <lb facs="#mannheim-marchivum-1_p017_l059"/>Besehreibung: <unclear cert="0.23">Beide</unclear> Ringe sind glsiohartig. Sie sind hohl gearbei-
+        <lb facs="#mannheim-marchivum-1_p017_l060"/>tet und mit <unclear cert="0.01">daa</unclear> lurchzogen. An der Stein-Stel le eine Klappe,
+        <lb facs="#mannheim-marchivum-1_p017_l061"/>auf lie "Gustav ezw. <unclear cert="0.00">"TIuwise”</unclear> graviert ist. Neben <unclear cert="0.22">3.</unclear> r Klappe
+        <lb facs="#mannheim-marchivum-1_p017_l062"/><unclear cert="0.00">durchbrochen</unclear> <unclear cert="0.37">#2:</unclear> itet Rosenranken aus mehrfarbige Gold.Jm
+        <lb facs="#mannheim-marchivum-1_p017_l063"/><unclear cert="0.40">Jdnnern</unclear> <unclear cert="0.40">graviert:</unclear> <unclear cert="0.43">"ü,</unclear> Tuli 1831
+      </ab>
+      <ab type="ocr" n="42.3">
+        <lb facs="#mannheim-marchivum-1_p017_l064"/>7) Trauring, Gola 79
+        <lb facs="#mannheim-marchivum-1_p017_l065"/>Beschreihı De <unclear cert="0.43">hlichtevileif</unclear> aus schwerem Dukatengold ist bei-
+        <lb facs="#mannheim-marchivum-1_p017_l066"/><unclear cert="0.47">derseits</unclear> <unclear cert="0.00">z$</unclear> Jn Jnnern ist graviert;"H C R <unclear cert="0.28">1779®</unclear>
+      </ab>
+      <ab type="ocr" n="42.4">
+        <lb facs="#mannheim-marchivum-1_p017_l067"/>8) <unclear cert="0.49">Verlobunesring,</unclear> mehrfarbiges Cold, 1838.
+        <lb facs="#mannheim-marchivum-1_p017_l068"/>Beschreibung er Bing hat die Gestalt einer sich in den Schwanz
+        <lb facs="#mannheim-marchivum-1_p017_l069"/>beißenden <unclear cert="0.45">Jchlange.</unclear> Er <unclear cert="0.36">is*</unclear> graviert und <unclear cert="0.02">52</unclear> <unclear cert="0.00">bato</unclear> ndförnig durch-
+        <lb facs="#mannheim-marchivum-1_p017_l070"/>brochen, <unclear cert="0.19">Be</unclear> die <unclear cert="0.41">if</unclear> der Höhlung liegenden Haare sichtbar werden.
+        <lb facs="#mannheim-marchivum-1_p017_l071"/>Jm Jnnern graviert: "3.15.Febr. 1838".
+      </ab>
+      <ab type="ocr" n="43.1">
+        <lb facs="#mannheim-marchivum-1_p017_l072"/>9)
+      </ab>
+      <ab type="ocr" n="44.1">
+        <lb facs="#mannheim-marchivum-1_p017_l073"/>31_1969_00026.pdf
+      </ab>
+      <pb n="18" facs="#mannheim-marchivum-1_p018" xml:id="mannheim-marchivum-1_pb018" cert="0.89"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p018_l001"/>9) Pingerring, Golä mit Bdelsteinen, Mitte 19.Jahrhundert.
+        <lb facs="#mannheim-marchivum-1_p018_l002"/>Beschreibung: Der schlichte nach vorn sich verbreiternde Gold-
+        <lb facs="#mannheim-marchivum-1_p018_l003"/>ring trägt vorne ein herzförmiges Schild, bestehend aus einer
+        <lb facs="#mannheim-marchivum-1_p018_l004"/>herzförmigen Diamantenrose, umgeben von kleinen Kubinen. Seit-
+        <lb facs="#mannheim-marchivum-1_p018_l005"/>lich davon je eine Blume, bestehend aus einem Kranz kleiner
+        <lb facs="#mannheim-marchivum-1_p018_l006"/>Smaragde mit einer Perle als Kelch in der Mitte. Daran anschlie-
+        <lb facs="#mannheim-marchivum-1_p018_l007"/>ßend gravierte Blätter. Es fehlt <unclear cert="0.48">eine</unclear> Perle, ferner 3 <unclear cert="0.17">Smaragäen.</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p018_l008"/><unclear cert="0.00">10)</unclear> Fingerring mit schwarzem, rotem und grünem Stein mit den Symbolen
+        <lb facs="#mannheim-marchivum-1_p018_l009"/>von Glaube, Liebe und Hoffnung, Gold, 1.Hälfte 19.Jahrhundert.
+        <lb facs="#mannheim-marchivum-1_p018_l010"/>Beschreibung: Der goldene stark abgenutzte Reif hat vorne 3
+        <lb facs="#mannheim-marchivum-1_p018_l011"/>Steine in oblonger Kastenfassung. Die Steine sind der Reihen-
+        <lb facs="#mannheim-marchivum-1_p018_l012"/>folge nach schwarz, rot und grün, die eingeschnittenen Symbole
+        <lb facs="#mannheim-marchivum-1_p018_l013"/>sind, Kreuz, flammendes Herz und Anker.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p018_l014"/>11) Fingerring mit schwarzem, rotem und grünem Stein mit den Symbolen
+        <lb facs="#mannheim-marchivum-1_p018_l015"/>von Glaube, Liebe und Hoffnung, Gold, 1.Hälfte 19.Jahrhundert.
+        <lb facs="#mannheim-marchivum-1_p018_l016"/>Beschreibuhg: Der dünne goldene Reif trägt vorne in geperlter
+        <lb facs="#mannheim-marchivum-1_p018_l017"/>ovaler Kastenfassung drei ovale Steine, der Reihenfolge nach
+        <lb facs="#mannheim-marchivum-1_p018_l018"/>schwarz, rot und grün, mit den eingeschnittenen Symbolen:
+        <lb facs="#mannheim-marchivum-1_p018_l019"/>Kreuz, flammendes Herz und Anker.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p018_l020"/>12) Fingerring, Gold mit Glaseinsätzen, 18.-19.Jahrhundert.
+        <lb facs="#mannheim-marchivum-1_p018_l021"/><unclear cert="0.25">Beschreibung:</unclear> <unclear cert="0.25">Es</unclear> sind 2 dünne Golddrähte, an denen schräge unter
+        <lb facs="#mannheim-marchivum-1_p018_l022"/>einander zwei liegende ovale Kapseln mit geperlter Umrahmung
+        <lb facs="#mannheim-marchivum-1_p018_l023"/>sitzen. Die Kapseln, die einen nach unten aufklappbaren Deckel
+        <lb facs="#mannheim-marchivum-1_p018_l024"/>besitzen, sind mit 2 Glaspdatten ausgefüllt, deren obere
+        <lb facs="#mannheim-marchivum-1_p018_l025"/>mugelig ist.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p018_l026"/>13) Fingerring mit Glaskapsel, in die die Gestalt der "Hoffnung"
+        <lb facs="#mannheim-marchivum-1_p018_l027"/>schnitten ist, Gold.
+        <lb facs="#mannheim-marchivum-1_p018_l028"/>Beschreibung: Der Ring hat beiderseits neben dem Schäustück
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#mannheim-marchivum-1_p018_l029"/>on <unclear cert="0.48">ge</unclear> <unclear cert="0.24">Deu</unclear> Goldrande einge-
+      </ab>
+      <ab type="ocr" n="9.3">
+        <lb facs="#mannheim-marchivum-1_p018_l030"/>sel, enthaltend eine Haarlocke
+      </ab>
+      <ab type="ocr" n="9.4">
+        <lb facs="#mannheim-marchivum-1_p018_l031"/><unclear cert="0.43">ern</unclear> 'ist von unten her die stehen-
+      </ab>
+      <ab type="ocr" n="9.5">
+        <lb facs="#mannheim-marchivum-1_p018_l032"/><unclear cert="0.40">En</unclear> dem Änker eingeschnitten.
+      </ab>
+      <ab type="ocr" n="9.6">
+        <lb facs="#mannheim-marchivum-1_p018_l033"/>'schlußplatte ist Zer-
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p018_l034"/>einge-
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p018_l035"/>zwei gepreßte Blätter. Das
+        <lb facs="#mannheim-marchivum-1_p018_l036"/>faßte Schaustück ist eir
+        <lb facs="#mannheim-marchivum-1_p018_l037"/><unclear cert="0.49">Jn</unclear> die obere Glasplatte
+      </ab>
+      <ab type="ocr" n="11.2">
+        <lb facs="#mannheim-marchivum-1_p018_l038"/>de allegorische Figur der Ho
+        <lb facs="#mannheim-marchivum-1_p018_l039"/>durch Schnitt verzier
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p018_l040"/>+
+        <lb facs="#mannheim-marchivum-1_p018_l041"/>Jon
+        <lb facs="#mannheim-marchivum-1_p018_l042"/>IR
+        <lb facs="#mannheim-marchivum-1_p018_l043"/><unclear cert="0.44">ir</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p018_l044"/>14
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p018_l045"/>osette von Strass-Steinen, Silber, vergoldet,um 1770.
+        <lb facs="#mannheim-marchivum-1_p018_l046"/><unclear cert="0.25">8:</unclear> Der mit einer Blüte, in hochaufliegendem Metall-
+        <lb facs="#mannheim-marchivum-1_p018_l047"/><unclear cert="0.00">gsstellt#,</unclear> beiderseits gezierte Ring trägt als Schau-
+        <lb facs="#mannheim-marchivum-1_p018_l048"/>Rosette von 10 kleinen und 1 großen in Silber ge-
+        <lb facs="#mannheim-marchivum-1_p018_l049"/><unclear cert="0.21">ss-Steinen.</unclear>
+        <lb facs="#mannheim-marchivum-1_p018_l050"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloss-
+        <lb facs="#mannheim-marchivum-1_p018_l051"/>museum, Berlin C 2, Schlossfreiheit 1) oder an das Mecklenburgische
+        <lb facs="#mannheim-marchivum-1_p018_l052"/>Landesmuseum in Schwerin in Mecklenburg
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#mannheim-marchivum-1_p018_l053"/><unclear cert="0.35">Kita</unclear> r
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#mannheim-marchivum-1_p018_l054"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#mannheim-marchivum-1_p018_l055"/><unclear cert="0.45">31_1969_00026.pdf</unclear>
+      </ab>
+      <pb n="19" facs="#mannheim-marchivum-1_p019" xml:id="mannheim-marchivum-1_pb019" cert="0.91"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p019_l001"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p019_l002"/>» (Museenverband)
+        <lb facs="#mannheim-marchivum-1_p019_l003"/>Geschäftsstelle Sehloßmuseum, Berlin C2, <unclear cert="0.20">Schloßfreiheit,</unclear> Fernspz 5242 39
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p019_l004"/>Berlin C2.den <date when="1942-10-12">12. Oktober 1942</date>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p019_l005"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p019_l006"/>Am <date when="1942-09-29">29. September 1942</date> ist aus der Schausammlung der Galerie des
+        <lb facs="#mannheim-marchivum-1_p019_l007"/><unclear cert="0.00">L»"</unclear> Kunsthistorischen Museums in Wien das hier abgebildete Gemälde
+        <lb facs="#mannheim-marchivum-1_p019_l008"/>(männliches Bildnis, venezianisch, um 1540, Holz, 24x15 cm) ent-
+        <lb facs="#mannheim-marchivum-1_p019_l009"/>wendet worden.
+        <lb facs="#mannheim-marchivum-1_p019_l010"/>Als Täter kommt vermutlich ein Mann von 25 bis 30 Jahren in Be-
+        <lb facs="#mannheim-marchivum-1_p019_l011"/>tracht, der Fragen an die Aufseher in fremdländischem (slavischem ?)
+        <lb facs="#mannheim-marchivum-1_p019_l012"/>Akzent gerichtet hatte. Die Kriminalpolizei ist mit der Klärung des
+        <lb facs="#mannheim-marchivum-1_p019_l013"/>Falles sofort befaßt worden.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p019_l014"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes ( Schloßmuseum,
+        <lb facs="#mannheim-marchivum-1_p019_l015"/>Berlin C 2, Schloßfreiheit 1) oder an die Direktion des Kunsthistorischen
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p019_l016"/>Museums, Wien I, Burgring 5.
+        <lb facs="#mannheim-marchivum-1_p019_l017"/>R. Schmidt, Vorsitzender.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p019_l018"/><unclear cert="0.47">31_1969_00026.pdf</unclear>
+      </ab>
+      <pb n="20" facs="#mannheim-marchivum-1_p020" xml:id="mannheim-marchivum-1_pb020" cert="0.91"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p020_l001"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p020_l002"/><unclear cert="0.42">[Museenverband)</unclear>
+        <lb facs="#mannheim-marchivum-1_p020_l003"/>Geschäftsstelle Sehloßmuseum, Berlin C2, Schloßfreiheit 1 — Fernspr. 52 42 39
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p020_l004"/>Berlin C 2, den <date when="1942-10-27">27. Oktober 1942</date>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p020_l005"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p020_l006"/>Am <date when="1942-10-07">7.10.1942</date> wurden aus der Landesgalerie Prag entwendet:
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#mannheim-marchivum-1_p020_l007"/>1. Bild von Jan Breughel dem Älteren, benannt „Vlämische Kir-
+        <lb facs="#mannheim-marchivum-1_p020_l008"/>mes“, stellt breite Dorfstraße dar, die in der Ferne mit Kirche
+        <lb facs="#mannheim-marchivum-1_p020_l009"/>abschließt. Vordergrund links zwei Reiter auf Schimmeln, rechts
+        <lb facs="#mannheim-marchivum-1_p020_l010"/>tanzende Bauernpaare. Auf Kupferblech gemalt, 20cm breit,
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p020_l011"/><unclear cert="0.43">16cm</unclear> hoch. Links unten gezeichnet: J. Breughel. Wert:
+        <lb facs="#mannheim-marchivum-1_p020_l012"/>15 000,— RM, (Siehe Abbildung.)
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p020_l013"/>31_1969_00026.pdf
+      </ab>
+      <pb n="21" facs="#mannheim-marchivum-1_p021" xml:id="mannheim-marchivum-1_pb021" cert="0.93"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p021_l001"/>2. Bild von Hermann Saftleben, Gebirgslandschaft mit Fluß, rechts
+        <lb facs="#mannheim-marchivum-1_p021_l002"/>im Vordergrund schroffe Felsen mit steilem Fußweg, von denen
+        <lb facs="#mannheim-marchivum-1_p021_l003"/>man in die Tiefe des Tales und darüber hinaus auf sehr hohe
+        <lb facs="#mannheim-marchivum-1_p021_l004"/>Felsen sieht. Rechts unten gezeichnet: H.S. — 1659 —. Auf
+        <lb facs="#mannheim-marchivum-1_p021_l005"/>Eichenholz gemalt, 22 cm breit, 16,5 em hoch. Wert: 5000,— RM.
+        <lb facs="#mannheim-marchivum-1_p021_l006"/>(Photo nicht vorhanden.)
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p021_l007"/>Dringend verdächtig:
+        <lb facs="#mannheim-marchivum-1_p021_l008"/>l. Mann, ca. 40 Jahre alt, ca. 1,65 m groß, untersetzt, rundes ge-
+        <lb facs="#mannheim-marchivum-1_p021_l009"/>rötetes Gesicht, auffallend hohe Stirn, Ansatz von Stirnglatze,
+        <lb facs="#mannheim-marchivum-1_p021_l010"/>dunkles volles Haar, Fassonschnitt (Künstlertolle), Nacken aus-
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p021_l011"/>rasiert.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p021_l012"/>. Mädchen, ca. 20 Jahre alt, ca. 1,70 m groß, schlank, längliches
+        <lb facs="#mannheim-marchivum-1_p021_l013"/>Gesicht, dunkelblondes Haar, bekleidet mit mittelblauem Woll-
+        <lb facs="#mannheim-marchivum-1_p021_l014"/>mantel (Fischgratmuster).
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p021_l015"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloßmuseum,
+        <lb facs="#mannheim-marchivum-1_p021_l016"/>Berlin C 2, Schloßfreiheit 1) oder an die Deutsche Kriminalpolizei,
+        <lb facs="#mannheim-marchivum-1_p021_l017"/>Kriminalpolizeileitstelle Prag in Prag II, C.- <unclear cert="0.30">M.-v.-Weber-</unclear> Straße 7.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p021_l018"/>Klar, Schriftführer
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p021_l019"/><unclear cert="0.00">J</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p021_l020"/>31_1969_00026.pdf
+      </ab>
+      <pb n="22" facs="#mannheim-marchivum-1_p022" xml:id="mannheim-marchivum-1_pb022" cert="0.84"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p022_l001"/>&amp;
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p022_l002"/>INTERNATIONALER VERBAND vVoN
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p022_l003"/><unclear cert="0.25">HUSEUMSBEAHMTEN</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p022_l004"/><unclear cert="0.26">(MuBeenverband</unclear>
+        <lb facs="#mannheim-marchivum-1_p022_l005"/>Geschäftsstelle: Schlossmuseum, Berlin C 2, Schlossfreiheit 1
+        <lb facs="#mannheim-marchivum-1_p022_l006"/>Fernsprecher: 52 5401 und 52 4939
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p022_l007"/>Berlin, den <date when="1943-02-15">15.Februar 1943</date>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p022_l008"/>Jn <unclear cert="0.00">fer</unclear> Zeit zwischen 12. Jamuar und <date when="1943-02-05">5. Februar 1943</date> sind aus der
+        <lb facs="#mannheim-marchivum-1_p022_l009"/><unclear cert="0.00">e</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p022_l010"/>Galerie an der <unclear cert="0.30">Wagmüllerstraßs,</unclear> Jnhaber: Jakcb Scheidwimmer, vormals
+        <lb facs="#mannheim-marchivum-1_p022_l011"/>Hugo Helbing, München 22, Magmüllerstr.15 und Liebigstr.21 fnlgende
+        <lb facs="#mannheim-marchivum-1_p022_l012"/>Blätter ontwendot <unclear cert="0.46">wori</unclear>
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#mannheim-marchivum-1_p022_l013"/>l).Aquarell von Theodrr Alt "Das Schloss in Ansbach" bez.Th.Alt,
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p022_l014"/>16 : 20 om <unclear cert="0.29">er;.ß,</unclear> Ankaufswert RU <unclear cert="0.00">160,</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p022_l015"/>2) Aauarell Eduard Hildebrand 1818-1858 "Südliche Küstenland-
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p022_l016"/>schaft mit einigen Figürchen", 12 : 17,2 om groß, Ankaufswert
+        <lb facs="#mannheim-marchivum-1_p022_l017"/>vw <unclear cert="0.28">ıEe</unclear> <unclear cert="0.21">se,</unclear>
+        <lb facs="#mannheim-marchivum-1_p022_l018"/><unclear cert="0.00">li</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p022_l019"/>3) Zeichnung Friedrich Kaiser "Schlachtengetümmel" (1814-1883)
+        <lb facs="#mannheim-marchivum-1_p022_l020"/><unclear cert="0.38">10:1%,5</unclear> om <unclear cert="0.45">rrüß,</unclear> Ankaufswert RM <unclear cert="0.24">140,</unclear>
+      </ab>
+      <ab type="ocr" n="13.2">
+        <lb facs="#mannheim-marchivum-1_p022_l021"/>Die ärei Blatt haben sich in grauen <unclear cert="0.36">Passepartouts</unclear> befunden, von
+        <lb facs="#mannheim-marchivum-1_p022_l022"/>denen sie abgelöst wurden. Wie ersichtlich, hat sich ein Teil des
+        <lb facs="#mannheim-marchivum-1_p022_l023"/>grauen Kartons abgeschält und ist auf der Rückseite der Blätter haften
+        <lb facs="#mannheim-marchivum-1_p022_l024"/>geblieben.
+      </ab>
+      <ab type="ocr" n="13.3">
+        <lb facs="#mannheim-marchivum-1_p022_l025"/><unclear cert="0.44">Wtteilungen</unclear> erbeten an die Geschäftsstelle des Verbandes (Schloß-
+        <lb facs="#mannheim-marchivum-1_p022_l026"/>museum Berlin C 2, Sohloßfreiheit 1) oder an die Galerie an der Wag-
+        <lb facs="#mannheim-marchivum-1_p022_l027"/><unclear cert="0.26">müllerstraßa,</unclear> München 22, Wagmüllerstr.15 und Liebigstr.21 (Fern-
+        <lb facs="#mannheim-marchivum-1_p022_l028"/>sprecher: 2 04 21/22).
+      </ab>
+      <ab type="ocr" n="13.4">
+        <lb facs="#mannheim-marchivum-1_p022_l029"/>Klar,
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p022_l030"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p022_l031"/>31_1969_00026.pdf
+      </ab>
+      <pb n="23" facs="#mannheim-marchivum-1_p023" xml:id="mannheim-marchivum-1_pb023" cert="0.80"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p023_l001"/>Internationaler Verband von Museumsbeamten
+        <lb facs="#mannheim-marchivum-1_p023_l002"/>(Museenverband)
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p023_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.26">Schloßlreiheit!</unclear> — Fernspr. 52 54.01
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p023_l004"/><unclear cert="0.00">f)</unclear> <unclear cert="0.36">Aa</unclear> ”7 <unclear cert="0.06">1{</unclear> 1 7
+        <lb facs="#mannheim-marchivum-1_p023_l005"/>U u
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p023_l006"/><unclear cert="0.12">JS</unclear> U <unclear cert="0.00">les</unclear> <unclear cert="0.27">ii</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p023_l007"/>Berlin Ü2, Datum der Ausfertigung )
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p023_l008"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p023_l009"/>Am <date when="1943-11-12">12. November 1943</date> wurden im Schleißheimer Schloß-Depot an-
+        <lb facs="#mannheim-marchivum-1_p023_l010"/>läßlich einer Verlegung lolgende vier Bilder aus dem Besitz (er Bayer.
+        <lb facs="#mannheim-marchivum-1_p023_l011"/>Staatsgemäldesammlungen gestohlen:
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p023_l012"/>Deutsch, 18. <unclear cert="0.30">Jahrh.,</unclear> Männlicher Studienkopf. Älterer Mann mit
+        <lb facs="#mannheim-marchivum-1_p023_l013"/>grau-braunen Haaren und Vollbart, rotbraune Gesichtsfarbe. Größe:
+        <lb facs="#mannheim-marchivum-1_p023_l014"/>Höhe 25cm, Breite <unclear cert="0.09">19cm,</unclear> Leinwand. Schleißheim-Depot 1929.
+        <lb facs="#mannheim-marchivum-1_p023_l015"/>Inv.-Nr. 7483/10587.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#mannheim-marchivum-1_p023_l016"/>Joh. Peter von Langer: Artemisia in Trauer vor dem Aschenkruge
+        <lb facs="#mannheim-marchivum-1_p023_l017"/>ihres Mannes. Größe: Höhe 30 cm, Breite 23 em. Leinwand.
+        <lb facs="#mannheim-marchivum-1_p023_l018"/>Schleißheim-Depot 1929. ‚Inv.-Nr. 7636/7908 (siehe <unclear cert="0.13">Abb.</unclear> <unclear cert="0.13">1).</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p023_l019"/>Abb, I Abb.2
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p023_l020"/>31_1969_00026.pdf
+      </ab>
+      <pb n="24" facs="#mannheim-marchivum-1_p024" xml:id="mannheim-marchivum-1_pb024" cert="0.89"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p024_l001"/>‚Joh. Peter von Langer: Die Muse Urania. die himmlische Sternkunde.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p024_l002"/>Die im weißen Kleide und blauen Mantel auf braunen Wolken sitzende
+        <lb facs="#mannheim-marchivum-1_p024_l003"/>Muse blickt in die Höhe und hält mit der Rechten einen auf ihrem
+        <lb facs="#mannheim-marchivum-1_p024_l004"/>Schoß ruhenden Himmelsglobus. Größe: Höhe <unclear cert="0.49">15</unclear> cm, Breite 19 cm
+        <lb facs="#mannheim-marchivum-1_p024_l005"/>Leinwand. Schleißheim-Depot Inv.-Nr. 7637/7909 (siehe Abb. 2).
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p024_l006"/>Robert von Langer: Homer am Gestade des Meeres singt zur Harfe;
+        <lb facs="#mannheim-marchivum-1_p024_l007"/>vor ihm eine Frau <unclear cert="0.44">auf'einem</unclear> Felsen. Größe: <unclear cert="0.34">Höhe33</unclear> <unclear cert="0.34">cm,</unclear> Breite 36cm,
+        <lb facs="#mannheim-marchivum-1_p024_l008"/>Leinwand. Schleißheim-Depot. Inv.-Nr. 7635/7933 (siehe <unclear cert="0.40">Abb.</unclear> <unclear cert="0.40">3).</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p024_l009"/><unclear cert="0.44">Abb,</unclear> <unclear cert="0.44">3</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p024_l010"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloß-
+        <lb facs="#mannheim-marchivum-1_p024_l011"/>museum, Berlin C 2, Schloßfreiheit 1) oder an die Direktion der Bayeri-
+        <lb facs="#mannheim-marchivum-1_p024_l012"/>schen Stautsgemäldesammlungen in München 2, Barerstraße 27. Fern-
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p024_l013"/>ruf München Nr. 5 09 63 und 5 54 07.
+        <lb facs="#mannheim-marchivum-1_p024_l014"/>Klar. Schriftführer.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p024_l015"/>31_1969_00026.pdf
+      </ab>
+      <pb n="25" facs="#mannheim-marchivum-1_p025" xml:id="mannheim-marchivum-1_pb025" cert="0.76"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p025_l001"/>Internationaler Verband von <unclear cert="0.18">lMuseunmsbeamten</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p025_l002"/><unclear cert="0.00">nn</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p025_l003"/>Geschäftsstelle <unclear cert="0.23">Schloßmuseum,</unclear> Berlin C 2,Schloßfreiheit 1
+        <lb facs="#mannheim-marchivum-1_p025_l004"/>Fernsprecher: 52 5401
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p025_l005"/><unclear cert="0.30">u</unclear> <unclear cert="0.39">un</unclear> <unclear cert="0.00">Uun</unclear> <unclear cert="0.34">EEE</unclear> <unclear cert="0.00">E</unclear> <unclear cert="0.00">E</unclear> <unclear cert="0.00">u</unclear> <unclear cert="0.00">un</unclear> <unclear cert="0.00">u</unclear> <unclear cert="0.00">u</unclear> <unclear cert="0.40">EEE</unclear> <unclear cert="0.00">E</unclear> <unclear cert="0.00">a</unclear> <unclear cert="0.00">n</unclear> <unclear cert="0.00">un</unclear> <unclear cert="0.00">n</unclear> <unclear cert="0.00">n</unclear> <unclear cert="0.00">d</unclear> <unclear cert="0.00">n</unclear> <unclear cert="0.00">n</unclear> <unclear cert="0.38">nn</unclear> <unclear cert="0.07">nu</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p025_l006"/>Berlin C 2, den <date when="1943-12-16">16.Dezember 1943</date>
+        <lb facs="#mannheim-marchivum-1_p025_l007"/>Diebstahlsanzeige
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p025_l008"/><unclear cert="0.33">Tun</unclear> <unclear cert="0.21">En</unclear> <unclear cert="0.22">a</unclear> <unclear cert="0.30">a</unclear> <unclear cert="0.25">a</unclear> <unclear cert="0.23">a</unclear> <unclear cert="0.30">u</unclear> <unclear cert="0.27">un</unclear> <unclear cert="0.19">un</unclear> <unclear cert="0.20">nn</unclear> <unclear cert="0.21">EEE</unclear> <unclear cert="0.24">En</unclear> <unclear cert="0.00">an</unclear> <unclear cert="0.30">u</unclear> <unclear cert="0.25">u</unclear> <unclear cert="0.36">un</unclear> <unclear cert="0.33">un</unclear> <unclear cert="0.40">un</unclear> <unclear cert="0.40">un</unclear> <unclear cert="0.45">nn</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p025_l009"/>Bei der Revision des Staatlichen Kupferstichkabinetts in Greiz, nach
+        <lb facs="#mannheim-marchivum-1_p025_l010"/>dem Tode des bisherigen Leiters, Dr. Döhler, wurde im <date when="1943-08">August 1943</date> das
+        <lb facs="#mannheim-marchivum-1_p025_l011"/>Fehlen der nachstehenden graphischen Blätter festgestellt, die in den
+        <lb facs="#mannheim-marchivum-1_p025_l012"/>letzten Jahren entwendet worden sein müssen. Die Blätter sind beschrieben
+        <lb facs="#mannheim-marchivum-1_p025_l013"/>bei H.W. Singer, Verzeichnis der Greizer Kupferstichsammlung, Berlin 1923.
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#mannheim-marchivum-1_p025_l014"/>1) Singer,
+      </ab>
+      <ab type="ocr" n="9.3">
+        <lb facs="#mannheim-marchivum-1_p025_l015"/>Verzeichnis ür. 690. Rob. Laurie naon R. Diehton.
+        <lb facs="#mannheim-marchivum-1_p025_l016"/><unclear cert="0.36">Emanuel</unclear> <unclear cert="0.48">Hedricks.Bervorragendar</unclear> <unclear cert="0.00">Abdruck.</unclear>
+      </ab>
+      <ab type="ocr" n="9.4">
+        <lb facs="#mannheim-marchivum-1_p025_l017"/>2) <unclear cert="0.00">R</unclear> 706. James Mo.Ardeil nach J. Reynolds.
+      </ab>
+      <ab type="ocr" n="9.5">
+        <lb facs="#mannheim-marchivum-1_p025_l018"/>Charlotte Lady Dundas.Hervorragender Abdruck.
+        <lb facs="#mannheim-marchivum-1_p025_l019"/>Dublette.
+        <lb facs="#mannheim-marchivum-1_p025_l020"/>3) <unclear cert="0.33">er</unclear> 910. John Smith nach 6.#neller.Lionel Cranfielä
+        <lb facs="#mannheim-marchivum-1_p025_l021"/>Sackville.
+        <lb facs="#mannheim-marchivum-1_p025_l022"/>Guter Abäruck, verschnitten. Dublette.
+      </ab>
+      <ab type="ocr" n="9.6">
+        <lb facs="#mannheim-marchivum-1_p025_l023"/>4) " 710. James Mc. Ardell nach T, King.
+      </ab>
+      <ab type="ocr" n="9.7">
+        <lb facs="#mannheim-marchivum-1_p025_l024"/>John Kneeling. Mäßiger Äbdruck,verschnitten.
+      </ab>
+      <ab type="ocr" n="9.8">
+        <lb facs="#mannheim-marchivum-1_p025_l025"/>5) " 1668. I.J. <unclear cert="0.49">van</unclear> den Berghe. Jane Countes of Portland.
+      </ab>
+      <ab type="ocr" n="9.9">
+        <lb facs="#mannheim-marchivum-1_p025_l026"/>Guter Abdruck, verschnitten und Falte.Dublette.
+      </ab>
+      <ab type="ocr" n="9.10">
+        <lb facs="#mannheim-marchivum-1_p025_l027"/>6) "2747. W. Hollar nach Holbein. Brustbild eines bärti-
+      </ab>
+      <ab type="ocr" n="9.11">
+        <lb facs="#mannheim-marchivum-1_p025_l028"/>gen <unclear cert="0.35">ilannes.</unclear> Vorzüglicher Abäruck, fleckig.
+      </ab>
+      <ab type="ocr" n="9.12">
+        <lb facs="#mannheim-marchivum-1_p025_l029"/>7) "3472-91. <unclear cert="0.21">Haldenwang</unclear> und Schlotterbeok.Zwanzig Ansichten
+        <lb facs="#mannheim-marchivum-1_p025_l030"/>von <unclear cert="0.00">Zessau</unclear> und <unclear cert="0.47">Wörli.tz.</unclear> Vorzügl.Abdr.in Leder-
+        <lb facs="#mannheim-marchivum-1_p025_l031"/>band gebunden.
+      </ab>
+      <ab type="ocr" n="9.13">
+        <lb facs="#mannheim-marchivum-1_p025_l032"/>8) y "3873-3936. Veuve P. Bertrand. <unclear cert="0.32">Reprösentations</unclear> de tous
+        <lb facs="#mannheim-marchivum-1_p025_l033"/>les Roys de France. Gute Abdrücke, in Leder-
+        <lb facs="#mannheim-marchivum-1_p025_l034"/>band gebunden.
+      </ab>
+      <ab type="ocr" n="9.14">
+        <lb facs="#mannheim-marchivum-1_p025_l035"/>9) <unclear cert="0.00">r</unclear> "4355-4545. Portraits des grands homes. Aus diesen gebun-
+        <lb facs="#mannheim-marchivum-1_p025_l036"/>denen Bande sind 59 Blätter herausgerissen und
+        <lb facs="#mannheim-marchivum-1_p025_l037"/>zwar: 04, B3, B5, <unclear cert="0.25">&amp;1,</unclear> &amp;2, &amp;5, &amp;5, C13, 03,05,
+        <lb facs="#mannheim-marchivum-1_p025_l038"/>06, N3, #1, K2, #3, 34, E5, E6, P4, O1, 02,
+        <lb facs="#mannheim-marchivum-1_p025_l039"/>L5, 16, <unclear cert="0.48">CC3,</unclear> BB, 45, A6, <unclear cert="0.15">XXl,</unclear> XX2, B18, B9,
+        <lb facs="#mannheim-marchivum-1_p025_l040"/>BlO, 69, H2, Bill, <unclear cert="0.39">B12,</unclear> B13, 038, <unclear cert="0.38">BB1l,BB2,</unclear> <unclear cert="0.05">AA,</unclear>
+        <lb facs="#mannheim-marchivum-1_p025_l041"/>Kl, K2, K7, K8, <unclear cert="0.42">(47,</unclear> 048, K3, K4, P3, <unclear cert="0.25">F6,J3J3,</unclear>
+        <lb facs="#mannheim-marchivum-1_p025_l042"/>JJJ5, JJJ4, FFF2, 17, 18, K9.
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#mannheim-marchivum-1_p025_l043"/>10) " 456l. Bartholomeo Biscaino. Die Geburt Christi.
+        <lb facs="#mannheim-marchivum-1_p025_l044"/>Guter Abdruck, verschnitten.
+      </ab>
+      <ab type="ocr" n="18.2">
+        <lb facs="#mannheim-marchivum-1_p025_l045"/>11) "5095-5193.Gebundener Sammelband mit 101 Ansichten von
+        <lb facs="#mannheim-marchivum-1_p025_l046"/>Ansterdam. Vorzügliche Abdrucke.
+      </ab>
+      <ab type="ocr" n="18.3">
+        <lb facs="#mannheim-marchivum-1_p025_l047"/>12) "5655. Daumier. Les Beigneuses. Bl. 31.
+      </ab>
+      <ab type="ocr" n="18.4">
+        <lb facs="#mannheim-marchivum-1_p025_l048"/><unclear cert="0.15">15</unclear> <unclear cert="0.15">A</unclear> <unclear cert="0.31">a</unclear> <unclear cert="0.48">"5656-5694</unclear> <unclear cert="0.48">.Daunier.</unclear> Aotualitdes. 29 Blätter. Vorzüglich.
+      </ab>
+      <ab type="ocr" n="18.5">
+        <lb facs="#mannheim-marchivum-1_p025_l049"/><unclear cert="0.34">ve</unclear> <unclear cert="0.23">Vulzaritäs.</unclear> 10 Blätter.
+      </ab>
+      <ab type="ocr" n="18.6">
+        <lb facs="#mannheim-marchivum-1_p025_l050"/>14) "5916-5965. Daumier. Types Parisiennes. 50 Blätter.
+        <lb facs="#mannheim-marchivum-1_p025_l051"/>Vorzüglich.
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#mannheim-marchivum-1_p025_l052"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes (Schloßmuseum,
+        <lb facs="#mannheim-marchivum-1_p025_l053"/>Berlin C 2, Schloßfreiheit 1) oder an die Direktion der Staatlichen
+        <lb facs="#mannheim-marchivum-1_p025_l054"/>Kunstsammlungen in Weimar. Schloßmuseun. Fernruf: Weimar Nr. 5960.
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#mannheim-marchivum-1_p025_l055"/><unclear cert="0.28">SR</unclear>
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#mannheim-marchivum-1_p025_l056"/>klar, Schriftführer.
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#mannheim-marchivum-1_p025_l057"/>31_1969_00026.pdf
+      </ab>
+      <pb n="26" facs="#mannheim-marchivum-1_p026" xml:id="mannheim-marchivum-1_pb026" cert="0.83"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#mannheim-marchivum-1_p026_l001"/><unclear cert="0.12">Wıternaticnaler</unclear> Verband von Mus eunsbeamten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#mannheim-marchivum-1_p026_l002"/><unclear cert="0.00">TLL——n—m</unclear> <unclear cert="0.08">ne</unclear> <unclear cert="0.33">nn</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#mannheim-marchivum-1_p026_l003"/>( <unclear cert="0.36">Musseenverband</unclear> )
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#mannheim-marchivum-1_p026_l004"/>Geschäftsstelle <unclear cert="0.44">Schloßmuseun,</unclear> Berlin C 2
+        <lb facs="#mannheim-marchivum-1_p026_l005"/>Fernsprecher: 52 5401 <unclear cert="0.14">Schloßfreiheit</unclear> 1,
+        <lb facs="#mannheim-marchivum-1_p026_l006"/>den 15. Juli 194:
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#mannheim-marchivum-1_p026_l007"/>Diebstahleanzei g 2
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#mannheim-marchivum-1_p026_l008"/><unclear cert="0.00">een</unclear> <unclear cert="0.35">u</unclear> <unclear cert="0.35">u</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#mannheim-marchivum-1_p026_l009"/>% <unclear cert="0.22">kus</unclear> Privatbesitz sind im <unclear cert="0.26">Sommer</unclear> 1943 in der
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#mannheim-marchivum-1_p026_l010"/>Nähe von Berlin folgende Kunstwerke entwendet
+        <lb facs="#mannheim-marchivum-1_p026_l011"/><unclear cert="0.42">werden:</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#mannheim-marchivum-1_p026_l012"/>&amp; Bilder von Othon Friesz:
+        <lb facs="#mannheim-marchivum-1_p026_l013"/>1) "Inäolence". Größe 92 x 65 om
+        <lb facs="#mannheim-marchivum-1_p026_l014"/>(Abb. 1 in der Beilage)
+        <lb facs="#mannheim-marchivum-1_p026_l015"/>2) "Autcmne". (Abb. 2 in der Beilage)
+        <lb facs="#mannheim-marchivum-1_p026_l016"/>3) "Paradies". Fast quaärstisch. Iandschaft
+        <lb facs="#mannheim-marchivum-1_p026_l017"/>mit aufgehendor, hochstehender und unter-
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#mannheim-marchivum-1_p026_l018"/>gehender Sonne. Jn der Mitte Sündenfall.
+        <lb facs="#mannheim-marchivum-1_p026_l019"/>Hinten die Austreibung.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#mannheim-marchivum-1_p026_l020"/>4) "Lss Pins". <unclear cert="0.46">(Pinienlandsohaft</unclear> mit blauem
+        <lb facs="#mannheim-marchivum-1_p026_l021"/>Berg im Hintergrund).Greße 81 x 655 em
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#mannheim-marchivum-1_p026_l022"/>5) "Etude de <unclear cert="0.36">Ndgre".</unclear> Negerakt mit <unclear cert="0.17">srhcbenenm</unclear>
+        <lb facs="#mannheim-marchivum-1_p026_l023"/>linken Arm.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#mannheim-marchivum-1_p026_l024"/>6) "Entree ds oassis". Rschts und links
+        <lb facs="#mannheim-marchivum-1_p026_l025"/>Pfeiler. Durchsicht auf Landschaft nit
+        <lb facs="#mannheim-marchivum-1_p026_l026"/>Kirche.
+      </ab>
+      <ab type="ocr" n="14.2">
+        <lb facs="#mannheim-marchivum-1_p026_l027"/>1 Plastik von Aristide Maillol:Weiblicher Akt.
+      </ab>
+      <ab type="ocr" n="14.3">
+        <lb facs="#mannheim-marchivum-1_p026_l028"/>Kleine Bronze, bräunlich. Einziger Abguss.
+      </ab>
+      <ab type="ocr" n="14.4">
+        <lb facs="#mannheim-marchivum-1_p026_l029"/>Mitteilungen erbeten an die Geschäfts-
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#mannheim-marchivum-1_p026_l030"/>stelle des Verbandes <unclear cert="0.47">(Schlioßmuseum</unclear> Berlin
+        <lb facs="#mannheim-marchivum-1_p026_l031"/>C 2, <unclear cert="0.32">Schleoßfreiheit</unclear> 1).
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#mannheim-marchivum-1_p026_l032"/>“
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#mannheim-marchivum-1_p026_l033"/>Klar,
+        <lb facs="#mannheim-marchivum-1_p026_l034"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#mannheim-marchivum-1_p026_l035"/>31_1969_00026.pdf
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>

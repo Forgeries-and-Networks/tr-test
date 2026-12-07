@@ -1,0 +1,34 @@
+title: Diebstahlsanzeigen
+description: >-
+  Rundschreiben des Museen-Verbands über gestohlene Kunstwerke aus 15 Archivbeständen –
+  Faksimiles, maschinell erkannte Volltexte und TEI-XML.
+lang: de
+
+# baseurl wird beim Deploy über GitHub Actions automatisch gesetzt (siehe README.md).
+# Nur wenn du ohne Actions („Deploy from a branch“) veröffentlichst und die Site unter
+# https://<nutzer>.github.io/<repository>/ liegt, hier den Repository-Namen eintragen:
+# baseurl: "/<repository>"
+
+# Faksimiles anzeigen? Vor einer öffentlichen Freischaltung die Bildrechte der Archive klären.
+# Bei false blendet die Site die Bilder aus – die Dateien im Ordner faksimile/ dann auch löschen.
+show_facsimile: true
+
+collections:
+  dokumente:
+    output: true
+    permalink: /bestand/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: dokumente
+    values:
+      layout: dokument
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - .github

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description | strip }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/tei.js' | relative_url }}"></script>
+  <script>
+    window.SITE = {
+      base: "{{ site.baseurl }}",
+      faksimile: {% if site.show_facsimile %}true{% else %}false{% endif %}
+    };
+  </script>
+</head>
+<body>
+  <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+  <header class="kopf">
+    <a class="marke" href="{{ '/' | relative_url }}">Diebstahlsanzeigen</a>
+    <nav class="navi" aria-label="Hauptnavigation">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Bestände</a>
+      <a href="{{ '/suche/' | relative_url }}"{% if page.url == '/suche/' %} aria-current="page"{% endif %}>Suche</a>
+      <a href="{{ '/methode/' | relative_url }}"{% if page.url == '/methode/' %} aria-current="page"{% endif %}>Methode und Daten</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+{{ content }}
+  </main>
+
+  <footer class="fuss">
+    <p>Arbeitsfassung vom {{ site.data.korpus.erzeugt_de }}. Die Texte sind maschinell gelesen und nicht korrigiert;
+      maßgeblich ist immer das Faksimile. <a href="{{ '/methode/' | relative_url }}">Wie die Daten entstanden sind</a></p>
+  </footer>
+
+</body>
+</html>

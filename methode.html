@@ -1,0 +1,92 @@
+---
+layout: default
+title: Methode und Daten
+permalink: /methode/
+---
+<article class="prosa">
+  <h1>Methode und Daten</h1>
+  <p class="einleitung">Diese Site macht {{ site.data.korpus.seiten }} Seiten Diebstahlsanzeigen aus
+    {{ site.data.korpus.bestaende }} Archivbeständen durchsuchbar. Die Texte sind maschinell gelesen und nicht
+    korrigiert. Sie eignen sich zum Finden, nicht zum Zitieren: Maßgeblich ist immer das Faksimile.</p>
+
+  <h2>Die Quellen</h2>
+  <p>Grundlage sind PDF-Dateien mit Fotografien, Scans und Mikrofilm-Rückvergrößerungen von Rundschreiben
+    des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten. Herkunft und Bestand sind je
+    Bestand im Kopf der Seitenansicht und im <code>teiHeader</code> der XML-Datei angegeben; der ursprüngliche
+    Dateiname steht dort als <code>idno type="dateiname"</code>. Vor allem die Fotos enthalten oft mehr als
+    das Rundschreiben: Aktendeckel, untergelegte Blätter, handschriftliche Randnotizen.</p>
+
+  <h2>Wie die Texte entstanden sind</h2>
+  <ol>
+    <li>Jede PDF-Seite wurde in Graustufen mit 3.400 Pixeln Kantenlänge gerendert, für die Ansicht zusätzlich
+      farbig mit 1.600 Pixeln.</li>
+    <li>Die Texterkennung lief mit Tesseract 5.3.4 und dem deutschen Sprachmodell, für jede Seite zweimal: mit
+      globaler (Otsu) und mit adaptiver Binarisierung (Sauvola). Übernommen wurde die Fassung mit mehr sicher
+      erkannten Zeichen.</li>
+    <li>Seiten mit schwachem Ergebnis wurden zusätzlich um 90, 180 und 270 Grad gedreht gelesen. Auf Aktenfotos
+      liegen oft Blätter in verschiedenen Richtungen, etwa ein quer eingeklebter Zeitungsausschnitt oder kopfstehend
+      wiederverwendetes Papier. Für jeden Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen
+      behalten; das Bild selbst bleibt ungedreht.</li>
+    <li>Ein Skript hat daraus TEI-XML erzeugt: Zeilen mit ihrer Position im Bild, unsichere Wörter und erkannte
+      Datumsangaben.</li>
+  </ol>
+  <p>Gut gelesen werden gedruckte und maschinengeschriebene Rundschreiben. Schwach sind Handschrift, sehr kleine
+    oder unscharfe Vorlagen und Fotos, auf denen mehrere Blätter übereinanderliegen; dort entsteht auch Zeichensalat.
+    Silbentrennungen am Zeilenende bleiben im Text stehen, die Suche zieht sie aber zusammen.</p>
+
+  <h2>Was die Markierungen bedeuten</h2>
+  <dl class="legende">
+    <dt><span class="unsicher">rot gepunktet</span></dt>
+    <dd>Wort mit einer Erkennungs-Konfidenz unter 50 %. In der Seitenansicht lässt es sich ausblenden.</dd>
+    <dt><time>unterstrichen</time></dt>
+    <dd>automatisch erkanntes Datum, zum Beispiel aus dem Briefkopf. Auch Daten in Objektbeschreibungen werden
+      erkannt, und Lesefehler sind möglich.</dd>
+    <dt><mark>gelb</mark></dt>
+    <dd>Suchtreffer.</dd>
+  </dl>
+  <p>Die Zahl „OCR-Konfidenz“ ist die mittlere Sicherheit, die Tesseract für die Wörter einer Seite oder eines
+    Bestands angibt. Sie ist ein Anhaltspunkt, keine Fehlerquote.</p>
+
+  <h2>Das Datenformat</h2>
+  <p>Je Bestand gibt es eine Datei nach TEI P5. Das Faksimile steht im Element <code>facsimile</code>: je Seite
+    ein <code>surface</code> mit dem Bild und je Textzeile eine <code>zone</code>. Der Text folgt in
+    <code>text/body/div</code>: <code>pb</code> markiert den Seitenanfang, <code>ab</code> einen von der
+    Texterkennung gefundenen Textblock und <code>lb</code> den Zeilenanfang, der über <code>@facs</code> auf seine
+    Zone zeigt.</p>
+<pre><code>&lt;pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/&gt;
+&lt;ab type="ocr" n="3.1"&gt;
+  &lt;lb facs="#karlsruhe-gla_p001_l004"/&gt;Berlin C 2, den &lt;date when="1944-05-12"&gt;12. Mai 1944&lt;/date&gt;
+  &lt;lb facs="#karlsruhe-gla_p001_l005"/&gt;Diebstahlsanzeige
+&lt;/ab&gt;
+&lt;ab type="ocr" n="4.4"&gt;
+  &lt;lb facs="#karlsruhe-gla_p001_l016"/&gt;Vom Ilias-Einband ist eine ähnliche
+     &lt;unclear cert="0.00"&gt;Ausführung&lt;/unclear&gt; nachzuweisen bei
+&lt;/ab&gt;</code></pre>
+  <p><code>@cert</code> enthält die Konfidenz als Wert zwischen 0 und 1: an <code>pb</code> für die Seite, an
+    <code>zone</code> für die Zeile, an <code>unclear</code> für das Wort. Die Koordinaten der Zonen beziehen sich
+    auf das OCR-Bild, dessen Größe in <code>surface/@lrx</code> und <code>@lry</code> steht. Ein Block, der gedreht
+    gelesen wurde, trägt zum Beispiel <code>rend="rotate(90deg)"</code>.</p>
+
+  <h2>Herunterladen</h2>
+  <table>
+    <thead><tr><th>Bestand</th><th class="zahl">Seiten</th><th>Datei</th></tr></thead>
+    <tbody>
+      {% for d in site.dokumente %}<tr>
+        <td>{{ d.title }}</td>
+        <td class="zahl">{{ d.seiten }}</td>
+        <td><a href="{{ d.xml | relative_url }}" download>{{ d.slug }}.xml</a></td>
+      </tr>
+      {% endfor %}<tr>
+        <td>Alle Bestände in einer Datei (<code>teiCorpus</code>)</td>
+        <td class="zahl">{{ site.data.korpus.seiten }}</td>
+        <td><a href="{{ '/xml/diebstahlsanzeigen-korpus.xml' | relative_url }}" download>diebstahlsanzeigen-korpus.xml</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Korrekturen</h2>
+  <p>Seitenansicht und Suche lesen die XML-Dateien direkt im Browser. Wer einen Lesefehler in einer Datei im
+    Ordner <code>xml/</code> korrigiert, sieht die Korrektur nach dem nächsten Veröffentlichen sofort; ein weiterer
+    Bauschritt ist nicht nötig. Ein korrigiertes Wort kann sein <code>unclear</code> verlieren. Die Kennzahlen auf
+    der Startseite (Wörter, Konfidenz, Jahre) stammen aus dem Erzeugungsskript und ändern sich dabei nicht.</p>
+</article>

@@ -1,0 +1,1790 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="duesseldorf-stadtarchiv" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diebstahlsanzeigen – Düsseldorf, Stadtarchiv</title>
+        <respStmt>
+          <resp>Texterkennung (OCR) und TEI-Kodierung, automatisch erzeugt</resp>
+          <name>Tesseract 5.3.4 mit Skript build_tei.py</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="pages" quantity="16">16 Seiten</measure>
+        <measure unit="words" quantity="2270">2270 Wörter (OCR)</measure>
+      </extent>
+      <publicationStmt>
+        <p>Arbeitsfassung. Maschinell erstellte, nicht korrigierte Rohtranskription.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Düsseldorf</settlement>
+            <repository>Stadtarchiv Düsseldorf</repository>
+            <idno type="dateiname">Düsseldorf_Stadtarchiv_Diebstahlanzeigen.pdf</idno>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Diebstahlsanzeigen des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten aus verschiedenen Archivbeständen; Volltexte für Recherche und Auswertung.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
+        <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
+        <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
+        <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="tesseract" version="5.3.4">
+          <label>Tesseract OCR</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="duesseldorf-stadtarchiv_p001" n="1" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p001.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l001" type="line" ulx="1423" uly="0" lrx="2180" lry="20" cert="0.26"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l002" type="line" ulx="1136" uly="494" lrx="1984" lry="568" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l003" type="line" ulx="1134" uly="548" lrx="1986" lry="613" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l004" type="line" ulx="224" uly="641" lrx="1957" lry="743" cert="0.77"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l005" type="line" ulx="5" uly="708" lrx="1657" lry="769" cert="0.19"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l006" type="line" ulx="0" uly="740" lrx="412" lry="797" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l007" type="line" ulx="1144" uly="845" lrx="1968" lry="941" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l008" type="line" ulx="766" uly="960" lrx="2004" lry="1036" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l009" type="line" ulx="914" uly="1017" lrx="2007" lry="1070" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l010" type="line" ulx="671" uly="1020" lrx="2550" lry="1128" cert="0.65"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l011" type="line" ulx="667" uly="1080" lrx="1026" lry="1144" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l012" type="line" ulx="2260" uly="1538" lrx="2550" lry="1590" cert="0.73"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l013" type="line" ulx="2258" uly="1624" lrx="2550" lry="1670" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l014" type="line" ulx="2243" uly="1706" lrx="2550" lry="1760" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l015" type="line" ulx="2265" uly="1789" lrx="2550" lry="1832" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l016" type="line" ulx="2268" uly="1871" lrx="2550" lry="1912" cert="0.85"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l017" type="line" ulx="2270" uly="1955" lrx="2550" lry="1998" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l018" type="line" ulx="2273" uly="2034" lrx="2550" lry="2096" cert="0.37"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l019" type="line" ulx="2284" uly="2121" lrx="2550" lry="2163" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l020" type="line" ulx="2286" uly="2201" lrx="2550" lry="2264" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l021" type="line" ulx="2282" uly="2292" lrx="2550" lry="2335" cert="0.42"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l022" type="line" ulx="720" uly="2364" lrx="2051" lry="2419" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l023" type="line" ulx="616" uly="2418" lrx="2018" lry="2492" cert="0.77"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l024" type="line" ulx="716" uly="2468" lrx="2053" lry="2548" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l025" type="line" ulx="612" uly="2517" lrx="2550" lry="2605" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l026" type="line" ulx="610" uly="2569" lrx="2055" lry="2623" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l027" type="line" ulx="610" uly="2617" lrx="2057" lry="2683" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l028" type="line" ulx="711" uly="2679" lrx="1131" lry="2726" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l029" type="line" ulx="708" uly="2754" lrx="2063" lry="2823" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l030" type="line" ulx="643" uly="2811" lrx="2061" lry="2885" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l031" type="line" ulx="638" uly="2886" lrx="2063" lry="2955" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l032" type="line" ulx="1625" uly="3024" lrx="2007" lry="3069" cert="0.85"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p001_l033" type="line" ulx="1691" uly="3095" lrx="1944" lry="3128" cert="0.97"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p002" n="2" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p002.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l001" type="line" ulx="174" uly="1592" lrx="258" lry="1912" cert="0.04"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l002" type="line" ulx="204" uly="2014" lrx="340" lry="2051" cert="0.74"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l003" type="line" ulx="12" uly="2022" lrx="41" lry="2156" cert="0.36"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l004" type="line" ulx="45" uly="2122" lrx="58" lry="2130" cert="0.53"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l005" type="line" ulx="0" uly="2096" lrx="79" lry="2585" cert="0.17"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l006" type="line" ulx="65" uly="2145" lrx="77" lry="2154" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l007" type="line" ulx="292" uly="2058" lrx="339" lry="2198" cert="0.30"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l008" type="line" ulx="98" uly="2113" lrx="139" lry="2267" cert="0.07"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l009" type="line" ulx="266" uly="2551" lrx="275" lry="2578" cert="0.06"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l010" type="line" ulx="135" uly="2071" lrx="220" lry="2636" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l011" type="line" ulx="226" uly="2063" lrx="307" lry="2555" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l012" type="line" ulx="517" uly="0" lrx="1631" lry="155" cert="0.30"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l013" type="line" ulx="544" uly="474" lrx="1929" lry="585" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l014" type="line" ulx="827" uly="834" lrx="1645" lry="946" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l015" type="line" ulx="594" uly="1091" lrx="1992" lry="1172" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l016" type="line" ulx="491" uly="1155" lrx="1993" lry="1219" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l017" type="line" ulx="487" uly="1220" lrx="1894" lry="1278" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l018" type="line" ulx="588" uly="1285" lrx="1997" lry="1346" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l019" type="line" ulx="486" uly="1348" lrx="1999" lry="1412" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l020" type="line" ulx="1111" uly="2963" lrx="1364" lry="3005" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l021" type="line" ulx="2065" uly="470" lrx="2154" lry="513" cert="0.48"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l022" type="line" ulx="2316" uly="0" lrx="2550" lry="75" cert="0.66"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l023" type="line" ulx="2223" uly="365" lrx="2481" lry="433" cert="0.29"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l024" type="line" ulx="2500" uly="517" lrx="2550" lry="558" cert="0.53"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l025" type="line" ulx="2264" uly="1006" lrx="2550" lry="1066" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l026" type="line" ulx="2255" uly="1126" lrx="2550" lry="1174" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l027" type="line" ulx="2260" uly="1232" lrx="2550" lry="1285" cert="0.59"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l028" type="line" ulx="2279" uly="1344" lrx="2547" lry="1397" cert="0.14"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l029" type="line" ulx="2272" uly="1464" lrx="2544" lry="1511" cert="0.70"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l030" type="line" ulx="2278" uly="1580" lrx="2542" lry="1628" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l031" type="line" ulx="2283" uly="1696" lrx="2550" lry="1742" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l032" type="line" ulx="2288" uly="1814" lrx="2550" lry="1861" cert="0.52"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l033" type="line" ulx="2292" uly="1937" lrx="2550" lry="1980" cert="0.55"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l034" type="line" ulx="2297" uly="2059" lrx="2550" lry="2102" cert="0.34"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l035" type="line" ulx="2307" uly="2181" lrx="2511" lry="2224" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l036" type="line" ulx="2315" uly="2308" lrx="2515" lry="2349" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l037" type="line" ulx="2316" uly="2431" lrx="2550" lry="2477" cert="0.53"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l038" type="line" ulx="2322" uly="2559" lrx="2550" lry="2604" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p002_l039" type="line" ulx="2322" uly="2688" lrx="2550" lry="2733" cert="0.80"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p003" n="3" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p003.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l001" type="line" ulx="577" uly="353" lrx="1636" lry="448" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l002" type="line" ulx="605" uly="404" lrx="945" lry="463" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l003" type="line" ulx="575" uly="439" lrx="598" lry="465" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l004" type="line" ulx="1440" uly="456" lrx="1636" lry="507" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l005" type="line" ulx="870" uly="452" lrx="1789" lry="537" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l006" type="line" ulx="575" uly="476" lrx="1833" lry="587" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l007" type="line" ulx="737" uly="552" lrx="780" lry="580" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l008" type="line" ulx="1738" uly="566" lrx="1901" lry="620" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l009" type="line" ulx="1886" uly="599" lrx="1904" lry="624" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l010" type="line" ulx="814" uly="580" lrx="2044" lry="680" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l011" type="line" ulx="569" uly="616" lrx="2046" lry="734" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l012" type="line" ulx="1642" uly="383" lrx="1888" lry="468" cert="0.48"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l013" type="line" ulx="1689" uly="430" lrx="2025" lry="510" cert="0.26"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l014" type="line" ulx="1904" uly="472" lrx="2041" lry="550" cert="0.63"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l015" type="line" ulx="1176" uly="2300" lrx="1441" lry="2352" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l016" type="line" ulx="530" uly="2462" lrx="1464" lry="2557" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l017" type="line" ulx="530" uly="2523" lrx="1297" lry="2609" cert="0.87"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l018" type="line" ulx="529" uly="2590" lrx="1247" lry="2673" cert="0.65"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l019" type="line" ulx="1527" uly="2523" lrx="2115" lry="2605" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l020" type="line" ulx="1303" uly="2575" lrx="2118" lry="2655" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l021" type="line" ulx="1298" uly="2637" lrx="2118" lry="2744" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l022" type="line" ulx="653" uly="2721" lrx="2124" lry="2850" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l023" type="line" ulx="2002" uly="2817" lrx="2050" lry="2850" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l024" type="line" ulx="529" uly="2779" lrx="1968" lry="2878" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l025" type="line" ulx="529" uly="2845" lrx="899" lry="2911" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l026" type="line" ulx="1604" uly="2862" lrx="2126" lry="2924" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l027" type="line" ulx="907" uly="2872" lrx="1982" lry="2951" cert="0.83"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l028" type="line" ulx="531" uly="2904" lrx="896" lry="2987" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l029" type="line" ulx="1546" uly="2927" lrx="1984" lry="2966" cert="0.03"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l030" type="line" ulx="931" uly="2929" lrx="2129" lry="3014" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l031" type="line" ulx="850" uly="312" lrx="2115" lry="393" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l032" type="line" ulx="2268" uly="1882" lrx="2550" lry="1937" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l033" type="line" ulx="2202" uly="1954" lrx="2535" lry="2020" cert="0.60"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p003_l034" type="line" ulx="2204" uly="2033" lrx="2550" lry="2080" cert="0.63"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p004" n="4" ulx="0" uly="0" lrx="2685" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p004.jpg" mimeType="image/jpeg" width="1264px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l001" type="line" ulx="0" uly="2493" lrx="298" lry="2542" cert="0.78"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l002" type="line" ulx="2" uly="2568" lrx="294" lry="2630" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l003" type="line" ulx="0" uly="2644" lrx="285" lry="2707" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l004" type="line" ulx="0" uly="2782" lrx="277" lry="2837" cert="0.07"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l005" type="line" ulx="16" uly="2867" lrx="270" lry="2914" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l006" type="line" ulx="14" uly="2939" lrx="270" lry="2991" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l007" type="line" ulx="624" uly="0" lrx="1201" lry="72" cert="0.31"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l008" type="line" ulx="1270" uly="273" lrx="1326" lry="322" cert="0.74"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l009" type="line" ulx="411" uly="344" lrx="1764" lry="443" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l010" type="line" ulx="403" uly="411" lrx="2068" lry="504" cert="0.60"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l011" type="line" ulx="418" uly="472" lrx="2072" lry="560" cert="0.61"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l012" type="line" ulx="413" uly="537" lrx="2072" lry="614" cert="0.74"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l013" type="line" ulx="408" uly="595" lrx="661" lry="644" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l014" type="line" ulx="1131" uly="653" lrx="1461" lry="704" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l015" type="line" ulx="625" uly="725" lrx="1943" lry="796" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l016" type="line" ulx="664" uly="777" lrx="1934" lry="831" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l017" type="line" ulx="1603" uly="784" lrx="2086" lry="840" cert="0.58"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l018" type="line" ulx="561" uly="817" lrx="1843" lry="846" cert="0.52"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l019" type="line" ulx="536" uly="820" lrx="2088" lry="898" cert="0.66"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l020" type="line" ulx="551" uly="881" lrx="595" lry="909" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l021" type="line" ulx="1667" uly="870" lrx="1959" lry="891" cert="0.48"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l022" type="line" ulx="532" uly="865" lrx="2093" lry="961" cert="0.52"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l023" type="line" ulx="542" uly="943" lrx="2094" lry="1020" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l024" type="line" ulx="537" uly="1001" lrx="2097" lry="1075" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l025" type="line" ulx="521" uly="1054" lrx="2103" lry="1127" cert="0.75"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l026" type="line" ulx="607" uly="1128" lrx="2110" lry="1196" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l027" type="line" ulx="514" uly="1188" lrx="2113" lry="1249" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l028" type="line" ulx="507" uly="1245" lrx="2106" lry="1315" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l029" type="line" ulx="505" uly="1298" lrx="2120" lry="1365" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l030" type="line" ulx="503" uly="1358" lrx="2122" lry="1426" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l031" type="line" ulx="499" uly="1415" lrx="2125" lry="1482" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l032" type="line" ulx="495" uly="1480" lrx="2129" lry="1539" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l033" type="line" ulx="493" uly="1538" lrx="2131" lry="1595" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l034" type="line" ulx="493" uly="1593" lrx="2134" lry="1655" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l035" type="line" ulx="487" uly="1651" lrx="1328" lry="1710" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l036" type="line" ulx="1390" uly="1658" lrx="2137" lry="1699" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l037" type="line" ulx="482" uly="1717" lrx="1208" lry="1769" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l038" type="line" ulx="585" uly="1832" lrx="2145" lry="1892" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l039" type="line" ulx="474" uly="1904" lrx="2148" lry="1975" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l040" type="line" ulx="472" uly="1976" lrx="2139" lry="2034" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l041" type="line" ulx="1655" uly="2122" lrx="2093" lry="2173" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l042" type="line" ulx="1734" uly="2198" lrx="2023" lry="2234" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l043" type="line" ulx="2558" uly="0" lrx="2682" lry="26" cert="0.30"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l044" type="line" ulx="2327" uly="310" lrx="2634" lry="383" cert="0.51"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l045" type="line" ulx="2378" uly="994" lrx="2684" lry="1049" cert="0.42"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l046" type="line" ulx="2386" uly="1117" lrx="2674" lry="1163" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l047" type="line" ulx="2396" uly="1228" lrx="2679" lry="1282" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l048" type="line" ulx="2414" uly="1349" lrx="2684" lry="1402" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l049" type="line" ulx="2422" uly="1479" lrx="2630" lry="1525" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l050" type="line" ulx="2426" uly="1602" lrx="2684" lry="1652" cert="0.71"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l051" type="line" ulx="2437" uly="1725" lrx="2681" lry="1773" cert="0.59"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l052" type="line" ulx="2446" uly="1853" lrx="2684" lry="1902" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l053" type="line" ulx="2486" uly="1983" lrx="2684" lry="2029" cert="0.66"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l054" type="line" ulx="2463" uly="2118" lrx="2684" lry="2173" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l055" type="line" ulx="2473" uly="2251" lrx="2680" lry="2295" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l056" type="line" ulx="2483" uly="2388" lrx="2684" lry="2434" cert="0.55"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l057" type="line" ulx="2492" uly="2525" lrx="2684" lry="2573" cert="0.55"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l058" type="line" ulx="2503" uly="2664" lrx="2674" lry="2713" cert="0.33"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p004_l059" type="line" ulx="2530" uly="2810" lrx="2684" lry="2858" cert="0.68"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p005" n="5" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p005.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l001" type="line" ulx="941" uly="501" lrx="1681" lry="541" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l002" type="line" ulx="940" uly="552" lrx="1742" lry="591" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l003" type="line" ulx="1006" uly="753" lrx="1244" lry="816" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l004" type="line" ulx="554" uly="837" lrx="1731" lry="957" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l005" type="line" ulx="1260" uly="1123" lrx="1776" lry="1164" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l006" type="line" ulx="1193" uly="1176" lrx="1782" lry="1227" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l007" type="line" ulx="1196" uly="1247" lrx="1785" lry="1290" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l008" type="line" ulx="1197" uly="1299" lrx="1788" lry="1350" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l009" type="line" ulx="1198" uly="1361" lrx="1792" lry="1420" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l010" type="line" ulx="1201" uly="1433" lrx="1793" lry="1475" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l011" type="line" ulx="1202" uly="1493" lrx="1796" lry="1541" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l012" type="line" ulx="1204" uly="1559" lrx="1801" lry="1609" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l013" type="line" ulx="1206" uly="1602" lrx="1803" lry="1673" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l014" type="line" ulx="1208" uly="1687" lrx="1807" lry="1737" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l015" type="line" ulx="1209" uly="1750" lrx="1811" lry="1798" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l016" type="line" ulx="1213" uly="1815" lrx="1815" lry="1857" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l017" type="line" ulx="1278" uly="1879" lrx="1820" lry="1921" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l018" type="line" ulx="1215" uly="1941" lrx="1823" lry="1999" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l019" type="line" ulx="1218" uly="2004" lrx="1828" lry="2058" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l020" type="line" ulx="1220" uly="2069" lrx="1832" lry="2133" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l021" type="line" ulx="1221" uly="2145" lrx="1836" lry="2195" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l022" type="line" ulx="1222" uly="2211" lrx="1841" lry="2270" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l023" type="line" ulx="1224" uly="2280" lrx="1845" lry="2334" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l024" type="line" ulx="1227" uly="2357" lrx="1631" lry="2404" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l025" type="line" ulx="1342" uly="2665" lrx="1700" lry="2714" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l026" type="line" ulx="1406" uly="2741" lrx="1642" lry="2778" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l027" type="line" ulx="1967" uly="806" lrx="2136" lry="876" cert="0.16"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l028" type="line" ulx="1975" uly="905" lrx="2143" lry="945" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l029" type="line" ulx="1978" uly="963" lrx="2148" lry="1015" cert="0.51"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l030" type="line" ulx="1990" uly="1103" lrx="2162" lry="1160" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l031" type="line" ulx="1994" uly="1171" lrx="2400" lry="1232" cert="0.30"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l032" type="line" ulx="1999" uly="1246" lrx="2458" lry="1290" cert="0.22"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l033" type="line" ulx="2000" uly="1310" lrx="2462" lry="1382" cert="0.30"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l034" type="line" ulx="2009" uly="1384" lrx="2184" lry="1437" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l035" type="line" ulx="2013" uly="1453" lrx="2527" lry="1509" cert="0.29"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l036" type="line" ulx="2019" uly="1539" lrx="2512" lry="1584" cert="0.28"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l037" type="line" ulx="2027" uly="1613" lrx="2450" lry="1651" cert="0.15"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l038" type="line" ulx="2029" uly="1677" lrx="2532" lry="1799" cert="0.53"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l039" type="line" ulx="2034" uly="1771" lrx="2548" lry="1835" cert="0.50"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l040" type="line" ulx="2039" uly="1693" lrx="2549" lry="1927" cert="0.21"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l041" type="line" ulx="2074" uly="1899" lrx="2231" lry="1983" cert="0.33"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l042" type="line" ulx="2049" uly="1919" lrx="2546" lry="2022" cert="0.30"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l043" type="line" ulx="2049" uly="1954" lrx="2548" lry="2082" cert="0.40"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l044" type="line" ulx="2049" uly="2000" lrx="2549" lry="2154" cert="0.65"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l045" type="line" ulx="2057" uly="2125" lrx="2549" lry="2228" cert="0.49"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l046" type="line" ulx="2065" uly="2229" lrx="2549" lry="2345" cert="0.43"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l047" type="line" ulx="2070" uly="2297" lrx="2550" lry="2383" cert="0.26"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l048" type="line" ulx="2075" uly="2381" lrx="2546" lry="2461" cert="0.69"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l049" type="line" ulx="2171" uly="2456" lrx="2550" lry="2612" cert="0.09"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p005_l050" type="line" ulx="2348" uly="2552" lrx="2539" lry="2653" cert="0.23"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p006" n="6" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p006.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l001" type="line" ulx="0" uly="598" lrx="229" lry="673" cert="0.13"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l002" type="line" ulx="37" uly="661" lrx="331" lry="748" cert="0.55"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l003" type="line" ulx="37" uly="739" lrx="305" lry="842" cert="0.63"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l004" type="line" ulx="26" uly="874" lrx="341" lry="958" cert="0.49"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l005" type="line" ulx="46" uly="1017" lrx="287" lry="1104" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l006" type="line" ulx="0" uly="1087" lrx="301" lry="1179" cert="0.31"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l007" type="line" ulx="5" uly="1155" lrx="252" lry="1245" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l008" type="line" ulx="30" uly="1238" lrx="277" lry="1298" cert="0.52"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l009" type="line" ulx="0" uly="1305" lrx="219" lry="1364" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l010" type="line" ulx="0" uly="1387" lrx="261" lry="1443" cert="0.33"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l011" type="line" ulx="13" uly="1451" lrx="306" lry="1535" cert="0.27"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l012" type="line" ulx="978" uly="416" lrx="1442" lry="474" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l013" type="line" ulx="974" uly="462" lrx="1266" lry="491" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l014" type="line" ulx="1445" uly="436" lrx="1662" lry="478" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l015" type="line" ulx="1285" uly="475" lrx="1715" lry="527" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l016" type="line" ulx="1991" uly="541" lrx="2171" lry="600" cert="0.22"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l017" type="line" ulx="911" uly="624" lrx="1171" lry="688" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l018" type="line" ulx="482" uly="723" lrx="2160" lry="832" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l019" type="line" ulx="1282" uly="863" lrx="1726" lry="927" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l020" type="line" ulx="1240" uly="916" lrx="1727" lry="973" cert="0.73"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l021" type="line" ulx="1239" uly="960" lrx="1728" lry="1018" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l022" type="line" ulx="1239" uly="1011" lrx="1729" lry="1065" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l023" type="line" ulx="1240" uly="1053" lrx="1607" lry="1113" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l024" type="line" ulx="1239" uly="1117" lrx="1731" lry="1198" cert="0.56"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l025" type="line" ulx="1376" uly="1185" lrx="1600" lry="1236" cert="0.38"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l026" type="line" ulx="1239" uly="1241" lrx="1999" lry="1342" cert="0.72"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l027" type="line" ulx="1281" uly="1309" lrx="1734" lry="1370" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l028" type="line" ulx="1236" uly="1362" lrx="2004" lry="1420" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l029" type="line" ulx="1238" uly="1412" lrx="1928" lry="1473" cert="0.78"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l030" type="line" ulx="2416" uly="1464" lrx="2506" lry="1498" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l031" type="line" ulx="1236" uly="1465" lrx="1741" lry="1517" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l032" type="line" ulx="1237" uly="1514" lrx="1738" lry="1570" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l033" type="line" ulx="2469" uly="1552" lrx="2532" lry="1583" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l034" type="line" ulx="1237" uly="1560" lrx="1960" lry="1630" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l035" type="line" ulx="1237" uly="1615" lrx="1739" lry="1666" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l036" type="line" ulx="1237" uly="1662" lrx="1740" lry="1713" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l037" type="line" ulx="1234" uly="1713" lrx="2018" lry="1765" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l038" type="line" ulx="1236" uly="1772" lrx="1879" lry="1821" cert="0.28"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l039" type="line" ulx="1279" uly="1833" lrx="2486" lry="1916" cert="0.59"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l040" type="line" ulx="1234" uly="1850" lrx="2550" lry="1932" cert="0.74"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l041" type="line" ulx="1233" uly="1939" lrx="1747" lry="1987" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l042" type="line" ulx="1277" uly="2002" lrx="1748" lry="2043" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l043" type="line" ulx="1232" uly="2057" lrx="1575" lry="2093" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l044" type="line" ulx="1905" uly="2043" lrx="2528" lry="2113" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l045" type="line" ulx="1277" uly="2092" lrx="2054" lry="2213" cert="0.73"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l046" type="line" ulx="1923" uly="2226" lrx="1935" lry="2245" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l047" type="line" ulx="2007" uly="938" lrx="2292" lry="996" cert="0.47"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l048" type="line" ulx="1825" uly="1017" lrx="2208" lry="1075" cert="0.24"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l049" type="line" ulx="1823" uly="1096" lrx="2148" lry="1146" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l050" type="line" ulx="1829" uly="1155" lrx="1921" lry="1197" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l051" type="line" ulx="2429" uly="1633" lrx="2531" lry="1677" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l052" type="line" ulx="2444" uly="1806" lrx="2506" lry="1838" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l053" type="line" ulx="2052" uly="1976" lrx="2307" lry="2014" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l054" type="line" ulx="1233" uly="2164" lrx="2507" lry="2215" cert="0.83"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l055" type="line" ulx="1265" uly="2178" lrx="1577" lry="2219" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l056" type="line" ulx="1430" uly="2279" lrx="1754" lry="2312" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l057" type="line" ulx="400" uly="2273" lrx="1865" lry="2369" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l058" type="line" ulx="329" uly="2322" lrx="1499" lry="2373" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l059" type="line" ulx="326" uly="2379" lrx="1756" lry="2442" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l060" type="line" ulx="323" uly="2429" lrx="482" lry="2490" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l061" type="line" ulx="2066" uly="2355" lrx="2500" lry="2395" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l062" type="line" ulx="2070" uly="2449" lrx="2550" lry="2497" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l063" type="line" ulx="1273" uly="2533" lrx="1605" lry="2572" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l064" type="line" ulx="2034" uly="2546" lrx="2545" lry="2597" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l065" type="line" ulx="1328" uly="2604" lrx="1548" lry="2634" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l066" type="line" ulx="1867" uly="2651" lrx="2550" lry="2708" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l067" type="line" ulx="1870" uly="2743" lrx="2528" lry="2814" cert="0.78"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l068" type="line" ulx="472" uly="2861" lrx="515" lry="2873" cert="0.24"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l069" type="line" ulx="1848" uly="2844" lrx="2550" lry="2891" cert="0.60"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l070" type="line" ulx="1871" uly="2856" lrx="2384" lry="2909" cert="0.52"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l071" type="line" ulx="527" uly="2868" lrx="2028" lry="2957" cert="0.48"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l072" type="line" ulx="547" uly="2902" lrx="2261" lry="3024" cert="0.72"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l073" type="line" ulx="2169" uly="3047" lrx="2550" lry="3114" cert="0.76"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l074" type="line" ulx="2266" uly="2948" lrx="2521" lry="2996" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l075" type="line" ulx="1634" uly="2991" lrx="1978" lry="3036" cert="0.57"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l076" type="line" ulx="543" uly="3006" lrx="1889" lry="3084" cert="0.85"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l077" type="line" ulx="1985" uly="3081" lrx="2165" lry="3133" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l078" type="line" ulx="1362" uly="3104" lrx="1983" lry="3154" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l079" type="line" ulx="540" uly="3119" lrx="1723" lry="3194" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p006_l080" type="line" ulx="791" uly="3185" lrx="819" lry="3203" cert="0.25"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p007" n="7" ulx="0" uly="0" lrx="2397" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p007.jpg" mimeType="image/jpeg" width="1128px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l001" type="line" ulx="649" uly="471" lrx="1655" lry="520" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l002" type="line" ulx="646" uly="538" lrx="1657" lry="580" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l003" type="line" ulx="221" uly="1218" lrx="1576" lry="1360" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l004" type="line" ulx="248" uly="1425" lrx="1684" lry="1506" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l005" type="line" ulx="151" uly="1502" lrx="1685" lry="1598" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l006" type="line" ulx="150" uly="1580" lrx="1689" lry="1669" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l007" type="line" ulx="147" uly="1659" lrx="1686" lry="1745" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l008" type="line" ulx="146" uly="1736" lrx="1689" lry="1819" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l009" type="line" ulx="143" uly="1815" lrx="1693" lry="1897" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l010" type="line" ulx="239" uly="1908" lrx="1473" lry="1970" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l011" type="line" ulx="303" uly="2005" lrx="1520" lry="2068" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l012" type="line" ulx="1084" uly="2268" lrx="1505" lry="2315" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l013" type="line" ulx="1075" uly="2351" lrx="1515" lry="2386" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l014" type="line" ulx="1103" uly="2409" lrx="1483" lry="2442" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l015" type="line" ulx="114" uly="2744" lrx="780" lry="2804" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l016" type="line" ulx="2019" uly="942" lrx="2340" lry="1028" cert="0.62"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l017" type="line" ulx="2022" uly="1451" lrx="2163" lry="1503" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l018" type="line" ulx="2021" uly="1502" lrx="2201" lry="1526" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l019" type="line" ulx="2017" uly="1540" lrx="2232" lry="1606" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l020" type="line" ulx="2048" uly="1901" lrx="2387" lry="1942" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l021" type="line" ulx="2042" uly="2009" lrx="2397" lry="2059" cert="0.87"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l022" type="line" ulx="2048" uly="2133" lrx="2397" lry="2187" cert="0.56"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l023" type="line" ulx="2052" uly="2256" lrx="2378" lry="2297" cert="0.83"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l024" type="line" ulx="2077" uly="2375" lrx="2397" lry="2421" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l025" type="line" ulx="2064" uly="2498" lrx="2396" lry="2548" cert="0.76"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l026" type="line" ulx="2073" uly="2750" lrx="2351" lry="2802" cert="0.42"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p007_l027" type="line" ulx="2078" uly="2884" lrx="2296" lry="2942" cert="0.88"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p008" n="8" ulx="0" uly="0" lrx="2075" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p008.jpg" mimeType="image/jpeg" width="977px" height="1600px"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p009" n="9" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p009.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l001" type="line" ulx="262" uly="119" lrx="291" lry="240" cert="0.37"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l002" type="line" ulx="605" uly="688" lrx="941" lry="771" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l003" type="line" ulx="611" uly="3053" lrx="868" lry="3097" cert="0.20"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l004" type="line" ulx="1097" uly="404" lrx="1791" lry="449" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l005" type="line" ulx="1099" uly="455" lrx="1711" lry="492" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l006" type="line" ulx="966" uly="678" lrx="1762" lry="729" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l007" type="line" ulx="882" uly="903" lrx="1494" lry="977" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l008" type="line" ulx="920" uly="3075" lrx="1010" lry="3095" cert="0.23"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l009" type="line" ulx="611" uly="3153" lrx="974" lry="3187" cert="0.35"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l010" type="line" ulx="643" uly="3157" lrx="1021" lry="3224" cert="0.10"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l011" type="line" ulx="613" uly="3253" lrx="729" lry="3308" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l012" type="line" ulx="615" uly="3379" lrx="727" lry="3400" cert="0.23"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l013" type="line" ulx="1031" uly="3072" lrx="1129" lry="3093" cert="0.43"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l014" type="line" ulx="1074" uly="1034" lrx="1827" lry="1070" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l015" type="line" ulx="1007" uly="1087" lrx="1831" lry="1128" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l016" type="line" ulx="1008" uly="1140" lrx="1832" lry="1187" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l017" type="line" ulx="1009" uly="1193" lrx="1836" lry="1232" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l018" type="line" ulx="1011" uly="1246" lrx="1838" lry="1285" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l019" type="line" ulx="1011" uly="1299" lrx="1842" lry="1340" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l020" type="line" ulx="1012" uly="1353" lrx="1845" lry="1396" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l021" type="line" ulx="1013" uly="1406" lrx="1621" lry="1459" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l022" type="line" ulx="1127" uly="1479" lrx="1746" lry="1526" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l023" type="line" ulx="1128" uly="1541" lrx="1749" lry="1598" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l024" type="line" ulx="1018" uly="1621" lrx="1859" lry="1668" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l025" type="line" ulx="1021" uly="1674" lrx="1862" lry="1724" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l026" type="line" ulx="1023" uly="1728" lrx="1866" lry="1779" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l027" type="line" ulx="1021" uly="1779" lrx="1869" lry="1841" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l028" type="line" ulx="1022" uly="1838" lrx="1872" lry="1893" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l029" type="line" ulx="1022" uly="1893" lrx="1876" lry="1959" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l030" type="line" ulx="1024" uly="1965" lrx="1320" lry="2005" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l031" type="line" ulx="1097" uly="2005" lrx="1882" lry="2060" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l032" type="line" ulx="1025" uly="2064" lrx="1811" lry="2132" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l033" type="line" ulx="1025" uly="2119" lrx="1890" lry="2180" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l034" type="line" ulx="1025" uly="2177" lrx="1893" lry="2239" cert="0.71"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l035" type="line" ulx="1020" uly="2233" lrx="1829" lry="2310" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l036" type="line" ulx="1028" uly="2286" lrx="1899" lry="2359" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l037" type="line" ulx="1026" uly="2349" lrx="1901" lry="2423" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l038" type="line" ulx="1032" uly="2431" lrx="1265" lry="2491" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l039" type="line" ulx="1390" uly="2523" lrx="1739" lry="2573" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l040" type="line" ulx="1214" uly="2567" lrx="1913" lry="2637" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l041" type="line" ulx="1177" uly="3016" lrx="1919" lry="3087" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l042" type="line" ulx="1071" uly="3118" lrx="1928" lry="3211" cert="0.59"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l043" type="line" ulx="774" uly="3227" lrx="2137" lry="3331" cert="0.60"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l044" type="line" ulx="2008" uly="325" lrx="2522" lry="413" cert="0.87"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l045" type="line" ulx="2029" uly="650" lrx="2546" lry="728" cert="0.57"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l046" type="line" ulx="2054" uly="1000" lrx="2250" lry="1045" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l047" type="line" ulx="2060" uly="1090" lrx="2343" lry="1153" cert="0.33"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l048" type="line" ulx="2081" uly="1421" lrx="2396" lry="1467" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l049" type="line" ulx="2124" uly="1521" lrx="2550" lry="1574" cert="0.60"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l050" type="line" ulx="2097" uly="1619" lrx="2535" lry="1661" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l051" type="line" ulx="2106" uly="1718" lrx="2544" lry="1763" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l052" type="line" ulx="2112" uly="1820" lrx="2523" lry="1860" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l053" type="line" ulx="2116" uly="1917" lrx="2550" lry="1960" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l054" type="line" ulx="2123" uly="2015" lrx="2537" lry="2075" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l055" type="line" ulx="2523" uly="2123" lrx="2543" lry="2135" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l056" type="line" ulx="2376" uly="2115" lrx="2548" lry="2158" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l057" type="line" ulx="2406" uly="2116" lrx="2421" lry="2150" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l058" type="line" ulx="2130" uly="2127" lrx="2302" lry="2169" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l059" type="line" ulx="2340" uly="2124" lrx="2367" lry="2161" cert="0.24"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l060" type="line" ulx="2135" uly="2214" lrx="2550" lry="2280" cert="0.46"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l061" type="line" ulx="2139" uly="2317" lrx="2550" lry="2378" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l062" type="line" ulx="2144" uly="2420" lrx="2540" lry="2481" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l063" type="line" ulx="2150" uly="2526" lrx="2550" lry="2591" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l064" type="line" ulx="1940" uly="3075" lrx="2487" lry="3155" cert="0.52"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p009_l065" type="line" ulx="2218" uly="3194" lrx="2485" lry="3245" cert="0.57"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p010" n="10" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p010.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l001" type="line" ulx="1077" uly="329" lrx="1325" lry="373" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l002" type="line" ulx="1210" uly="338" lrx="1916" lry="440" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l003" type="line" ulx="1078" uly="395" lrx="1246" lry="421" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l004" type="line" ulx="1236" uly="404" lrx="1760" lry="462" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l005" type="line" ulx="1738" uly="446" lrx="1808" lry="467" cert="0.87"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l006" type="line" ulx="740" uly="666" lrx="1653" lry="747" cert="0.85"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l007" type="line" ulx="988" uly="999" lrx="1410" lry="1081" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l008" type="line" ulx="610" uly="1165" lrx="1932" lry="1246" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l009" type="line" ulx="1337" uly="1245" lrx="1344" lry="1252" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l010" type="line" ulx="526" uly="1240" lrx="1948" lry="1324" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l011" type="line" ulx="523" uly="1313" lrx="869" lry="1341" cert="0.41"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l012" type="line" ulx="548" uly="1325" lrx="869" lry="1397" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l013" type="line" ulx="624" uly="1414" lrx="1951" lry="1479" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l014" type="line" ulx="620" uly="1490" lrx="1953" lry="1565" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l015" type="line" ulx="618" uly="1566" lrx="1956" lry="1643" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l016" type="line" ulx="616" uly="1644" lrx="1959" lry="1704" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l017" type="line" ulx="613" uly="1728" lrx="1007" lry="1780" cert="0.32"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l018" type="line" ulx="567" uly="1792" lrx="1963" lry="1856" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l019" type="line" ulx="609" uly="1875" lrx="1967" lry="1935" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l020" type="line" ulx="607" uly="1954" lrx="1970" lry="2017" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l021" type="line" ulx="604" uly="2037" lrx="1262" lry="2097" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l022" type="line" ulx="579" uly="2129" lrx="1974" lry="2194" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l023" type="line" ulx="504" uly="2214" lrx="1873" lry="2281" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l024" type="line" ulx="575" uly="2282" lrx="1978" lry="2360" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l025" type="line" ulx="499" uly="2358" lrx="1980" lry="2446" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l026" type="line" ulx="497" uly="2437" lrx="1982" lry="2529" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l027" type="line" ulx="495" uly="2524" lrx="930" lry="2602" cert="0.72"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l028" type="line" ulx="1474" uly="2616" lrx="1866" lry="2678" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l029" type="line" ulx="1543" uly="2694" lrx="1802" lry="2739" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l030" type="line" ulx="2150" uly="544" lrx="2381" lry="610" cert="0.24"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l031" type="line" ulx="2253" uly="721" lrx="2416" lry="774" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l032" type="line" ulx="2212" uly="1520" lrx="2550" lry="1566" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l033" type="line" ulx="2196" uly="1575" lrx="2543" lry="1614" cert="0.83"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l034" type="line" ulx="2198" uly="1628" lrx="2550" lry="1664" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l035" type="line" ulx="2200" uly="1683" lrx="2510" lry="1716" cert="0.72"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l036" type="line" ulx="2209" uly="1737" lrx="2550" lry="1774" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l037" type="line" ulx="2203" uly="1791" lrx="2546" lry="1833" cert="0.46"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l038" type="line" ulx="2206" uly="1844" lrx="2547" lry="1883" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l039" type="line" ulx="2208" uly="1897" lrx="2526" lry="1936" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l040" type="line" ulx="2210" uly="1948" lrx="2550" lry="1995" cert="0.71"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l041" type="line" ulx="2211" uly="2007" lrx="2497" lry="2048" cert="0.63"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l042" type="line" ulx="2213" uly="2057" lrx="2546" lry="2110" cert="0.68"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l043" type="line" ulx="2215" uly="2111" lrx="2550" lry="2162" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l044" type="line" ulx="2239" uly="2164" lrx="2550" lry="2217" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p010_l045" type="line" ulx="2219" uly="2223" lrx="2550" lry="2276" cert="0.89"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p011" n="11" ulx="0" uly="0" lrx="2397" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p011.jpg" mimeType="image/jpeg" width="1128px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l001" type="line" ulx="1018" uly="450" lrx="1837" lry="522" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l002" type="line" ulx="1021" uly="511" lrx="1183" lry="537" cert="0.64"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l003" type="line" ulx="1106" uly="520" lrx="1729" lry="572" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l004" type="line" ulx="348" uly="601" lrx="1686" lry="708" cert="0.75"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l005" type="line" ulx="815" uly="756" lrx="1222" lry="841" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l006" type="line" ulx="523" uly="872" lrx="1417" lry="917" cert="0.78"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l007" type="line" ulx="420" uly="877" lrx="1867" lry="987" cert="0.87"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l008" type="line" ulx="1361" uly="973" lrx="1825" lry="1037" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l009" type="line" ulx="1410" uly="1043" lrx="1785" lry="1112" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l010" type="line" ulx="1311" uly="1123" lrx="1533" lry="1169" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l011" type="line" ulx="1367" uly="1194" lrx="1885" lry="1244" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l012" type="line" ulx="1316" uly="1244" lrx="1887" lry="1293" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l013" type="line" ulx="1317" uly="1296" lrx="1890" lry="1335" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l014" type="line" ulx="1318" uly="1348" lrx="1895" lry="1385" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l015" type="line" ulx="1319" uly="1400" lrx="1896" lry="1447" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l016" type="line" ulx="1323" uly="1451" lrx="1899" lry="1488" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l017" type="line" ulx="1324" uly="1502" lrx="1902" lry="1551" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l018" type="line" ulx="1325" uly="1554" lrx="1903" lry="1593" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l019" type="line" ulx="1328" uly="1605" lrx="1906" lry="1645" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l020" type="line" ulx="1329" uly="1656" lrx="1908" lry="1697" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l021" type="line" ulx="1330" uly="1709" lrx="1912" lry="1750" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l022" type="line" ulx="1332" uly="1760" lrx="1914" lry="1807" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l023" type="line" ulx="1334" uly="1812" lrx="1917" lry="1856" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l024" type="line" ulx="1338" uly="1864" lrx="1918" lry="1914" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l025" type="line" ulx="1336" uly="1917" lrx="1924" lry="1972" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l026" type="line" ulx="1340" uly="1969" lrx="1925" lry="2023" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l027" type="line" ulx="1339" uly="2021" lrx="1928" lry="2078" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l028" type="line" ulx="1341" uly="2075" lrx="1930" lry="2133" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l029" type="line" ulx="1344" uly="2126" lrx="1934" lry="2191" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l030" type="line" ulx="1346" uly="2186" lrx="1936" lry="2233" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l031" type="line" ulx="1347" uly="2235" lrx="1939" lry="2286" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l032" type="line" ulx="1349" uly="2290" lrx="1941" lry="2351" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l033" type="line" ulx="1352" uly="2340" lrx="1944" lry="2397" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l034" type="line" ulx="1353" uly="2396" lrx="1947" lry="2458" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l035" type="line" ulx="1356" uly="2451" lrx="1951" lry="2512" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l036" type="line" ulx="1358" uly="2512" lrx="1952" lry="2564" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l037" type="line" ulx="1362" uly="2557" lrx="1955" lry="2625" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l038" type="line" ulx="1363" uly="2613" lrx="1956" lry="2676" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l039" type="line" ulx="1364" uly="2672" lrx="1958" lry="2732" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l040" type="line" ulx="1367" uly="2719" lrx="1962" lry="2802" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l041" type="line" ulx="247" uly="2778" lrx="1964" lry="2886" cert="0.78"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l042" type="line" ulx="246" uly="2832" lrx="1967" lry="2942" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l043" type="line" ulx="306" uly="2924" lrx="1324" lry="2986" cert="0.86"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l044" type="line" ulx="565" uly="2963" lrx="1903" lry="3022" cert="0.65"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l045" type="line" ulx="314" uly="2969" lrx="1972" lry="3074" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l046" type="line" ulx="248" uly="3034" lrx="1854" lry="3147" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l047" type="line" ulx="340" uly="3110" lrx="1421" lry="3177" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l048" type="line" ulx="1592" uly="3138" lrx="1983" lry="3204" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l049" type="line" ulx="1661" uly="3217" lrx="1918" lry="3262" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l050" type="line" ulx="1984" uly="721" lrx="2082" lry="750" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l051" type="line" ulx="1987" uly="765" lrx="2008" lry="785" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l052" type="line" ulx="1972" uly="534" lrx="2350" lry="585" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l053" type="line" ulx="2180" uly="724" lrx="2388" lry="771" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l054" type="line" ulx="2043" uly="1603" lrx="2396" lry="1640" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l055" type="line" ulx="2047" uly="1663" lrx="2396" lry="1706" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l056" type="line" ulx="2050" uly="1720" lrx="2396" lry="1766" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l057" type="line" ulx="2054" uly="1777" lrx="2337" lry="1817" cert="0.16"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l058" type="line" ulx="2057" uly="1834" lrx="2396" lry="1878" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l059" type="line" ulx="2061" uly="1892" lrx="2396" lry="1941" cert="0.59"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l060" type="line" ulx="2065" uly="1950" lrx="2396" lry="1993" cert="0.73"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l061" type="line" ulx="2081" uly="2007" lrx="2396" lry="2051" cert="0.76"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l062" type="line" ulx="2086" uly="2068" lrx="2393" lry="2114" cert="0.97"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l063" type="line" ulx="2094" uly="2125" lrx="2396" lry="2170" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l064" type="line" ulx="2096" uly="2185" lrx="2392" lry="2235" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l065" type="line" ulx="2085" uly="2241" lrx="2376" lry="2291" cert="0.66"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l066" type="line" ulx="2088" uly="2303" lrx="2396" lry="2350" cert="0.91"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p011_l067" type="line" ulx="2092" uly="2361" lrx="2396" lry="2412" cert="0.83"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p012" n="12" ulx="0" uly="0" lrx="2486" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p012.jpg" mimeType="image/jpeg" width="1170px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l001" type="line" ulx="957" uly="296" lrx="1922" lry="376" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l002" type="line" ulx="996" uly="361" lrx="1798" lry="417" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l003" type="line" ulx="280" uly="686" lrx="1806" lry="785" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l004" type="line" ulx="806" uly="907" lrx="1262" lry="988" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l005" type="line" ulx="275" uly="1077" lrx="1958" lry="1156" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l006" type="line" ulx="191" uly="1149" lrx="1960" lry="1234" cert="0.85"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l007" type="line" ulx="163" uly="1212" lrx="1685" lry="1307" cert="0.83"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l008" type="line" ulx="178" uly="1285" lrx="1969" lry="1368" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l009" type="line" ulx="157" uly="1345" lrx="1972" lry="1436" cert="0.84"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l010" type="line" ulx="155" uly="1430" lrx="1522" lry="1505" cert="0.74"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l011" type="line" ulx="263" uly="1494" lrx="1977" lry="1560" cert="0.81"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l012" type="line" ulx="157" uly="1563" lrx="1980" lry="1640" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l013" type="line" ulx="153" uly="1632" lrx="1982" lry="1708" cert="0.80"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l014" type="line" ulx="1456" uly="1744" lrx="1894" lry="1806" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l015" type="line" ulx="1531" uly="1827" lrx="1821" lry="1861" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l016" type="line" ulx="999" uly="1209" lrx="1993" lry="1272" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l017" type="line" ulx="660" uly="20" lrx="2469" lry="145" cert="0.25"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l018" type="line" ulx="2088" uly="148" lrx="2343" lry="219" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l019" type="line" ulx="2098" uly="236" lrx="2284" lry="301" cert="0.42"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l020" type="line" ulx="2149" uly="311" lrx="2428" lry="417" cert="0.00"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l021" type="line" ulx="2153" uly="397" lrx="2486" lry="489" cert="0.42"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l022" type="line" ulx="2161" uly="490" lrx="2486" lry="594" cert="0.16"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p012_l023" type="line" ulx="2164" uly="572" lrx="2486" lry="660" cert="0.24"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p013" n="13" ulx="0" uly="0" lrx="2207" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p013.jpg" mimeType="image/jpeg" width="1039px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l001" type="line" ulx="1031" uly="429" lrx="1788" lry="501" cert="0.75"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l002" type="line" ulx="1027" uly="496" lrx="1889" lry="564" cert="0.83"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l003" type="line" ulx="1708" uly="550" lrx="1795" lry="587" cert="0.67"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l004" type="line" ulx="1799" uly="574" lrx="1812" lry="598" cert="0.34"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l005" type="line" ulx="484" uly="896" lrx="1899" lry="1031" cert="0.27"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l006" type="line" ulx="333" uly="1001" lrx="480" lry="1058" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l007" type="line" ulx="278" uly="1217" lrx="1946" lry="1399" cert="0.71"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l008" type="line" ulx="385" uly="1383" lrx="1838" lry="1538" cert="0.75"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l009" type="line" ulx="368" uly="1635" lrx="1951" lry="1719" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l010" type="line" ulx="261" uly="1737" lrx="1954" lry="1821" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l011" type="line" ulx="261" uly="1840" lrx="1956" lry="1928" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l012" type="line" ulx="255" uly="1945" lrx="1968" lry="2030" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l013" type="line" ulx="252" uly="2048" lrx="1176" lry="2121" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l014" type="line" ulx="354" uly="2151" lrx="1961" lry="2217" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l015" type="line" ulx="252" uly="2224" lrx="1963" lry="2332" cert="0.88"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l016" type="line" ulx="0" uly="2334" lrx="1964" lry="2426" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l017" type="line" ulx="252" uly="2449" lrx="1778" lry="2532" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l018" type="line" ulx="1440" uly="2634" lrx="1907" lry="2698" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p013_l019" type="line" ulx="1525" uly="2721" lrx="1838" lry="2762" cert="0.97"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p014" n="14" ulx="0" uly="0" lrx="2328" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p014.jpg" mimeType="image/jpeg" width="1096px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p014_l001" type="line" ulx="1905" uly="209" lrx="2297" lry="249" cert="0.33"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p014_l002" type="line" ulx="2083" uly="922" lrx="2328" lry="962" cert="0.78"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p015" n="15" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung sauvola</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p015.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l001" type="line" ulx="573" uly="520" lrx="1907" lry="636" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l002" type="line" ulx="542" uly="586" lrx="1876" lry="666" cert="0.16"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l003" type="line" ulx="1015" uly="786" lrx="1498" lry="870" cert="0.79"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l004" type="line" ulx="696" uly="958" lrx="1911" lry="1041" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l005" type="line" ulx="584" uly="1044" lrx="1911" lry="1115" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l006" type="line" ulx="585" uly="1128" lrx="1841" lry="1193" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l007" type="line" ulx="694" uly="1206" lrx="1915" lry="1275" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l008" type="line" ulx="585" uly="1284" lrx="1917" lry="1372" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l009" type="line" ulx="585" uly="1383" lrx="1919" lry="1445" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l010" type="line" ulx="585" uly="1473" lrx="968" lry="1518" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l011" type="line" ulx="1560" uly="1570" lrx="1923" lry="1616" cert="0.92"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p015_l012" type="line" ulx="1624" uly="1634" lrx="1862" lry="1664" cert="0.96"/>
+    </surface>
+    <surface xml:id="duesseldorf-stadtarchiv_p016" n="16" ulx="0" uly="0" lrx="2550" lry="3400">
+      <desc>OCR: Tesseract 5.3.4, Sprachmodell deu, Binarisierung otsu</desc>
+      <graphic url="../faksimile/duesseldorf-stadtarchiv/p016.jpg" mimeType="image/jpeg" width="1200px" height="1600px"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l001" type="line" ulx="917" uly="64" lrx="978" lry="157" cert="0.55"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l002" type="line" ulx="989" uly="0" lrx="1034" lry="124" cert="0.46"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l003" type="line" ulx="1044" uly="42" lrx="1086" lry="145" cert="0.45"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l004" type="line" ulx="569" uly="453" lrx="1818" lry="519" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l005" type="line" ulx="1249" uly="739" lrx="1826" lry="788" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l006" type="line" ulx="567" uly="1063" lrx="1124" lry="1177" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l007" type="line" ulx="662" uly="1295" lrx="1849" lry="1345" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l008" type="line" ulx="568" uly="1373" lrx="1852" lry="1431" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l009" type="line" ulx="567" uly="1450" lrx="1853" lry="1505" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l010" type="line" ulx="569" uly="1528" lrx="1857" lry="1587" cert="0.82"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l011" type="line" ulx="568" uly="1606" lrx="1858" lry="1661" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l012" type="line" ulx="569" uly="1683" lrx="967" lry="1739" cert="0.89"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l013" type="line" ulx="656" uly="1763" lrx="1865" lry="1821" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l014" type="line" ulx="569" uly="1840" lrx="1866" lry="1898" cert="0.93"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l015" type="line" ulx="567" uly="1915" lrx="1871" lry="1989" cert="0.96"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l016" type="line" ulx="569" uly="2003" lrx="1435" lry="2064" cert="0.94"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l017" type="line" ulx="1524" uly="2142" lrx="1779" lry="2186" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l018" type="line" ulx="1539" uly="2222" lrx="1783" lry="2257" cert="0.95"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l019" type="line" ulx="2143" uly="1245" lrx="2507" lry="1310" cert="0.55"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l020" type="line" ulx="2143" uly="1337" lrx="2550" lry="1390" cert="0.69"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l021" type="line" ulx="2147" uly="1420" lrx="2545" lry="1485" cert="0.14"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l022" type="line" ulx="2184" uly="1465" lrx="2548" lry="1564" cert="0.65"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l023" type="line" ulx="2157" uly="1554" lrx="2545" lry="1628" cert="0.78"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l024" type="line" ulx="2191" uly="1663" lrx="2550" lry="1702" cert="0.74"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l025" type="line" ulx="2194" uly="1743" lrx="2550" lry="1810" cert="0.50"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l026" type="line" ulx="2165" uly="1807" lrx="2550" lry="1865" cert="0.45"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l027" type="line" ulx="2167" uly="1906" lrx="2541" lry="1948" cert="0.90"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l028" type="line" ulx="2169" uly="1988" lrx="2546" lry="2041" cert="0.71"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l029" type="line" ulx="2148" uly="2058" lrx="2395" lry="2117" cert="0.40"/>
+      <zone xml:id="duesseldorf-stadtarchiv_p016_l030" type="line" ulx="2208" uly="2157" lrx="2298" lry="2200" cert="0.96"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="bestand">
+      <pb n="1" facs="#duesseldorf-stadtarchiv_p001" xml:id="duesseldorf-stadtarchiv_pb001" cert="0.82"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l001"/><unclear cert="0.19">he</unclear> <unclear cert="0.31">at</unclear> + <unclear cert="0.09">a</unclear> <unclear cert="0.25">min</unclear> <unclear cert="0.20">ve</unclear> <unclear cert="0.09">gi</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l002"/>HAMBURG 5, den <date when="1931-11-28">28. November 1931.</date>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l003"/>Museum für Kunst und Gewerbe, Steinthorplatz.
+        <lb facs="#duesseldorf-stadtarchiv_p001_l004"/><unclear cert="0.07">DEE</unclear> Internationaler Verband von Museumsbeamten.
+        <lb facs="#duesseldorf-stadtarchiv_p001_l005"/><unclear cert="0.24">Rs</unclear> <unclear cert="0.33">x</unclear> <unclear cert="0.00">ü</unclear> <unclear cert="0.38">FR</unclear> <unclear cert="0.08">OTTO</unclear> <unclear cert="0.19">TI</unclear> <unclear cert="0.12">EEE</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p001_l006"/><unclear cert="0.00">SEESy</unclear> <unclear cert="0.00">Sr</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p001_l007"/>Diebstahl. |
+        <lb facs="#duesseldorf-stadtarchiv_p001_l008"/>Aus den Geschäftsräumen der Firma Margraf &amp; Co,,
+        <lb facs="#duesseldorf-stadtarchiv_p001_l009"/>Bellevuestraße 6, ist die unten abgebildete Miniatur
+        <lb facs="#duesseldorf-stadtarchiv_p001_l010"/>Berlin W 9 <unclear cert="0.19">eh</unclear> <unclear cert="0.37">4</unclear> <unclear cert="0.28">ar</unclear> Sseum of Ar
+        <lb facs="#duesseldorf-stadtarchiv_p001_l011"/>gestohlen wor <unclear cert="0.00">B</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p001_l012"/>Tbersendu
+        <lb facs="#duesseldorf-stadtarchiv_p001_l013"/>ischen Ku
+        <lb facs="#duesseldorf-stadtarchiv_p001_l014"/>"inleitung
+        <lb facs="#duesseldorf-stadtarchiv_p001_l015"/>en festha
+        <lb facs="#duesseldorf-stadtarchiv_p001_l016"/>nt sein u
+        <lb facs="#duesseldorf-stadtarchiv_p001_l017"/>n Städter
+        <lb facs="#duesseldorf-stadtarchiv_p001_l018"/><unclear cert="0.13">macht</unclear> ‚it
+        <lb facs="#duesseldorf-stadtarchiv_p001_l019"/>t.Das is
+        <lb facs="#duesseldorf-stadtarchiv_p001_l020"/>rmute ‚da:
+        <lb facs="#duesseldorf-stadtarchiv_p001_l021"/><unclear cert="0.42">enössisc</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p001_l022"/>Beschreibung: Miniatur des 18. Jahrhunderts in originalem, bronze-
+        <lb facs="#duesseldorf-stadtarchiv_p001_l023"/>vergoldetem Louis XVI. Rahmen. <unclear cert="0.15">jur</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p001_l024"/>Darstellung: Porträt einer jungen Dame in blauem Kleid. Sie sitzt
+        <lb facs="#duesseldorf-stadtarchiv_p001_l025"/>auf dem Balkon vor einem seitlich zurückgezogenem Vorhang an einem Tisch, Ihr erge
+        <lb facs="#duesseldorf-stadtarchiv_p001_l026"/>auf dem ein Blumenstrauß steht. In der rechten Hand hält sie einen Blumen-
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l027"/>kranz, der linke Arm ist auf die Brüstung gelehnt. Im Hintergrunde Landschaft.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l028"/>Größe: ca. 14:18 cm.
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l029"/>Sachdienliche Mitteilungen erbeten an die Firma Margraf
+        <lb facs="#duesseldorf-stadtarchiv_p001_l030"/>Co., Berlin W 9, Bellevuestraße 6, oder an die Geschäftsstelle:
+        <lb facs="#duesseldorf-stadtarchiv_p001_l031"/><unclear cert="0.45">"seum</unclear> für Kunst und Gewerbe, Hamburg 5, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p001_l032"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p001_l033"/>Schriftführer.
+      </ab>
+      <pb n="2" facs="#duesseldorf-stadtarchiv_p002" xml:id="duesseldorf-stadtarchiv_pb002" cert="0.71"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l001"/><unclear cert="0.04">AHEYISOT</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p002_l002"/>|
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l003"/><unclear cert="0.01">I:%</unclear> ..
+        <lb facs="#duesseldorf-stadtarchiv_p002_l004"/>#
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l005"/><unclear cert="0.34">3</unclear> <unclear cert="0.00">UHA3lN!)</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l006"/>Aa
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l007"/><unclear cert="0.30">4ney</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l008"/><unclear cert="0.00">Sip</unclear> <unclear cert="0.14">a,</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l009"/><unclear cert="0.06">vn</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l010"/><unclear cert="0.00">NDRVRaNS</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l011"/><unclear cert="0.00">SIAHYIINOM</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l012"/><unclear cert="0.08">u</unclear> A <unclear cert="0.00">It0-</unclear> <unclear cert="0.28">I</unclear> <unclear cert="0.34">Belek:</unclear> F
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l013"/>Internationaler Verband von Museumsbeamten.
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l014"/>Diebstahlsanzeigen.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l015"/>Aus dem Pastorat der Kirche in Basthorst (Kreis
+        <lb facs="#duesseldorf-stadtarchiv_p002_l016"/>Herzogtum Lauenburg) sind in der Nacht vom 23. zum 24. Fe-
+        <lb facs="#duesseldorf-stadtarchiv_p002_l017"/>pruar 1932 zwei Abendmahlskelche entwendet worden.
+      </ab>
+      <ab type="ocr" n="15.2">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l018"/>Der spätgotische Kelch (Abb. 1) hat eine Gesamthöhe von
+        <lb facs="#duesseldorf-stadtarchiv_p002_l019"/><unclear cert="0.18">16,9</unclear> cm. Fußhöhe 10,5 cm, Bodendurchmesser 12,3 cm, Rand-
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l020"/>Abbildung 1.
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l021"/>LA <unclear cert="0.25">ii</unclear>
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l022"/>ven <unclear cert="0.45">14,1</unclear>
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l023"/><unclear cert="0.29">PSeldorr,</unclear>
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l024"/>Di
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l025"/>Lebenszei
+        <lb facs="#duesseldorf-stadtarchiv_p002_l026"/>me ich <unclear cert="0.49">zu</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p002_l027"/>ı <unclear cert="0.50">Urteil</unclear> <unclear cert="0.50">i</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p002_l028"/><unclear cert="0.14">Jansensec|!</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p002_l029"/><unclear cert="0.44">nden</unclear> Bil
+        <lb facs="#duesseldorf-stadtarchiv_p002_l030"/>jestellt,
+        <lb facs="#duesseldorf-stadtarchiv_p002_l031"/>m " beka
+        <lb facs="#duesseldorf-stadtarchiv_p002_l032"/><unclear cert="0.13">‘t.</unclear> Himm]
+        <lb facs="#duesseldorf-stadtarchiv_p002_l033"/>'ormulie:
+        <lb facs="#duesseldorf-stadtarchiv_p002_l034"/><unclear cert="0.00">end</unclear> wen.
+        <lb facs="#duesseldorf-stadtarchiv_p002_l035"/>besser
+        <lb facs="#duesseldorf-stadtarchiv_p002_l036"/>onders
+        <lb facs="#duesseldorf-stadtarchiv_p002_l037"/>ben. <unclear cert="0.13">M&amp;</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p002_l038"/>ich ihr
+      </ab>
+      <ab type="ocr" n="23.1">
+        <lb facs="#duesseldorf-stadtarchiv_p002_l039"/>eraus |
+      </ab>
+      <pb n="3" facs="#duesseldorf-stadtarchiv_p003" xml:id="duesseldorf-stadtarchiv_pb003" cert="0.79"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l001"/>durchmesse f Maria. Aufdem Fuß ein
+        <lb facs="#duesseldorf-stadtarchiv_p003_l002"/>nter dem Knau
+        <lb facs="#duesseldorf-stadtarchiv_p003_l003"/>u
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l004"/>Verden«
+      </ab>
+      <ab type="ocr" n="3.2">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l005"/>h. Ursula Korten, v Sn
+      </ab>
+      <ab type="ocr" n="3.3">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l006"/><unclear cert="0.23">Ve</unclear> <unclear cert="0.00">alle</unclear> Kelch (Abb. 2) hat eine G <unclear cert="0.00">FB</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l007"/>er
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l008"/><unclear cert="0.00">samtha</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l009"/>Ö
+        <lb facs="#duesseldorf-stadtarchiv_p003_l010"/>Höhe des Fußes 15 cm, <unclear cert="0.42">Durchmesse;</unclear> des Von
+        <lb facs="#duesseldorf-stadtarchiv_p003_l011"/>23,4 cm. s Oberen
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l012"/>gr <unclear cert="0.00">chrife</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l013"/><unclear cert="0.00">viert</unclear> q; <unclear cert="0.00">S</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l014"/>Namen,
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l015"/>Abbildung 2.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l016"/>Randes 11,5 cm, des Fußes 13,6 cm.
+        <lb facs="#duesseldorf-stadtarchiv_p003_l017"/>Inschrift: »Dominicus von Uffel
+        <lb facs="#duesseldorf-stadtarchiv_p003_l018"/>Mortuus 1692 <unclear cert="0.49">d.</unclear> 7, <unclear cert="0.14">Februarii«®.</unclear>
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l019"/>Auf dem Fußrand die
+        <lb facs="#duesseldorf-stadtarchiv_p003_l020"/>© Junior Natus 1692 d. 22. Aprilis
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l021"/>Der silberne Kelch ist vergoldet.
+        <lb facs="#duesseldorf-stadtarchiv_p003_l022"/>Mitteilungen erbeten an die Ge Chäfts <unclear cert="0.33">en</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l023"/>an
+        <lb facs="#duesseldorf-stadtarchiv_p003_l024"/>(Hamburg 5, Museum für Kunst stelle des Ver
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l025"/>den Provinzial-
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l026"/>Ge <unclear cert="0.48">oder</unclear> an
+        <lb facs="#duesseldorf-stadtarchiv_p003_l027"/>Konservator von <unclear cert="0.48">Schlesw;,</unclear> verbe) od
+        <lb facs="#duesseldorf-stadtarchiv_p003_l028"/>Dr. Sauermann,
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l029"/><unclear cert="0.10">vie.</unclear> <unclear cert="0.00">i</unclear> <unclear cert="0.00">n</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l030"/>Kiel, Thaulow-Museum, <unclear cert="0.43">18</unclear> Holstein, <unclear cert="0.19">Direktor</unclear>
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l031"/>r 9,9 cm. Über dem Knauf die |
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#duesseldorf-stadtarchiv_p003_l032"/><unclear cert="0.00">Mitteilungeı</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p003_l033"/><unclear cert="0.00">Hamburg</unclear> 5, M
+        <lb facs="#duesseldorf-stadtarchiv_p003_l034"/><unclear cert="0.42">\urator</unclear> der Un‘
+      </ab>
+      <pb n="4" facs="#duesseldorf-stadtarchiv_p004" xml:id="duesseldorf-stadtarchiv_pb004" cert="0.80"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l001"/>Brand die
+        <lb facs="#duesseldorf-stadtarchiv_p004_l002"/>22. Aprilis
+        <lb facs="#duesseldorf-stadtarchiv_p004_l003"/>vergoldet.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l004"/><unclear cert="0.07">'erbandes</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l005"/>oder an
+        <lb facs="#duesseldorf-stadtarchiv_p004_l006"/>Direktor
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l007"/><unclear cert="0.32">F</unclear> <unclear cert="0.34">FE</unclear> <unclear cert="0.33">re</unclear> <unclear cert="0.25">en</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l008"/>II.
+        <lb facs="#duesseldorf-stadtarchiv_p004_l009"/>s, <unclear cert="0.44">aus</unclear> der Ethnographischen Sammlung d
+        <lb facs="#duesseldorf-stadtarchiv_p004_l010"/><unclear cert="0.36">N;</unclear> <unclear cert="0.36">Göttingen</unclear> sind in der Nacht vom 7 <unclear cert="0.03">dur</unclear> <unclear cert="0.00">U</unclear> <unclear cert="0.00">niver-</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l011"/>t, <unclear cert="0.23">I</unclear> <unclear cert="0.36">agenartiger</unclear> Federmantel und ein Helm a, <unclear cert="0.21">Ba</unclear> <unclear cert="0.18">oo.</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l012"/><unclear cert="0.39">Q</unclear> <unclear cert="0.38">zif</unclear> rial gestohlen worden. AUS gleichem
+        <lb facs="#duesseldorf-stadtarchiv_p004_l013"/>n <unclear cert="0.45">A</unclear>
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l014"/>Beschreibung,
+        <lb facs="#duesseldorf-stadtarchiv_p004_l015"/>Federhelm aus Hawai. Der Helm besitzt die Form eines Renaj
+        <lb facs="#duesseldorf-stadtarchiv_p004_l016"/>Höhe etwa 25 cm, Breite etwa 30 cm. Der <unclear cert="0.13">ER</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l017"/>Helmkö <unclear cert="0.27">ee</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l018"/><unclear cert="0.48">mes</unclear> mkKörper
+      </ab>
+      <ab type="ocr" n="8.2">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l019"/><unclear cert="0.21">Aa</unclear> Geflecht aus Rohr und Kokosfasern. Auf dies <unclear cert="0.12">a</unclear> <unclear cert="0.10">ent</unclear> <unclear cert="0.30">00</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l020"/>nefl
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l021"/>es <unclear cert="0.00">j</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l022"/><unclear cert="0.13">Er</unclear> einzeln <unclear cert="0.00">BURG</unclear> <unclear cert="0.00">SLLUBEN</unclear> <unclear cert="0.30">euer</unclear> Helm ist vollständig <unclear cert="0.29">Ve</unclear> die
+        <lb facs="#duesseldorf-stadtarchiv_p004_l023"/><unclear cert="0.22">Es</unclear> des hawaischen Baumläufers, auf dem oberen Rande der Raupe <unclear cert="0.19">Re</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l024"/><unclear cert="0.06">a.</unclear> Federn, die Trennung zwischen Helmkörper und Raupe ist <unclear cert="0.27">re</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l025"/><unclear cert="0.10">ech</unclear> schwarze Federn. rt
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l026"/>Federmantel aus Hawai. Der capeförmige Mantel besteht aus einer
+        <lb facs="#duesseldorf-stadtarchiv_p004_l027"/><unclear cert="0.35">‚gochtenen</unclear> Unterlage aus Kokosfasern, die an einzelnen kleinen Fehler-
+        <lb facs="#duesseldorf-stadtarchiv_p004_l028"/><unclear cert="0.00">“ellen</unclear> sichtbar ist. In diese Unterlage sind die einzelnen Federn geknüpft
+        <lb facs="#duesseldorf-stadtarchiv_p004_l029"/><unclear cert="0.06">na</unclear> zwar so, daß die Feder in der Kreuzungsstelle der einzelnen Fäden <unclear cert="0.04">Bd</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l030"/>Der Grund des Mantels besteht aus roten Federn des hawaischen Baum-
+        <lb facs="#duesseldorf-stadtarchiv_p004_l031"/>iufers, unten läuft ein Saum gelber Federn. Aus gelben Federn bestehen
+        <lb facs="#duesseldorf-stadtarchiv_p004_l032"/>„uch die Ornamente: zwei Dreiecke, die von- den beiden Seiten nach der
+        <lb facs="#duesseldorf-stadtarchiv_p004_l033"/>Mitte zu verlaufen, und in der Halsgegend ’ein‘ flügelförmiges Ornament.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l034"/>im Halsende befinden sich noch Reste einer aus Kokosfasern gedrehten
+        <lb facs="#duesseldorf-stadtarchiv_p004_l035"/>Schnur zum Festbinden des Mantels.
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l036"/>Größte Breite des Mantels etwa
+        <lb facs="#duesseldorf-stadtarchiv_p004_l037"/><unclear cert="0.49">55</unclear> cm, größte Länge etwa 150 cm.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l038"/>Mitteilungen erbeten an die Geschäftsstelle des Verbandes
+        <lb facs="#duesseldorf-stadtarchiv_p004_l039"/>(Hamburg 5, Museum für Kunst und Gewerbe) oder an den
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l040"/>Kurator der Universität Göttingen, Geh. Reg.-Rat Valentiner
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l041"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p004_l042"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l043"/><unclear cert="0.30">Een</unclear>
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l044"/>üsseldorr
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l045"/><unclear cert="0.08">\S</unclear> Lebens:
+        <lb facs="#duesseldorf-stadtarchiv_p004_l046"/><unclear cert="0.38">‘omme</unclear> ich
+        <lb facs="#duesseldorf-stadtarchiv_p004_l047"/>in Urtei
+        <lb facs="#duesseldorf-stadtarchiv_p004_l048"/>t Jansen
+        <lb facs="#duesseldorf-stadtarchiv_p004_l049"/>genden
+        <lb facs="#duesseldorf-stadtarchiv_p004_l050"/>ngestel
+        <lb facs="#duesseldorf-stadtarchiv_p004_l051"/>dem <unclear cert="0.26">"MD</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p004_l052"/>ert. 33
+        <lb facs="#duesseldorf-stadtarchiv_p004_l053"/>formu]
+        <lb facs="#duesseldorf-stadtarchiv_p004_l054"/>sgend ı
+        <lb facs="#duesseldorf-stadtarchiv_p004_l055"/><unclear cert="0.46">rt</unclear> bess
+        <lb facs="#duesseldorf-stadtarchiv_p004_l056"/>3sonde
+        <lb facs="#duesseldorf-stadtarchiv_p004_l057"/>’iben:
+        <lb facs="#duesseldorf-stadtarchiv_p004_l058"/><unclear cert="0.00">ı,</unclear> ICH
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#duesseldorf-stadtarchiv_p004_l059"/>hera
+      </ab>
+      <pb n="5" facs="#duesseldorf-stadtarchiv_p005" xml:id="duesseldorf-stadtarchiv_pb005" cert="0.69"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l001"/>HAMBURG 5, den <date when="1929-10-05">5. Oktober 1929.</date>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l002"/>Museum für Kunst und Gewerbe, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l003"/>Diehstahl
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l004"/>im städtischen Kunstgewerbemuseum, Leipzig.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l005"/>Am Mittwoch, dem 2. Ok-
+        <lb facs="#duesseldorf-stadtarchiv_p005_l006"/>tober, ‘kurz vor 2 Uhr ist
+        <lb facs="#duesseldorf-stadtarchiv_p005_l007"/>im Leipziger Kunstgewerbe-
+        <lb facs="#duesseldorf-stadtarchiv_p005_l008"/><unclear cert="0.43">museum:die</unclear> hier abgebildete
+        <lb facs="#duesseldorf-stadtarchiv_p005_l009"/>Thüringer (?) Porzellanfigur
+        <lb facs="#duesseldorf-stadtarchiv_p005_l010"/>mit der Darstellung des
+        <lb facs="#duesseldorf-stadtarchiv_p005_l011"/>Winters, graubärtiger Mann,
+        <lb facs="#duesseldorf-stadtarchiv_p005_l012"/>ganz in einen rosa Mantel
+        <lb facs="#duesseldorf-stadtarchiv_p005_l013"/>gehüllt, auf marmoriertem
+        <lb facs="#duesseldorf-stadtarchiv_p005_l014"/>quadratischen Sockel, 22,1 cm
+        <lb facs="#duesseldorf-stadtarchiv_p005_l015"/>hoch, von einer freistehenden
+        <lb facs="#duesseldorf-stadtarchiv_p005_l016"/>Konsote entwendet worden.
+      </ab>
+      <ab type="ocr" n="8.2">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l017"/>Zweckdienliche Mittei-
+        <lb facs="#duesseldorf-stadtarchiv_p005_l018"/>lungen sind zu richten an die
+        <lb facs="#duesseldorf-stadtarchiv_p005_l019"/>Direktion des Kunstgewerbe-
+        <lb facs="#duesseldorf-stadtarchiv_p005_l020"/>mustums Leipzig oder an das
+        <lb facs="#duesseldorf-stadtarchiv_p005_l021"/>Museum für Kunst und Ge-
+        <lb facs="#duesseldorf-stadtarchiv_p005_l022"/>werbe, Hamburg (Geschäfts-
+        <lb facs="#duesseldorf-stadtarchiv_p005_l023"/>stelle des Internationalen
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l024"/>Museenverbandes).
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l025"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p005_l026"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l027"/><unclear cert="0.18">Re</unclear> <unclear cert="0.14">04</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l028"/><unclear cert="0.00">NSaaa}</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l029"/><unclear cert="0.25">Yılyar</unclear> 8
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l030"/><unclear cert="0.00">Nieborz</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l031"/><unclear cert="0.00">harlogey</unclear> er
+        <lb facs="#duesseldorf-stadtarchiv_p005_l032"/>tun <unclear cert="0.00">wi</unclear> <unclear cert="0.11">ten</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l033"/><unclear cert="0.28">werbegt</unclear> <unclear cert="0.32">‘ler,</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l034"/><unclear cert="0.00">bizo</unclear> <unclear cert="0.00">t</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l035"/><unclear cert="0.38">6b</unclear> <unclear cert="0.00">ersn</unclear> <unclear cert="0.48">Ar</unclear> <unclear cert="0.28">oe</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l036"/>tasy' <unclear cert="0.29">ra</unclear> <unclear cert="0.00">alal-</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l037"/><unclear cert="0.00">'trdeim</unclear> <unclear cert="0.29">RR</unclear>
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l038"/>Ben, <unclear cert="0.43">wie</unclear> die <unclear cert="0.19">Fe</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l039"/><unclear cert="0.34">rä</unclear> esteller <unclear cert="0.29">:wöhnli</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l040"/><unclear cert="0.38">Rt</unclear> <unclear cert="0.00">seling:</unclear> <unclear cert="0.24">en</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l041"/><unclear cert="0.15">gärde</unclear> |
+        <lb facs="#duesseldorf-stadtarchiv_p005_l042"/><unclear cert="0.32">er</unclear> <unclear cert="0.15">Gehen</unclear> <unclear cert="0.25">Denn.</unclear> <unclear cert="0.46">‚eier</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l043"/><unclear cert="0.18">Eigen</unclear> <unclear cert="0.50">sber.ein</unclear> <unclear cert="0.08">a,b</unclear> b
+        <lb facs="#duesseldorf-stadtarchiv_p005_l044"/><unclear cert="0.41">En</unclear> <unclear cert="0.32">iert</unclear> t ‚weil solch
+        <lb facs="#duesseldorf-stadtarchiv_p005_l045"/><unclear cert="0.44">RR</unclear> <unclear cert="0.46">sann,</unclear> nat
+        <lb facs="#duesseldorf-stadtarchiv_p005_l046"/>Von <unclear cert="0.34">elnır</unclear> <unclear cert="0.43">Terspek!</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l047"/><unclear cert="0.33">4</unclear> <unclear cert="0.14">ar</unclear> <unclear cert="0.37">ande</unclear> <unclear cert="0.06">ran.</unclear> <unclear cert="0.42">st</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p005_l048"/>n und <unclear cert="0.15">kan</unclear> deshalb
+        <lb facs="#duesseldorf-stadtarchiv_p005_l049"/><unclear cert="0.18">ro</unclear> <unclear cert="0.00">»agestelly</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p005_l050"/><unclear cert="0.03">ya</unclear> <unclear cert="0.43">ia</unclear>
+      </ab>
+      <pb n="6" facs="#duesseldorf-stadtarchiv_p006" xml:id="duesseldorf-stadtarchiv_pb006" cert="0.77"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l001"/><unclear cert="0.25">IE</unclear> <unclear cert="0.00">.dan,</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l002"/>mit <unclear cert="0.15">Pr</unclear>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l003"/>im <unclear cert="0.30">Ganze,</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l004"/>Sine <unclear cert="0.42">RR</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l005"/><unclear cert="0.00">durchaun</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l006"/><unclear cert="0.35">hm</unclear> <unclear cert="0.26">Kanfen,</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l007"/>Schüsse,
+        <lb facs="#duesseldorf-stadtarchiv_p006_l008"/>wisseng
+        <lb facs="#duesseldorf-stadtarchiv_p006_l009"/><unclear cert="0.44">2</unclear> Schon
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l010"/><unclear cert="0.00">In</unclear> Selber
+        <lb facs="#duesseldorf-stadtarchiv_p006_l011"/><unclear cert="0.48">Ace</unclear> <unclear cert="0.07">tgänger</unclear>
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l012"/>HAMBURG 5, den 9. (0)
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l013"/>Museum für Kunst
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l014"/>ktober 1929,
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l015"/>und Gewerbe, Steinthorplatz,
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l016"/><unclear cert="0.08">Yber</unclear> <unclear cert="0.35">2)</unclear>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l017"/>Diebstahl
+        <lb facs="#duesseldorf-stadtarchiv_p006_l018"/><unclear cert="0.36">;n</unclear> Kunstgewerbemuseum der Stadt Köln. <unclear cert="0.03">TERM</unclear>
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l019"/>WahrscheinlichamSams.
+        <lb facs="#duesseldorf-stadtarchiv_p006_l020"/>tag, <unclear cert="0.40">dem</unclear> <unclear cert="0.40">5.</unclear> Oktober, wurde
+        <lb facs="#duesseldorf-stadtarchiv_p006_l021"/>das hier abgebildete und
+        <lb facs="#duesseldorf-stadtarchiv_p006_l022"/>nachstehend beschriebene
+        <lb facs="#duesseldorf-stadtarchiv_p006_l023"/>Gemälde gestohlen.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l024"/>Gemälde, hochrechteckig,
+        <lb facs="#duesseldorf-stadtarchiv_p006_l025"/><unclear cert="0.38">Lindenholz,</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l026"/><unclear cert="0.11">Deutsch,</unclear> 1506. Gez.: A.1056. 9, 29,
+      </ab>
+      <ab type="ocr" n="15.2">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l027"/>Cruzifixus, Der dornen-
+        <lb facs="#duesseldorf-stadtarchiv_p006_l028"/>gekrönte blutüberströmte jetzung
+        <lb facs="#duesseldorf-stadtarchiv_p006_l029"/>Christus ist mit Stricken <unclear cert="0.06">ihn</unclear>
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l030"/>rlin
+        <lb facs="#duesseldorf-stadtarchiv_p006_l031"/>an das Kreuz gebunden, auf
+        <lb facs="#duesseldorf-stadtarchiv_p006_l032"/>dessen Podest er mit ge-
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l033"/>daß
+      </ab>
+      <ab type="ocr" n="17.2">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l034"/>kreuzten Beinen steht. Am <unclear cert="0.15">ıINge-</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l035"/>Boden Totenkopf und
+        <lb facs="#duesseldorf-stadtarchiv_p006_l036"/>Knochen. Grüner Hinter-
+        <lb facs="#duesseldorf-stadtarchiv_p006_l037"/>grund. (Spätere Über- ı Herrn
+        <lb facs="#duesseldorf-stadtarchiv_p006_l038"/><unclear cert="0.00">malung.)\</unclear> n
+      </ab>
+      <ab type="ocr" n="17.3">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l039"/>Der rot-blau-gold be- <unclear cert="0.23">mern</unclear> <unclear cert="0.00">en</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l040"/>malte Rahmen <unclear cert="0.00">a</unclear> dem durchgegangen wäre,
+        <lb facs="#duesseldorf-stadtarchiv_p006_l041"/>gleichen Brett geschnitzt.
+      </ab>
+      <ab type="ocr" n="17.4">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l042"/>Auf der Rückseite be-
+        <lb facs="#duesseldorf-stadtarchiv_p006_l043"/>zeichnet: LGC.
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l044"/>74 das bei dem dummen
+        <lb facs="#duesseldorf-stadtarchiv_p006_l045"/>Maße: Höhe — 42,5 cm, <unclear cert="0.43">I</unclear> <unclear cert="0.00">RAN</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l046"/>[4
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l047"/><unclear cert="0.47">Mehtigkeite.</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l048"/><unclear cert="0.48">Preung.</unclear> <unclear cert="0.00">”fstr.os</unclear>
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l049"/><unclear cert="0.00">1;</unclear> uch in
+        <lb facs="#duesseldorf-stadtarchiv_p006_l050"/><unclear cert="0.00">’der</unclear>
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l051"/>ehen,
+        <lb facs="#duesseldorf-stadtarchiv_p006_l052"/>tu-
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l053"/>astet sind,
+      </ab>
+      <ab type="ocr" n="23.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l054"/>B 28.5 kt. Ich beneide Sie
+        <lb facs="#duesseldorf-stadtarchiv_p006_l055"/>reite 28,5 cm.
+      </ab>
+      <ab type="ocr" n="24.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l056"/>ie Direktion des
+        <lb facs="#duesseldorf-stadtarchiv_p006_l057"/>Zweckdienliche Mitteilungen sind zu richten an die <unclear cert="0.00">Balzanee</unclear> 1% |
+        <lb facs="#duesseldorf-stadtarchiv_p006_l058"/>Kunstgewerbemuseums der Stadt Köln oder an das Museu
+      </ab>
+      <ab type="ocr" n="25.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l059"/>und Gewerbe, Hamburg (Geschäftsstelle des Internationalen Museen-
+        <lb facs="#duesseldorf-stadtarchiv_p006_l060"/>verbandes),
+      </ab>
+      <ab type="ocr" n="26.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l061"/>r von Pauli wieder
+      </ab>
+      <ab type="ocr" n="27.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l062"/>sehr temperamentvoll
+      </ab>
+      <ab type="ocr" n="28.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l063"/>Dr. K. Hüseler,
+      </ab>
+      <ab type="ocr" n="29.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l064"/>ıe Kunst, Kein Mensch
+        <lb facs="#duesseldorf-stadtarchiv_p006_l065"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="30.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l066"/><unclear cert="0.48">an</unclear> von $,, sodass von einer
+      </ab>
+      <ab type="ocr" n="31.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l067"/>keine Rede sein konnte, <unclear cert="0.10">P+</unclear>
+      </ab>
+      <ab type="ocr" n="32.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l068"/><unclear cert="0.24">2</unclear>
+      </ab>
+      <ab type="ocr" n="33.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l069"/>; jtet, <unclear cert="0.46">e!</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l070"/><unclear cert="0.26">en</unclear> gehr <unclear cert="0.44">vorberel</unclear>
+      </ab>
+      <ab type="ocr" n="33.2">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l071"/><unclear cert="0.45">Pr</unclear> <unclear cert="0.14">EEE</unclear> <unclear cert="0.29">BRUT</unclear> <unclear cert="0.34">ee</unclear> Stegreif, aber <unclear cert="0.37">bestimmt</unclear>
+      </ab>
+      <ab type="ocr" n="33.3">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l072"/>hielt, angeblich aus <unclear cert="0.44">a</unclear> <unclear cert="0.27">formrolle</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p006_l073"/>nt ohne Überzet
+      </ab>
+      <ab type="ocr" n="34.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l074"/>ndet einer
+        <lb facs="#duesseldorf-stadtarchiv_p006_l075"/><unclear cert="0.04">j</unclear> gen, di
+        <lb facs="#duesseldorf-stadtarchiv_p006_l076"/>ge Prolegomena zu Sauerlandts Ausführungen,
+      </ab>
+      <ab type="ocr" n="35.1">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l077"/>uch nic
+        <lb facs="#duesseldorf-stadtarchiv_p006_l078"/>: ten und a
+        <lb facs="#duesseldorf-stadtarchiv_p006_l079"/>Sonst ungewohnten Wärme nicht entbehr
+      </ab>
+      <ab type="ocr" n="35.2">
+        <lb facs="#duesseldorf-stadtarchiv_p006_l080"/><unclear cert="0.25">OD</unclear>
+      </ab>
+      <pb n="7" facs="#duesseldorf-stadtarchiv_p007" xml:id="duesseldorf-stadtarchiv_pb007" cert="0.90"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l001"/>HAMBURG 5, den <date when="1929-11-05">5. November 1929.</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l002"/>Museum für Kunst und Gewerbe, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l003"/>zwei Schongauer Blätter gestohlen!
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l004"/>Am 4. November sind bei der Vorbesichtigung der Ver-
+        <lb facs="#duesseldorf-stadtarchiv_p007_l005"/><unclear cert="0.21">seigerung</unclear> „Kupferstiche des 15. bis 18. Jahrhunderts“ bei
+        <lb facs="#duesseldorf-stadtarchiv_p007_l006"/>c. G.Boerner-Leipzig die beiden Schongauer Blätter „Die
+        <lb facs="#duesseldorf-stadtarchiv_p007_l007"/>Madonna auf der Rasenbank“ (B. 30) und „Die Madonna im
+        <lb facs="#duesseldorf-stadtarchiv_p007_l008"/>Hofe“ (B. 32) gestohlen worden. Die Blätter sind in dem
+        <lb facs="#duesseldorf-stadtarchiv_p007_l009"/>Versteigerungskatalog CLXII unter Nr. 681 und 682 verzeichnet.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l010"/>Zweckdienliche Mitteilungen sind zu richten an:
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l011"/>C. G. Boerner, Leipzig, Universitätsstraße 26, 1.
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l012"/>Dr. K. Hüseler,
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l013"/>als Schriftführer des
+        <lb facs="#duesseldorf-stadtarchiv_p007_l014"/>Museenverbandes.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l015"/>Siehe umseitige Abbildung.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l016"/>8, Novenber
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l017"/>dorf,
+        <lb facs="#duesseldorf-stadtarchiv_p007_l018"/>—
+        <lb facs="#duesseldorf-stadtarchiv_p007_l019"/>üfer 5,
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l020"/>aus unseren
+        <lb facs="#duesseldorf-stadtarchiv_p007_l021"/>‚ellend Brus
+        <lb facs="#duesseldorf-stadtarchiv_p007_l022"/><unclear cert="0.19">IIchnung</unclear> nac
+        <lb facs="#duesseldorf-stadtarchiv_p007_l023"/>‚er den die
+        <lb facs="#duesseldorf-stadtarchiv_p007_l024"/>zu übersen
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l025"/>ce unsere 9a
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l026"/><unclear cert="0.45">nem</unclear> <unclear cert="0.39">Gruss</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p007_l027"/>gebener
+      </ab>
+      <pb n="8" facs="#duesseldorf-stadtarchiv_p008" xml:id="duesseldorf-stadtarchiv_pb008"/>
+      <pb n="9" facs="#duesseldorf-stadtarchiv_p009" xml:id="duesseldorf-stadtarchiv_pb009" cert="0.83"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l001"/><unclear cert="0.39">rn</unclear> <unclear cert="0.13">Ma</unclear> _
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l002"/>Internationaler
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l003"/><unclear cert="0.00">YNerwgymr</unclear> <unclear cert="0.40">v</unclear>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l004"/>HAMBURG 5, den <date when="1930-01-09">9. Januar 1930.</date>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l005"/>Museum für Kunst und Gewerbe, Steinthorplatz
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l006"/>Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l007"/>Diebstahlanzeige.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l008"/><unclear cert="0.23">wo.ı</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l009"/><unclear cert="0.39">unm‘</unclear> . <unclear cert="0.00">S</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p009_l010"/><unclear cert="0.10">Amöglich,da</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l011"/>Närs
+      </ab>
+      <ab type="ocr" n="14.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l012"/><unclear cert="0.23">Ben</unclear>
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l013"/><unclear cert="0.43">UG/</unclear>
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l014"/>Von dem Ratsstuhl der Pfarrkirche zu
+        <lb facs="#duesseldorf-stadtarchiv_p009_l015"/>Güstrow in Mecklenburg sind vier aus
+        <lb facs="#duesseldorf-stadtarchiv_p009_l016"/>Apfelbaumholz geschnitzte Figuren ge-
+        <lb facs="#duesseldorf-stadtarchiv_p009_l017"/>stohlen worden, und zwar zwei in der
+        <lb facs="#duesseldorf-stadtarchiv_p009_l018"/>Zeit zwischen dem 21. und 23. Dezem-
+        <lb facs="#duesseldorf-stadtarchiv_p009_l019"/>ber 1929 und zwei andere wahrscheinlich
+        <lb facs="#duesseldorf-stadtarchiv_p009_l020"/>schon früher. Die Figuren dieses 1599
+        <lb facs="#duesseldorf-stadtarchiv_p009_l021"/>gefertigten Ratsstuhles stellen
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l022"/>weibliche Personifikationen
+        <lb facs="#duesseldorf-stadtarchiv_p009_l023"/>der Tugenden und Künste
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l024"/>dar und sind 50 cm hoch. Das ganze
+        <lb facs="#duesseldorf-stadtarchiv_p009_l025"/>Gestühl ist abgebildet bei Schlie: „Die
+        <lb facs="#duesseldorf-stadtarchiv_p009_l026"/>Kunst- und Geschichtsdenkmäler Meck-
+        <lb facs="#duesseldorf-stadtarchiv_p009_l027"/>lenburgs“, Band IV, S.237. Nebenstehend
+        <lb facs="#duesseldorf-stadtarchiv_p009_l028"/>die Abbildung einer der gestohlenen Fi-
+        <lb facs="#duesseldorf-stadtarchiv_p009_l029"/>guren; die Attribute der übrigen drei sind
+        <lb facs="#duesseldorf-stadtarchiv_p009_l030"/>nicht bekannt.
+      </ab>
+      <ab type="ocr" n="18.2">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l031"/>Zweckdienliche Mitteilungen über die
+        <lb facs="#duesseldorf-stadtarchiv_p009_l032"/>gestohlenen Figuren sind zu richten:
+        <lb facs="#duesseldorf-stadtarchiv_p009_l033"/>an die Geschäftsstelle des Internationalen
+        <lb facs="#duesseldorf-stadtarchiv_p009_l034"/>Museenverbandes in <unclear cert="0.00">Hamburg,</unclear> Museum
+      </ab>
+      <ab type="ocr" n="19.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l035"/>für Kunst und Gewerbe, oder direkt
+      </ab>
+      <ab type="ocr" n="20.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l036"/>an das Mecklenburg-Schwerinsche Mini-
+        <lb facs="#duesseldorf-stadtarchiv_p009_l037"/>sterium für Kunst zu Händen von Herrn
+        <lb facs="#duesseldorf-stadtarchiv_p009_l038"/>Dr. Schult.
+      </ab>
+      <ab type="ocr" n="21.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l039"/>Dr. K. Hüseler,
+      </ab>
+      <ab type="ocr" n="22.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l040"/>als Schriftführer des Museenverbandes.
+      </ab>
+      <ab type="ocr" n="23.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l041"/><unclear cert="0.00">nuUnmtLCGe</unclear> <unclear cert="0.00">yeuecT!</unclear> <unclear cert="0.00">penrtbil</unclear>
+      </ab>
+      <ab type="ocr" n="24.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l042"/>schwere <unclear cert="0.15">Wetterwolken</unclear> üpe
+      </ab>
+      <ab type="ocr" n="25.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l043"/>nach <unclear cert="0.21">Ihrer</unclear> Meinung jetz! <unclear cert="0.27">Basar</unclear> <unclear cert="0.36">205°</unclear>
+      </ab>
+      <ab type="ocr" n="28.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l044"/>ALMUSEUMS
+        <lb facs="#duesseldorf-stadtarchiv_p009_l045"/>19.Janu ar <unclear cert="0.17">ae</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p009_l046"/>chau
+      </ab>
+      <ab type="ocr" n="29.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l047"/><unclear cert="0.24">Bi</unclear> <unclear cert="0.42">Tr.</unclear>
+      </ab>
+      <ab type="ocr" n="30.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l048"/>Jahr zuvor!
+      </ab>
+      <ab type="ocr" n="30.2">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l049"/>ich auf <unclear cert="0.00">Korresı</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p009_l050"/>ich Sie damit b
+        <lb facs="#duesseldorf-stadtarchiv_p009_l051"/>ereit erklärt,u
+        <lb facs="#duesseldorf-stadtarchiv_p009_l052"/>ir einen neuen
+        <lb facs="#duesseldorf-stadtarchiv_p009_l053"/>da uns seinerzt
+        <lb facs="#duesseldorf-stadtarchiv_p009_l054"/>ß <unclear cert="0.48">wurde</unclear> auf Ve
+      </ab>
+      <ab type="ocr" n="31.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l055"/>n
+      </ab>
+      <ab type="ocr" n="32.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l056"/>‚Alten
+      </ab>
+      <ab type="ocr" n="33.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l057"/><unclear cert="0.00">0)</unclear>
+      </ab>
+      <ab type="ocr" n="34.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l058"/>isters
+      </ab>
+      <ab type="ocr" n="35.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l059"/><unclear cert="0.33">(un</unclear> <unclear cert="0.16">2</unclear>
+      </ab>
+      <ab type="ocr" n="36.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l060"/>ergsstellt <unclear cert="0.04">unc</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p009_l061"/>r ist Heinriel
+        <lb facs="#duesseldorf-stadtarchiv_p009_l062"/>den und Sie h
+      </ab>
+      <ab type="ocr" n="37.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l063"/>och vorhanden
+      </ab>
+      <ab type="ocr" n="38.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l064"/><unclear cert="0.31">2</unclear> den Hause <unclear cert="0.00">IrupP</unclear>
+      </ab>
+      <ab type="ocr" n="39.1">
+        <lb facs="#duesseldorf-stadtarchiv_p009_l065"/>man <unclear cert="0.17">Als»</unclear>
+      </ab>
+      <pb n="10" facs="#duesseldorf-stadtarchiv_p010" xml:id="duesseldorf-stadtarchiv_pb010" cert="0.87"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l001"/>HAMBUR
+        <lb facs="#duesseldorf-stadtarchiv_p010_l002"/>BURG 5, den <date when="1930-01-29">29. Januar 1930,</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l003"/>Museum fü
+        <lb facs="#duesseldorf-stadtarchiv_p010_l004"/>ür Kunst und Gewerbe, <unclear cert="0.36">Steinthorp!</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p010_l005"/>platz.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l006"/>Internationaler Museenverband
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l007"/>Diebstahl.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l008"/>Im Museum in Bern sind am Sonnabend, dem 18. Januar
+        <lb facs="#duesseldorf-stadtarchiv_p010_l009"/>5
+        <lb facs="#duesseldorf-stadtarchiv_p010_l010"/>| <unclear cert="0.43">Sonntag,</unclear> dem <date when="1930-01-19">19. Januar 1930,</date> die folgenden beiden Bilder
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l011"/><unclear cert="0.24">5</unclear> 5
+        <lb facs="#duesseldorf-stadtarchiv_p010_l012"/><unclear cert="0.12">„ohlen</unclear> worden 3
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l013"/>Schule Hans Holbein: „Erasmus von Rotterdam“, im
+        <lb facs="#duesseldorf-stadtarchiv_p010_l014"/>pelzverbrämten Gewand und Kappe, Gesichtszüge braun
+        <lb facs="#duesseldorf-stadtarchiv_p010_l015"/>patiniert, Hände etwas heller; zurückgehend auf die
+        <lb facs="#duesseldorf-stadtarchiv_p010_l016"/>Fassung von Parma. Auf Holz gemalt, ohne Rahmen,
+        <lb facs="#duesseldorf-stadtarchiv_p010_l017"/><unclear cert="0.00">26,6:</unclear> <unclear cert="0.00">19,5</unclear> cm.
+      </ab>
+      <ab type="ocr" n="7.2">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l018"/><unclear cert="0.43">9.</unclear> Kleines Ölgemälde auf Holz, die sog. „Trülle“ dar-
+        <lb facs="#duesseldorf-stadtarchiv_p010_l019"/>stellend, d. h. ein Drehgestell, auf dem Verbrecher zur
+        <lb facs="#duesseldorf-stadtarchiv_p010_l020"/>Schau gestellt werden. Größe ohne Rahmen 18:24 cm,
+        <lb facs="#duesseldorf-stadtarchiv_p010_l021"/>mit Rahmen 22,5 : 28,5 cm.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l022"/>Für die Wiederbeschaffung der beiden Bilder ist eine
+        <lb facs="#duesseldorf-stadtarchiv_p010_l023"/>Belohnung von 3000 (Schweizer Franken) ausgesetzt.
+      </ab>
+      <ab type="ocr" n="8.2">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l024"/>Zweckdienliche Mitteilungen erbeten an die Städtische
+        <lb facs="#duesseldorf-stadtarchiv_p010_l025"/><unclear cert="0.02">Alizeidirektion</unclear> Bern, Abteilung 2, oder an die Geschäftsstelle
+        <lb facs="#duesseldorf-stadtarchiv_p010_l026"/>is Museenverbandes, Hamburg 5, Steinthorplatz, Museum für
+        <lb facs="#duesseldorf-stadtarchiv_p010_l027"/><unclear cert="0.29">Sunst</unclear> und Gewerbe.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l028"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p010_l029"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l030"/><unclear cert="0.24">SCHIcHyp</unclear>
+      </ab>
+      <ab type="ocr" n="12.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l031"/><date when="1930-02-01">1.2.1930</date>
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p010_l032"/>mitschicken, hal
+        <lb facs="#duesseldorf-stadtarchiv_p010_l033"/>&amp; Ihnen sanz bes
+        <lb facs="#duesseldorf-stadtarchiv_p010_l034"/>n Ihrer Stadt un
+        <lb facs="#duesseldorf-stadtarchiv_p010_l035"/>undliches Yort
+        <lb facs="#duesseldorf-stadtarchiv_p010_l036"/>das unsrige dar!
+        <lb facs="#duesseldorf-stadtarchiv_p010_l037"/><unclear cert="0.15">(sgabe</unclear> der <unclear cert="0.30">\Nuseu</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p010_l038"/><unclear cert="0.43">sonders</unclear> eingetr
+        <lb facs="#duesseldorf-stadtarchiv_p010_l039"/>!all sein kann,
+        <lb facs="#duesseldorf-stadtarchiv_p010_l040"/>jrief, dann dürf
+        <lb facs="#duesseldorf-stadtarchiv_p010_l041"/><unclear cert="0.00">1je</unclear> wir Ihrer
+        <lb facs="#duesseldorf-stadtarchiv_p010_l042"/><unclear cert="0.39">aingreifen.</unclear> Für
+        <lb facs="#duesseldorf-stadtarchiv_p010_l043"/>ädten sich bete
+        <lb facs="#duesseldorf-stadtarchiv_p010_l044"/>bei meinen sc}
+        <lb facs="#duesseldorf-stadtarchiv_p010_l045"/>aben, und für |
+      </ab>
+      <pb n="11" facs="#duesseldorf-stadtarchiv_p011" xml:id="duesseldorf-stadtarchiv_pb011" cert="0.89"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l001"/>HAMBURG 5, den <date when="1930-01-31">31. Januar 1930</date>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l002"/><unclear cert="0.41">Museu</unclear> ü
+        <lb facs="#duesseldorf-stadtarchiv_p011_l003"/>ım für Kunst und Gewerbe, Steinthorplatz
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l004"/><unclear cert="0.18">Internationaler</unclear> Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l005"/>Diebstahl.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l006"/>aatlichen Mu ü ;
+        <lb facs="#duesseldorf-stadtarchiv_p011_l007"/><unclear cert="0.27">none</unclear> seum für Völkerkunde in Berlin wurde am
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l008"/>hindu-javanische
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l009"/>Steinskulptur
+        <lb facs="#duesseldorf-stadtarchiv_p011_l010"/>gestohlen.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l011"/>Die Figur (siehe Abbil-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l012"/>dung) ist ca. 40 cm hoch
+        <lb facs="#duesseldorf-stadtarchiv_p011_l013"/>und stellt die Göttin Par-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l014"/>vati dar. Die Göttin ist
+        <lb facs="#duesseldorf-stadtarchiv_p011_l015"/>vierarmig: zwei Armesind
+        <lb facs="#duesseldorf-stadtarchiv_p011_l016"/>unter der Brust überein-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l017"/>andergelegt und halten
+        <lb facs="#duesseldorf-stadtarchiv_p011_l018"/>vielleichteinen Lotus. Die
+        <lb facs="#duesseldorf-stadtarchiv_p011_l019"/>beiden anderen Arme sind
+        <lb facs="#duesseldorf-stadtarchiv_p011_l020"/>in Schulterhöhe erhoben
+        <lb facs="#duesseldorf-stadtarchiv_p011_l021"/>und halten rechts oben
+        <lb facs="#duesseldorf-stadtarchiv_p011_l022"/>einen Rosenkranz, links
+        <lb facs="#duesseldorf-stadtarchiv_p011_l023"/>oben einen Wedel in der
+        <lb facs="#duesseldorf-stadtarchiv_p011_l024"/>Hand. Kopf und Ober-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l025"/>körper der Göttin sind mit
+        <lb facs="#duesseldorf-stadtarchiv_p011_l026"/>Krone, Ohrgehängen, die
+        <lb facs="#duesseldorf-stadtarchiv_p011_l027"/>bis auf die Brüste herab-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l028"/>hängen, Halsschmuck, je
+        <lb facs="#duesseldorf-stadtarchiv_p011_l029"/>einem Oberarm- und
+        <lb facs="#duesseldorf-stadtarchiv_p011_l030"/>zwei Unterarmringen ge-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l031"/>schmückt. Der Uhnter-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l032"/>körper ist mit einem
+        <lb facs="#duesseldorf-stadtarchiv_p011_l033"/>schmuckbehängten Ge-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l034"/>wandeangetan. Die Göttin
+        <lb facs="#duesseldorf-stadtarchiv_p011_l035"/>steht in steifer Haltung
+        <lb facs="#duesseldorf-stadtarchiv_p011_l036"/>hochreliefartig vor einer
+        <lb facs="#duesseldorf-stadtarchiv_p011_l037"/>Rückenplatte, von der
+        <lb facs="#duesseldorf-stadtarchiv_p011_l038"/>oben die Spitze abge-
+        <lb facs="#duesseldorf-stadtarchiv_p011_l039"/>brochen ist. Die Rücken-
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l040"/>platte ist von oben bis
+      </ab>
+      <ab type="ocr" n="9.3">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l041"/><unclear cert="0.30">ni</unclear> | unten auf beiden seiten
+      </ab>
+      <ab type="ocr" n="9.4">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l042"/><unclear cert="0.25">4</unclear> einem Strahlenkranzornament verziert. Das Material der Skulptur
+        <lb facs="#duesseldorf-stadtarchiv_p011_l043"/><unclear cert="0.47">Wa-Trachyt.</unclear> Alter: etwa 14. Jahrhundert.
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l044"/>. <unclear cert="0.29">u</unclear> Fiir völk
+        <lb facs="#duesseldorf-stadtarchiv_p011_l045"/>Zweckdienliche Mitteilungen erbeten an das Museum se
+        <lb facs="#duesseldorf-stadtarchiv_p011_l046"/><unclear cert="0.19">Ser</unclear> Berlin SW 11, Königgrätzerstraße 120, oder an die <unclear cert="0.44">Geschalts</unclear>
+      </ab>
+      <ab type="ocr" n="10.2">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l047"/>useenverbandes, Hamburg 5, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="13.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l048"/>Dr.K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p011_l049"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="15.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l050"/>AHN,
+        <lb facs="#duesseldorf-stadtarchiv_p011_l051"/>E
+      </ab>
+      <ab type="ocr" n="16.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l052"/>FGESCHICHTE
+      </ab>
+      <ab type="ocr" n="17.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l053"/><date when="1930-02-01">1.2.1930</date>
+      </ab>
+      <ab type="ocr" n="18.1">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l054"/>\e mitschicker
+        <lb facs="#duesseldorf-stadtarchiv_p011_l055"/>‚re Ihnen gan:
+        <lb facs="#duesseldorf-stadtarchiv_p011_l056"/>ten Ihrer Sta:
+        <lb facs="#duesseldorf-stadtarchiv_p011_l057"/><unclear cert="0.16">‚eundliches</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p011_l058"/>ı das unsrige
+        <lb facs="#duesseldorf-stadtarchiv_p011_l059"/><unclear cert="0.24">wusgabe</unclear> der \
+        <lb facs="#duesseldorf-stadtarchiv_p011_l060"/>yesonders eir
+        <lb facs="#duesseldorf-stadtarchiv_p011_l061"/>Fall sein <unclear cert="0.40">k:</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p011_l062"/>Brief, dann
+        <lb facs="#duesseldorf-stadtarchiv_p011_l063"/>die wir Ihr
+        <lb facs="#duesseldorf-stadtarchiv_p011_l064"/>eingreifen.
+      </ab>
+      <ab type="ocr" n="18.2">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l065"/><unclear cert="0.35">‚äaten</unclear> sich
+      </ab>
+      <ab type="ocr" n="18.3">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l066"/>» bei meiner
+      </ab>
+      <ab type="ocr" n="18.4">
+        <lb facs="#duesseldorf-stadtarchiv_p011_l067"/>\aben, und :
+      </ab>
+      <pb n="12" facs="#duesseldorf-stadtarchiv_p012" xml:id="duesseldorf-stadtarchiv_pb012" cert="0.77"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l001"/>HAMBURG 5, den <date when="1930-02-20">20. Februar 1930.</date>
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l002"/>Museum für Kunst und Gewerbe, Steinthorplatz.
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l003"/>Internationaler Verband von Museumsbeamten.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l004"/>Diebstahl.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l005"/>Im Wallraf- Richartz- Museum in Köln wurde am 19. Februar
+        <lb facs="#duesseldorf-stadtarchiv_p012_l006"/>yischen 12 und <unclear cert="0.40">12'/</unclear> Uhr das hier abgebildete Gemälde von
+        <lb facs="#duesseldorf-stadtarchiv_p012_l007"/>Hendrick Avercamp gestohlen. d
+        <lb facs="#duesseldorf-stadtarchiv_p012_l008"/>uf Holz gemalt, auf der Rückseite drei aufgeleimte Klötzchen mit
+        <lb facs="#duesseldorf-stadtarchiv_p012_l009"/><unclear cert="0.10">Merallfarbe</unclear> gestrichen, darüber braune Mattierungsfarbe; das Bild ist
+        <lb facs="#duesseldorf-stadtarchiv_p012_l010"/>aus dem Rahmen gelöst. <unclear cert="0.09">a</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p012_l011"/>Zweckdienliche Mitteilungen erbeten an die Direktion des
+        <lb facs="#duesseldorf-stadtarchiv_p012_l012"/>Wallraf-Richartz-Museums oder an die Geschäftsstelle des Museen-
+        <lb facs="#duesseldorf-stadtarchiv_p012_l013"/>verbandes: <unclear cert="0.00">Hamburg,</unclear> Steinthorplatz, Museum für Kunst und Gewerbe.
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l014"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p012_l015"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l016"/>Das 25:34 cm große Bild ist in Öl
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l017"/><unclear cert="0.15">A</unclear> <unclear cert="0.00">Harlı</unclear> <unclear cert="0.29">2009</unclear> <unclear cert="0.29">Un</unclear> mis dan <unclear cert="0.00">Mh</unclear> <unclear cert="0.38">Haan</unclear> <unclear cert="0.18">NT</unclear> <unclear cert="0.00">L.</unclear>
+      </ab>
+      <ab type="ocr" n="10.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l018"/><unclear cert="0.00">Bubunslle,</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p012_l019"/>ı <unclear cert="0.25">Lan</unclear>
+      </ab>
+      <ab type="ocr" n="11.1">
+        <lb facs="#duesseldorf-stadtarchiv_p012_l020"/><unclear cert="0.00">ar,</unclear> <unclear cert="0.00">den</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p012_l021"/><unclear cert="0.00">7E</unclear> <unclear cert="0.40">Mailen</unclear> 4
+        <lb facs="#duesseldorf-stadtarchiv_p012_l022"/><unclear cert="0.01">PerpM</unclear> <unclear cert="0.31">Gabe</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p012_l023"/><unclear cert="0.29">alas</unclear> <unclear cert="0.19">are</unclear>
+      </ab>
+      <pb n="13" facs="#duesseldorf-stadtarchiv_p013" xml:id="duesseldorf-stadtarchiv_pb013" cert="0.87"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l001"/>HAMBURG 5, den ag <unclear cert="0.27">17.</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l002"/>Museum für Kunst und Gewerbe <unclear cert="0.00">N</unclear> al 3
+        <lb facs="#duesseldorf-stadtarchiv_p013_l003"/>INthor
+        <lb facs="#duesseldorf-stadtarchiv_p013_l004"/><unclear cert="0.34">y</unclear>
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l005"/>‚ationaler <unclear cert="0.18">Verband</unclear> <unclear cert="0.18">von</unclear> <unclear cert="0.12">Museumsbeamge,</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p013_l006"/>Inter!
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l007"/>Diehstahl einer Holzfigur <unclear cert="0.04">aus</unclear> der Kirche
+        <lb facs="#duesseldorf-stadtarchiv_p013_l008"/>in Stift Quernheim, Kreis <unclear cert="0.00">Herfora,</unclear>
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l009"/>In der Nacht vom 7. zum 8. Mai wurde durch Einbruch
+        <lb facs="#duesseldorf-stadtarchiv_p013_l010"/>aus der Kirche ein kleiner Kronleuchter und eine holzgeschnitzte
+        <lb facs="#duesseldorf-stadtarchiv_p013_l011"/>Figur einer Pieta vom Meister von Osnabrück, 54 cm hoch,
+        <lb facs="#duesseldorf-stadtarchiv_p013_l012"/>gestohlen. Über eine farbige Fassung ist nichts bekannt. Ver.
+      </ab>
+      <ab type="ocr" n="6.2">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l013"/>gleiche die umstehende Abbildung.
+        <lb facs="#duesseldorf-stadtarchiv_p013_l014"/>Zweckdienliche Nachrichten an den Herrn Pfarrer Vethake
+        <lb facs="#duesseldorf-stadtarchiv_p013_l015"/>derevangelisch-lutherischen Kirchengemeinde in StiftQuernheim,
+        <lb facs="#duesseldorf-stadtarchiv_p013_l016"/>| Fernruf Bünde 310, oder an den Herrn Provinzialkonseryator
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l017"/>Landesbaurat Körner in Münster, Landeshaus, erbeten.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p013_l018"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p013_l019"/>Schriftführer.
+      </ab>
+      <pb n="14" facs="#duesseldorf-stadtarchiv_p014" xml:id="duesseldorf-stadtarchiv_pb014" cert="0.55"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p014_l001"/><unclear cert="0.44">ET</unclear> <unclear cert="0.22">gen</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p014_l002"/>KOLN 7
+      </ab>
+      <pb n="15" facs="#duesseldorf-stadtarchiv_p015" xml:id="duesseldorf-stadtarchiv_pb015" cert="0.92"/>
+      <ab type="ocr" n="1.1">
+        <lb facs="#duesseldorf-stadtarchiv_p015_l001"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p015_l002"/><unclear cert="0.18">ERTL</unclear> <unclear cert="0.14">dern</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p015_l003"/>DIEBSTAHL.
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p015_l004"/>Das hier abgebildete Gemälde von Wynants (Größe
+        <lb facs="#duesseldorf-stadtarchiv_p015_l005"/>0,27:0,32 cm) ist im Karlstads Museum in Schweden durch
+        <lb facs="#duesseldorf-stadtarchiv_p015_l006"/>Herausschneiden aus dem Rahmen gestohlen worden.
+      </ab>
+      <ab type="ocr" n="4.2">
+        <lb facs="#duesseldorf-stadtarchiv_p015_l007"/>Mitteilungen erbeten an die Geschäftsstelle des Ver-
+        <lb facs="#duesseldorf-stadtarchiv_p015_l008"/>bandes (Hamburg 5, Museum für Kunst und Gewerbe)
+        <lb facs="#duesseldorf-stadtarchiv_p015_l009"/>oder direkt an Oberintendant Dr. A. Gauffin, Stockholm,
+        <lb facs="#duesseldorf-stadtarchiv_p015_l010"/>Nationalmuseum.
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p015_l011"/>Dr. K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p015_l012"/>Schriftführer.
+      </ab>
+      <pb n="16" facs="#duesseldorf-stadtarchiv_p016" xml:id="duesseldorf-stadtarchiv_pb016" cert="0.84"/>
+      <ab type="ocr" n="2.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l001"/>er
+        <lb facs="#duesseldorf-stadtarchiv_p016_l002"/><unclear cert="0.46">NE</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p016_l003"/><unclear cert="0.45">ID</unclear>
+      </ab>
+      <ab type="ocr" n="3.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l004"/>Internationaler Verband von Museumsbeamten
+      </ab>
+      <ab type="ocr" n="4.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l005"/>Hamburg, <date when="1930-06-24">24. Juni 1930.</date>
+      </ab>
+      <ab type="ocr" n="5.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l006"/>WARNUNG!
+      </ab>
+      <ab type="ocr" n="6.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l007"/>Aus Anlaß von Diebstählen, die in der Asiatischen
+        <lb facs="#duesseldorf-stadtarchiv_p016_l008"/>Abteilung des Museums für Völkerkunde in Berlin
+        <lb facs="#duesseldorf-stadtarchiv_p016_l009"/>und in anderen Berliner Anstalten vorgekommen sind,
+        <lb facs="#duesseldorf-stadtarchiv_p016_l010"/>wird dringend gewarnt vor dem <unclear cert="0.47">Ankauf</unclear> <unclear cert="0.48">persisch=</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p016_l011"/>indischer Miniaturen, deren Herkunft nicht zweifellos
+        <lb facs="#duesseldorf-stadtarchiv_p016_l012"/>einwandfrei ist.
+      </ab>
+      <ab type="ocr" n="6.2">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l013"/>Es wird gebeten, bei verdächtigen Angeboten
+        <lb facs="#duesseldorf-stadtarchiv_p016_l014"/>sofort Nachricht zu geben an Herrn Direktor Prof.
+        <lb facs="#duesseldorf-stadtarchiv_p016_l015"/>Dr. Kümmel, Berlin SW 11, Staatliches Museum für
+      </ab>
+      <ab type="ocr" n="7.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l016"/>Völkerkunde, Stresemannstraße 110.
+      </ab>
+      <ab type="ocr" n="8.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l017"/>K. Hüseler,
+        <lb facs="#duesseldorf-stadtarchiv_p016_l018"/>Schriftführer.
+      </ab>
+      <ab type="ocr" n="9.1">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l019"/>ich,dass <unclear cert="0.34">Sie</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p016_l020"/><unclear cert="0.42">rnen.Ihre</unclear> eig
+        <lb facs="#duesseldorf-stadtarchiv_p016_l021"/><unclear cert="0.27">a</unclear> <unclear cert="0.00">Babirlich,e</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p016_l022"/>berichte hab
+        <lb facs="#duesseldorf-stadtarchiv_p016_l023"/>en zweib: indi;
+      </ab>
+      <ab type="ocr" n="9.2">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l024"/>ür die <unclear cert="0.37">Eina2</unclear>
+      </ab>
+      <ab type="ocr" n="9.3">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l025"/>imner <unclear cert="0.14">wiede?</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p016_l026"/><unclear cert="0.44">me</unclear> wie <unclear cert="0.17">arte‘</unclear>
+        <lb facs="#duesseldorf-stadtarchiv_p016_l027"/>nzstätte der
+        <lb facs="#duesseldorf-stadtarchiv_p016_l028"/><unclear cert="0.46">nzuseben</unclear> ist
+        <lb facs="#duesseldorf-stadtarchiv_p016_l029"/><unclear cert="0.16">5</unclear> 7
+      </ab>
+      <ab type="ocr" n="9.4">
+        <lb facs="#duesseldorf-stadtarchiv_p016_l030"/>Ihr
+      </ab>
+    </div>
+    </body>
+  </text>
+</TEI>
