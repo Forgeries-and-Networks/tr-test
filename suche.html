@@ -1,49 +1,7 @@
 ---
-layout: default
+layout: suche
+lang: de
 title: Suche
 permalink: /suche/
+alt_url: /en/search/
 ---
-<section class="suchkopf">
-  <h1>Suche im Volltext</h1>
-  <form id="suchformular" class="suchformular" role="search">
-    <div class="suchfeld">
-      <label class="nur-sr" for="q">Suchbegriffe</label>
-      <input id="q" name="q" type="search" autocomplete="off" placeholder="Gegenstand, Künstler, Museum, Ort …">
-      <button class="knopf voll" type="submit">Suchen</button>
-    </div>
-    <div class="filter">
-      <label>Bestand
-        <select id="bestand" name="bestand">
-          <option value="">Alle Bestände</option>
-          {% for d in site.dokumente %}<option value="{{ d.slug }}">{{ d.title }}</option>
-          {% endfor %}
-        </select>
-      </label>
-      <label>Jahr von <input id="von" name="von" type="number" min="1870" max="1960" placeholder="{{ site.data.korpus.von }}" inputmode="numeric"></label>
-      <label>bis <input id="bis" name="bis" type="number" min="1870" max="1960" placeholder="{{ site.data.korpus.bis }}" inputmode="numeric"></label>
-      <label class="schalter"><input type="checkbox" id="unscharf" name="unscharf" checked> Umlaute und ß vereinfachen</label>
-    </div>
-    <details class="suchhilfe">
-      <summary>So funktioniert die Suche</summary>
-      <ul>
-        <li>Mehrere Wörter: Es werden Seiten gefunden, auf denen alle vorkommen.</li>
-        <li>„In Anführungszeichen“ sucht eine genaue Wortfolge.</li>
-        <li>Ein Stern ersetzt beliebig viele Zeichen: <code>Porzellan*</code> findet auch Porzellangruppe.
-          Ein Fragezeichen ersetzt genau ein Zeichen: <code>Diebstahl?anzeige</code>.</li>
-        <li>Groß- und Kleinschreibung spielt keine Rolle. Silbentrennungen am Zeilenende werden beim Suchen zusammengezogen.</li>
-        <li>Die Texte stammen aus der Texterkennung und enthalten Lesefehler. Wer nichts findet, sollte Varianten
-          oder Wortteile mit Stern versuchen.</li>
-        <li>Die Jahresangabe filtert nach dem ersten erkannten Datum einer Seite; Seiten ohne Datum fallen dann heraus.</li>
-      </ul>
-    </details>
-  </form>
-</section>
-
-<section class="ergebnisse" aria-live="polite">
-  <p class="status" id="status">Lade die Texte aller Bestände …</p>
-  <div id="treffer"></div>
-</section>
-<noscript><p class="hinweis">Die Suche braucht JavaScript. Die Volltexte liegen als TEI-XML vor, siehe
-  <a href="{{ '/methode/' | relative_url }}">Methode und Daten</a>.</p></noscript>
-<script>window.BESTAENDE = [{% for d in site.dokumente %}{"slug": "{{ d.slug }}", "titel": "{{ d.title }}", "ort": "{{ d.ort }}", "archiv": "{{ d.archiv }}", "xml": "{{ d.xml | relative_url }}", "url": "{{ d.url | relative_url }}"},{% endfor %}];</script>
-<script defer src="{{ '/assets/js/suche.js' | relative_url }}"></script>

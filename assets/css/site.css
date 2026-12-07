@@ -318,3 +318,7 @@ mark { background: var(--gelb); color: inherit; padding: 0 .06em; border-radius:
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+/* Sprachumschalter */
+.navi .sprache { margin-left: .2rem; padding-left: 1.2rem; border-left: 1px solid var(--linie); border-bottom-color: transparent; }
+@media (max-width: 720px) { .navi .sprache { margin-left: 0; } }

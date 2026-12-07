@@ -13,10 +13,14 @@ lang: de
 # Bei false blendet die Site die Bilder aus – die Dateien im Ordner faksimile/ dann auch löschen.
 show_facsimile: true
 
+# Bestandsseiten: deutsch unter /bestand/…, englisch unter /en/collection/…
 collections:
   dokumente:
     output: true
     permalink: /bestand/:name/
+  dokumente_en:
+    output: true
+    permalink: /en/collection/:name/
 
 defaults:
   - scope:
@@ -24,6 +28,13 @@ defaults:
       type: dokumente
     values:
       layout: dokument
+      lang: de
+  - scope:
+      path: ""
+      type: dokumente_en
+    values:
+      layout: dokument
+      lang: en
 
 exclude:
   - README.md
