@@ -1,0 +1,64 @@
+---
+layout: default
+---
+{% assign t = site.data.i18n[page.lang] %}
+{% assign docs = site[t.sammlung] %}
+<section class="suchkopf">
+  <h1>{{ t.suche_titel }}</h1>
+  <form id="suchformular" class="suchformular" role="search">
+    <div class="suchfeld">
+      <label class="nur-sr" for="q">{{ t.suchbegriffe }}</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="{{ t.platzhalter }}">
+      <button class="knopf voll" type="submit">{{ t.suchen }}</button>
+    </div>
+    <div class="filter">
+      <label>{{ t.bestand }}
+        <select id="bestand" name="bestand">
+          <option value="">{{ t.alle_bestaende }}</option>
+          {% for d in docs %}<option value="{{ d.slug }}">{{ d.title }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>{{ t.jahr_von }} <input id="von" name="von" type="number" min="1870" max="1960" placeholder="{{ site.data.korpus.von }}" inputmode="numeric"></label>
+      <label>{{ t.jahr_bis }} <input id="bis" name="bis" type="number" min="1870" max="1960" placeholder="{{ site.data.korpus.bis }}" inputmode="numeric"></label>
+      <label class="schalter"><input type="checkbox" id="unscharf" name="unscharf" checked> {{ t.unscharf }}</label>
+    </div>
+    <details class="suchhilfe">
+      <summary>{{ t.suchhilfe }}</summary>
+      {% if page.lang == "en" %}
+      <ul>
+        <li>The documents are in German. Search with German words: <code>Gemälde</code> (painting),
+          <code>gestohlen</code> (stolen), <code>Silber</code>, <code>Uhr</code> (clock, watch).</li>
+        <li>Several words: finds pages on which all of them occur.</li>
+        <li>“In quotation marks” searches for an exact phrase.</li>
+        <li>An asterisk stands for any number of characters: <code>Porzellan*</code> also finds Porzellangruppe.
+          A question mark stands for exactly one character: <code>Diebstahl?anzeige</code>.</li>
+        <li>Upper and lower case do not matter. Words hyphenated at the end of a line are joined for searching.</li>
+        <li>The texts come from text recognition and contain reading errors. If you find nothing, try spelling
+          variants or part of a word with an asterisk.</li>
+        <li>The year filter uses the first date recognised on a page; pages without a date are then left out.</li>
+      </ul>
+      {% else %}
+      <ul>
+        <li>Mehrere Wörter: Es werden Seiten gefunden, auf denen alle vorkommen.</li>
+        <li>„In Anführungszeichen“ sucht eine genaue Wortfolge.</li>
+        <li>Ein Stern ersetzt beliebig viele Zeichen: <code>Porzellan*</code> findet auch Porzellangruppe.
+          Ein Fragezeichen ersetzt genau ein Zeichen: <code>Diebstahl?anzeige</code>.</li>
+        <li>Groß- und Kleinschreibung spielt keine Rolle. Silbentrennungen am Zeilenende werden beim Suchen zusammengezogen.</li>
+        <li>Die Texte stammen aus der Texterkennung und enthalten Lesefehler. Wer nichts findet, sollte Varianten
+          oder Wortteile mit Stern versuchen.</li>
+        <li>Die Jahresangabe filtert nach dem ersten erkannten Datum einer Seite; Seiten ohne Datum fallen dann heraus.</li>
+      </ul>
+      {% endif %}
+    </details>
+  </form>
+</section>
+
+<section class="ergebnisse" aria-live="polite">
+  <p class="status" id="status">{{ t.lade_alle }}</p>
+  <div id="treffer"></div>
+</section>
+<noscript><p class="hinweis">{{ t.noscript_suche }}
+  <a href="{{ t.url_methode | relative_url }}">{{ t.nav_methode }}</a>.</p></noscript>
+<script>window.BESTAENDE = [{% for d in docs %}{"slug": "{{ d.slug }}", "titel": "{{ d.title }}", "xml": "{{ d.xml | relative_url }}", "url": "{{ d.url | relative_url }}"},{% endfor %}];</script>
+<script defer src="{{ '/assets/js/suche.js' | relative_url }}"></script>

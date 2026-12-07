@@ -126,9 +126,9 @@
     var h = inhalt;
     if (teil.unsicher) {
       var k = teil.cert !== null && teil.cert !== undefined ? Math.round(teil.cert * 100) : null;
-      h = '<span class="unsicher"' + (k !== null ? ' title="OCR-Konfidenz ' + k + ' %"' : "") + ">" + h + "</span>";
+      h = '<span class="unsicher"' + (k !== null ? ' title="' + TEI.html(TEI.t("konf", k)) + '"' : "") + ">" + h + "</span>";
     }
-    if (teil.when) h = '<time datetime="' + TEI.html(teil.when) + '" title="Erkanntes Datum: ' + TEI.datum(teil.when) + '">' + h + "</time>";
+    if (teil.when) h = '<time datetime="' + TEI.html(teil.when) + '" title="' + TEI.html(TEI.t("datum_title", TEI.datum(teil.when))) + '">' + h + "</time>";
     return h;
   }
   function zeileHTML(zeile) {
@@ -166,14 +166,14 @@
 
     // Bild
     if (mitBild && s.surface && s.surface.bild) {
-      bild.alt = "Faksimile der Seite " + (index + 1);
+      bild.alt = TEI.t("faks_alt", index + 1);
       bild.onload = function () {
         blatt.style.width = bild.naturalWidth + "px";
         blatt.style.height = bild.naturalHeight + "px";
         einpassen();
         root.classList.remove("bild-laedt");
       };
-      bild.onerror = function () { root.classList.remove("bild-laedt"); bild.alt = "Faksimile konnte nicht geladen werden"; };
+      bild.onerror = function () { root.classList.remove("bild-laedt"); bild.alt = TEI.t("faks_fehler"); };
       root.classList.add("bild-laedt");
       bild.src = s.surface.bild;
     }
@@ -189,7 +189,7 @@
     // Text
     var th = "", trefferZahl = 0;
     if (!s.zeilen.length) {
-      th = '<p class="leerseite">Auf dieser Seite wurde kein Text erkannt – meist ist es eine Abbildung, ein Aktendeckel oder eine leere Seite.</p>';
+      th = '<p class="leerseite" lang="' + TEI.lang + '">' + TEI.html(TEI.t("leer")) + "</p>";
     }
     s.zeilen.forEach(function (z, zi) {
       var r = zeileHTML(z);
@@ -202,13 +202,14 @@
 
     // Angaben
     var a = [];
-    a.push("<span>Seite " + (index + 1) + " von " + daten.seiten.length + "</span>");
-    if (s.cert !== null) a.push("<span>OCR-Konfidenz " + Math.round(s.cert * 100) + " %</span>");
-    if (s.daten.length) a.push("<span>Erkannte Daten: " + s.daten.map(TEI.datum).join(", ") + "</span>");
+    a.push("<span>" + TEI.t("seite_von", index + 1, daten.seiten.length) + "</span>");
+    if (s.cert !== null) a.push("<span>" + TEI.t("konf", Math.round(s.cert * 100)) + "</span>");
+    if (s.daten.length) a.push("<span>" + TEI.t("daten", s.daten.map(TEI.datum).join(", ")) + "</span>");
     if (suchQ) {
-      a.push('<span class="suchhinweis">' + (trefferZahl ? trefferZahl + (trefferZahl === 1 ? " Treffer" : " Treffer") : "Kein Treffer") +
-        " für „" + TEI.html(suchQ) + "“ auf dieser Seite" + (trefferSeiten.length ? ' <button type="button" class="textknopf" id="naechster">Nächste Trefferseite</button>' : "") +
-        ' <a class="textknopf" href="' + window.location.pathname + "#seite-" + (index + 1) + '">Hervorhebung entfernen</a></span>');
+      var tk = trefferZahl === 0 ? "treffer_0" : trefferZahl === 1 ? "treffer_1" : "treffer_n";
+      a.push('<span class="suchhinweis">' + TEI.html(TEI.t(tk, suchQ, trefferZahl)) +
+        (trefferSeiten.length ? ' <button type="button" class="textknopf" id="naechster">' + TEI.t("naechste_trefferseite") + "</button>" : "") +
+        ' <a class="textknopf" href="' + window.location.pathname + "#seite-" + (index + 1) + '">' + TEI.t("hervorhebung_weg") + "</a></span>");
     }
     angaben.innerHTML = a.join("");
     var nb = $("naechster");
@@ -275,7 +276,7 @@
   /* ---------- Start ---------- */
   TEI.laden(root.getAttribute("data-xml")).then(function (d) {
     daten = d;
-    gesamtEl.textContent = "von " + d.seiten.length;
+    gesamtEl.textContent = TEI.t("von_n", d.seiten.length);
     nrInput.max = d.seiten.length;
     if (suchMuster.length) {
       d.seiten.forEach(function (s, i) {
@@ -286,7 +287,7 @@
     d.seiten.forEach(function (s, i) {
       var hat = trefferSeiten.indexOf(i) >= 0;
       lh += '<li><button type="button" data-i="' + i + '"' + (hat ? ' class="hat-treffer"' : "") +
-        ' aria-label="Seite ' + (i + 1) + (hat ? ", mit Treffer" : "") + '">' +
+        ' aria-label="' + TEI.t("seite_n", i + 1) + (hat ? TEI.t("mit_treffer") : "") + '">' +
         (mitBild && s.surface && s.surface.vorschau ? '<img src="' + s.surface.vorschau + '" alt="" loading="lazy">' : "") +
         "<span>" + (i + 1) + "</span></button></li>";
     });

@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="de">
+{% assign t = site.data.i18n[page.lang] %}
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ site.description | strip }}">
+  <title>{% if page.title %}{{ page.title }} – {% endif %}{{ t.site_titel }}</title>
+  <meta name="description" content="{{ t.beschreibung | strip }}">
+  {% if page.alt_url %}<link rel="alternate" hreflang="{{ t.alt_lang }}" href="{{ page.alt_url | relative_url }}">{% endif %}
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   <script defer src="{{ '/assets/js/tei.js' | relative_url }}"></script>
@@ -16,13 +18,14 @@
   </script>
 </head>
 <body>
-  <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+  <a class="sprung" href="#inhalt">{{ t.sprung }}</a>
   <header class="kopf">
-    <a class="marke" href="{{ '/' | relative_url }}">Diebstahlsanzeigen</a>
-    <nav class="navi" aria-label="Hauptnavigation">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Bestände</a>
-      <a href="{{ '/suche/' | relative_url }}"{% if page.url == '/suche/' %} aria-current="page"{% endif %}>Suche</a>
-      <a href="{{ '/methode/' | relative_url }}"{% if page.url == '/methode/' %} aria-current="page"{% endif %}>Methode und Daten</a>
+    <a class="marke" href="{{ t.url_start | relative_url }}">{{ t.site_titel }}</a>
+    <nav class="navi" aria-label="{{ t.nav_label }}">
+      <a href="{{ t.url_start | relative_url }}"{% if page.url == t.url_start %} aria-current="page"{% endif %}>{{ t.nav_bestaende }}</a>
+      <a href="{{ t.url_suche | relative_url }}"{% if page.url == t.url_suche %} aria-current="page"{% endif %}>{{ t.nav_suche }}</a>
+      <a href="{{ t.url_methode | relative_url }}"{% if page.url == t.url_methode %} aria-current="page"{% endif %}>{{ t.nav_methode }}</a>
+      {% if page.alt_url %}<a class="sprache" href="{{ page.alt_url | relative_url }}" hreflang="{{ t.alt_lang }}" lang="{{ t.alt_lang }}" data-sprachwechsel>{{ t.alt_name }}</a>{% endif %}
     </nav>
   </header>
 
@@ -31,9 +34,8 @@
   </main>
 
   <footer class="fuss">
-    <p>Arbeitsfassung vom {{ site.data.korpus.erzeugt_de }}. Die Texte sind maschinell gelesen und nicht korrigiert;
-      maßgeblich ist immer das Faksimile. <a href="{{ '/methode/' | relative_url }}">Wie die Daten entstanden sind</a></p>
+    <p>{{ t.fuss_a }} {% if page.lang == "en" %}{{ site.data.korpus.erzeugt_en }}{% else %}{{ site.data.korpus.erzeugt_de }}{% endif %}. {{ t.fuss_b }}
+      <a href="{{ t.url_methode | relative_url }}">{{ t.fuss_link }}</a></p>
   </footer>
-
 </body>
 </html>

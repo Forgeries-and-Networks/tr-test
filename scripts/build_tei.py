@@ -303,38 +303,57 @@ def datum_de(iso):
     return f"{d}. {MONATE[m - 1]} {y}"
 
 
+MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+             "October", "November", "December"]
+
+
+def datum_en(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} {MONTHS_EN[m - 1]} {y}"
+
+
 def fmt_int(n):
     return f"{n:,}".replace(",", ".")
 
 
 def write_collection_page(site, meta, s):
+    """Schreibt die Bestandsseite für die deutsche und die englische Oberfläche."""
     zeitraum = ""
     if s["von"]:
         zeitraum = str(s["von"]) if s["von"] == s["bis"] else f"{s['von']}–{s['bis']}"
-    fm = {
-        "layout": "dokument",
-        "title": meta["titel"],
-        "slug": meta["slug"],
-        "ort": meta["ort"],
-        "archiv": meta["archiv"],
-        "bestand": meta.get("bestand", ""),
-        "hinweis": meta.get("hinweis", ""),
-        "datei": meta["datei"],
-        "seiten": s["seiten"],
-        "woerter": fmt_int(s["woerter"]),
-        "konfidenz": s["konfidenz"],
-        "zeitraum": zeitraum,
-        "xml": f"/xml/{meta['slug']}.xml",
-        "vorschau": f"/faksimile/{meta['slug']}/p{meta.get('vorschauseite', 1):03d}_thumb.jpg",
-    }
-    lines = ["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fm.items()] + ["---", ""]
-    (site / "_dokumente" / f"{meta['slug']}.html").write_text("\n".join(lines), encoding="utf-8")
+    slug = meta["slug"]
+    fassungen = [
+        ("de", "_dokumente", meta, fmt_int(s["woerter"]), f"/en/collection/{slug}/"),
+        ("en", "_dokumente_en", {**meta, **meta.get("en", {})}, f"{s['woerter']:,}", f"/bestand/{slug}/"),
+    ]
+    for lang, ordner, m, woerter, alt in fassungen:
+        fm = {
+            "layout": "dokument",
+            "lang": lang,
+            "title": m["titel"],
+            "slug": slug,
+            "ort": m["ort"],
+            "archiv": m["archiv"],
+            "bestand": m.get("bestand", ""),
+            "hinweis": m.get("hinweis", "") if lang == "de" else meta.get("en", {}).get("hinweis", ""),
+            "datei": meta["datei"],
+            "seiten": s["seiten"],
+            "woerter": woerter,
+            "konfidenz": s["konfidenz"],
+            "zeitraum": zeitraum,
+            "xml": f"/xml/{slug}.xml",
+            "vorschau": f"/faksimile/{slug}/p{meta.get('vorschauseite', 1):03d}_thumb.jpg",
+            "alt_url": alt,
+        }
+        lines = ["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fm.items()] + ["---", ""]
+        (site / ordner).mkdir(parents=True, exist_ok=True)
+        (site / ordner / f"{slug}.html").write_text("\n".join(lines), encoding="utf-8")
 
 
 def main():
     ocr_dir, meta_path, site = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
     metas = json.loads(meta_path.read_text(encoding="utf-8"))
-    for d in ("xml", "faksimile", "_dokumente", "_data"):
+    for d in ("xml", "faksimile", "_dokumente", "_dokumente_en", "_data"):
         (site / d).mkdir(parents=True, exist_ok=True)
     corpus = etree.Element(T("teiCorpus"), nsmap=NSMAP)
     ch = sub(corpus, "teiHeader")
@@ -375,6 +394,8 @@ def main():
         "jahre": hist,
         "erzeugt": TODAY,
         "erzeugt_de": datum_de(TODAY),
+        "erzeugt_en": datum_en(TODAY),
+        "woerter_en": f"{total_words:,}",
     }
     (site / "_data" / "korpus.json").write_text(json.dumps(korpus, ensure_ascii=False, indent=1), encoding="utf-8")
     print("Korpus:", {k: v for k, v in korpus.items() if k != "jahre"})

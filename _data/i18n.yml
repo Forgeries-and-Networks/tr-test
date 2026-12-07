@@ -1,0 +1,138 @@
+# Oberflächentexte der Site. Die JavaScript-Texte stehen in assets/js/tei.js.
+de:
+  sprache_name: Deutsch
+  alt_lang: en
+  alt_name: English
+  sammlung: dokumente
+  url_start: /
+  url_suche: /suche/
+  url_methode: /methode/
+  site_titel: Diebstahlsanzeigen
+  beschreibung: >-
+    Rundschreiben des Museen-Verbands über gestohlene Kunstwerke aus 15 Archivbeständen –
+    Faksimiles, maschinell erkannte Volltexte und TEI-XML.
+  sprung: Zum Inhalt springen
+  nav_label: Hauptnavigation
+  nav_bestaende: Bestände
+  nav_suche: Suche
+  nav_methode: Methode und Daten
+  fuss_a: "Arbeitsfassung vom"
+  fuss_b: "Die Texte sind maschinell gelesen und nicht korrigiert; maßgeblich ist immer das Faksimile."
+  fuss_link: Wie die Daten entstanden sind
+  # Startseite
+  verband: Internationaler Verband von Museumsbeamten (Museen-Verband)
+  haupttitel: "Diebstahls&shy;anzeigen"
+  stempel_1: Maschinell gelesen
+  stempel_2: nicht korrigiert
+  frage: Was wurde gestohlen?
+  platzhalter: Gegenstand, Künstler, Museum, Ort …
+  suchen: Suchen
+  chronik_titel: Datierte Seiten nach Jahr
+  chronik_liste: Seiten je Jahr
+  seiten_wort: Seiten
+  keine_seiten: keine Seiten
+  register_titel: Bestände
+  sp_ort: Ort und Archiv
+  sp_seiten: Seiten
+  sp_daten: Erkannte Daten
+  sp_konfidenz: Konfidenz
+  vorschau: Vorschau
+  keine: keine
+  # Bestandsansicht
+  woerter: Wörter
+  ocr_konfidenz: OCR-Konfidenz
+  xml_laden: TEI-XML laden
+  im_bestand_suchen: In diesem Bestand suchen
+  seiten_leiste: Seiten dieses Bestands
+  faksimile: Faksimile
+  verkleinern: Verkleinern
+  vergroessern: Vergrößern
+  einpassen: Einpassen
+  buehne_label: "Faksimile; zum Zoomen Mausrad oder Plus und Minus, zum Verschieben ziehen"
+  transkription: Transkription
+  vorige: Vorige Seite
+  naechste: Nächste Seite
+  seite: Seite
+  von: von
+  unsichere: Unsichere Wörter zeigen
+  lade: Lade Transkription …
+  noscript_viewer_a: Die Seitenansicht braucht JavaScript. Die vollständigen Daten liegen als
+  noscript_viewer_b: " vor."
+  # Suche
+  suche_titel: Suche im Volltext
+  suchbegriffe: Suchbegriffe
+  bestand: Bestand
+  alle_bestaende: Alle Bestände
+  jahr_von: Jahr von
+  jahr_bis: bis
+  unscharf: Umlaute und ß vereinfachen
+  suchhilfe: So funktioniert die Suche
+  lade_alle: Lade die Texte aller Bestände …
+  noscript_suche: "Die Suche braucht JavaScript. Die Volltexte liegen als TEI-XML vor, siehe"
+en:
+  sprache_name: English
+  alt_lang: de
+  alt_name: Deutsch
+  sammlung: dokumente_en
+  url_start: /en/
+  url_suche: /en/search/
+  url_methode: /en/method/
+  site_titel: Theft notices
+  beschreibung: >-
+    Circulars of the International Association of Museum Officials on stolen works of art from 15 archival holdings –
+    facsimiles, machine-read full texts and TEI-XML.
+  sprung: Skip to content
+  nav_label: Main navigation
+  nav_bestaende: Holdings
+  nav_suche: Search
+  nav_methode: Method and data
+  fuss_a: "Working version of"
+  fuss_b: "The texts are machine-read and have not been corrected; the facsimile is always authoritative."
+  fuss_link: How the data was created
+  verband: International Association of Museum Officials (Museen-Verband)
+  haupttitel: Theft notices
+  stempel_1: Machine-read
+  stempel_2: not corrected
+  frage: What was stolen?
+  platzhalter: Object, artist, museum, place … (in German)
+  suchen: Search
+  chronik_titel: Dated pages by year
+  chronik_liste: Pages per year
+  seiten_wort: pages
+  keine_seiten: no pages
+  register_titel: Holdings
+  sp_ort: Place and archive
+  sp_seiten: Pages
+  sp_daten: Dates found
+  sp_konfidenz: Confidence
+  vorschau: Preview
+  keine: none
+  woerter: Words
+  ocr_konfidenz: OCR confidence
+  xml_laden: Download TEI-XML
+  im_bestand_suchen: Search this holding
+  seiten_leiste: Pages of this holding
+  faksimile: Facsimile
+  verkleinern: Zoom out
+  vergroessern: Zoom in
+  einpassen: Fit
+  buehne_label: "Facsimile; zoom with the mouse wheel or plus and minus, drag to move"
+  transkription: Transcription
+  vorige: Previous page
+  naechste: Next page
+  seite: Page
+  von: of
+  unsichere: Show uncertain words
+  lade: Loading transcription …
+  noscript_viewer_a: The page view needs JavaScript. The complete data is available as
+  noscript_viewer_b: .
+  suche_titel: Full-text search
+  suchbegriffe: Search terms
+  bestand: Holding
+  alle_bestaende: All holdings
+  jahr_von: Year from
+  jahr_bis: to
+  unscharf: Simplify umlauts and ß
+  suchhilfe: How search works
+  lade_alle: Loading the texts of all holdings …
+  noscript_suche: "Search needs JavaScript. The full texts are available as TEI-XML, see"

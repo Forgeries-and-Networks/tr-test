@@ -1,0 +1,96 @@
+---
+layout: default
+lang: en
+title: Method and data
+permalink: /en/method/
+alt_url: /methode/
+---
+<article class="prosa">
+  <h1>Method and data</h1>
+  <p class="einleitung">This site makes {{ site.data.korpus.seiten }} pages of theft notices from
+    {{ site.data.korpus.bestaende }} archival holdings searchable. The texts are machine-read and have not been
+    corrected. Use them to find things, not to quote them: the facsimile is always authoritative.</p>
+
+  <h2>The sources</h2>
+  <p>The site is based on PDF files containing photographs, scans and microfilm prints of circulars issued by the
+    International Association of Museum Officials (<span lang="de">Internationaler Verband von Museumsbeamten</span>),
+    which its letterheads also call the <span lang="de">Museen-Verband</span>. The origin of
+    each holding is given at the top of its page view and in the <code>teiHeader</code> of its XML file, where the
+    original file name appears as <code>idno type="dateiname"</code>. The photographs in particular often show more
+    than the circular: file covers, sheets underneath, handwritten notes in the margin.</p>
+  <p>All documents are in German. The site interface is available in English, the transcriptions are not translated.</p>
+
+  <h2>How the texts were created</h2>
+  <ol>
+    <li>Every PDF page was rendered in greyscale at 3,400 pixels on the long side for text recognition, and in
+      colour at 1,600 pixels for viewing.</li>
+    <li>Text recognition used Tesseract 5.3.4 with the German language model, twice for every page: with global
+      (Otsu) and with adaptive binarisation (Sauvola). The version with more confidently recognised characters
+      was kept.</li>
+    <li>Pages with a weak result were also read rotated by 90, 180 and 270 degrees. In photographs of files, sheets
+      often lie in different directions, such as a newspaper cutting pasted in sideways or reused paper upside down.
+      For every area of the image, the reading with the most confidently recognised characters was kept; the image
+      itself stays unrotated.</li>
+    <li>A script turned the results into TEI-XML: lines with their position in the image, uncertain words and
+      recognised dates.</li>
+  </ol>
+  <p>Printed and typewritten circulars are read well. Handwriting, Fraktur type, very small or blurred originals
+    and photographs of overlapping sheets are weak, and produce garbled characters in places. Words hyphenated at
+    the end of a line remain hyphenated in the text, but search joins them.</p>
+
+  <h2>What the markings mean</h2>
+  <dl class="legende">
+    <dt><span class="unsicher">red dotted</span></dt>
+    <dd>a word recognised with less than 50 % confidence. You can hide these words in the page view.</dd>
+    <dt><time>underlined</time></dt>
+    <dd>a date recognised automatically, for example in the letterhead. Dates in object descriptions are recognised
+      as well, and reading errors are possible.</dd>
+    <dt><mark>yellow</mark></dt>
+    <dd>a search hit.</dd>
+  </dl>
+  <p>“OCR confidence” is the average certainty that Tesseract reports for the words on a page or in a holding.
+    It is an indication, not an error rate.</p>
+
+  <h2>The data format</h2>
+  <p>Each holding is one file following TEI P5. The facsimile is described in the <code>facsimile</code> element:
+    one <code>surface</code> per page with its image, and one <code>zone</code> per line of text. The text follows in
+    <code>text/body/div</code>: <code>pb</code> marks the start of a page, <code>ab</code> a block of text found by
+    text recognition, and <code>lb</code> the start of a line, which points to its zone via <code>@facs</code>.</p>
+<pre><code>&lt;pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/&gt;
+&lt;ab type="ocr" n="3.1"&gt;
+  &lt;lb facs="#karlsruhe-gla_p001_l004"/&gt;Berlin C 2, den &lt;date when="1944-05-12"&gt;12. Mai 1944&lt;/date&gt;
+  &lt;lb facs="#karlsruhe-gla_p001_l005"/&gt;Diebstahlsanzeige
+&lt;/ab&gt;
+&lt;ab type="ocr" n="4.4"&gt;
+  &lt;lb facs="#karlsruhe-gla_p001_l016"/&gt;Vom Ilias-Einband ist eine ähnliche
+     &lt;unclear cert="0.00"&gt;Ausführung&lt;/unclear&gt; nachzuweisen bei
+&lt;/ab&gt;</code></pre>
+  <p><code>@cert</code> gives the confidence as a value between 0 and 1: on <code>pb</code> for the page, on
+    <code>zone</code> for the line, on <code>unclear</code> for the word. Zone coordinates refer to the image used for
+    text recognition, whose size is given in <code>surface/@lrx</code> and <code>@lry</code>. A block read in a
+    rotated position carries, for example, <code>rend="rotate(90deg)"</code>. The descriptive parts of the
+    <code>teiHeader</code> are in German.</p>
+
+  <h2>Downloads</h2>
+  <table>
+    <thead><tr><th>Holding</th><th class="zahl">Pages</th><th>File</th></tr></thead>
+    <tbody>
+      {% for d in site.dokumente_en %}<tr>
+        <td>{{ d.title }}</td>
+        <td class="zahl">{{ d.seiten }}</td>
+        <td><a href="{{ d.xml | relative_url }}" download>{{ d.slug }}.xml</a></td>
+      </tr>
+      {% endfor %}<tr>
+        <td>All holdings in one file (<code>teiCorpus</code>)</td>
+        <td class="zahl">{{ site.data.korpus.seiten }}</td>
+        <td><a href="{{ '/xml/diebstahlsanzeigen-korpus.xml' | relative_url }}" download>diebstahlsanzeigen-korpus.xml</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Corrections</h2>
+  <p>The page view and search read the XML files directly in the browser. A reading error corrected in a file in the
+    <code>xml/</code> folder shows up as soon as the site is published again; no further build step is needed. A
+    corrected word can lose its <code>unclear</code>. The figures on the start page (words, confidence, years) come
+    from the build script and do not change.</p>
+</article>

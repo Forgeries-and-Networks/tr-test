@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% assign t = site.data.i18n[page.lang] %}
 <article class="akte">
   <header class="aktenkopf">
     <div class="aktentitel">
@@ -9,31 +10,31 @@ layout: default
       {% if page.bestand != "" %}<p class="bestand">{{ page.bestand }}</p>{% endif %}
     </div>
     <dl class="eckdaten">
-      <div><dt>Seiten</dt><dd>{{ page.seiten }}</dd></div>
-      <div><dt>Wörter</dt><dd>{{ page.woerter }}</dd></div>
-      {% if page.zeitraum != "" %}<div><dt>Erkannte Daten</dt><dd>{{ page.zeitraum }}</dd></div>{% endif %}
-      <div><dt>OCR-Konfidenz</dt><dd>{{ page.konfidenz }} %</dd></div>
+      <div><dt>{{ t.sp_seiten }}</dt><dd>{{ page.seiten }}</dd></div>
+      <div><dt>{{ t.woerter }}</dt><dd>{{ page.woerter }}</dd></div>
+      {% if page.zeitraum != "" %}<div><dt>{{ t.sp_daten }}</dt><dd>{{ page.zeitraum }}</dd></div>{% endif %}
+      <div><dt>{{ t.ocr_konfidenz }}</dt><dd>{{ page.konfidenz }} %</dd></div>
     </dl>
     <div class="aktenaktionen">
-      <a class="knopf" href="{{ page.xml | relative_url }}" download>TEI-XML laden</a>
-      <a class="knopf leise" href="{{ '/suche/' | relative_url }}?bestand={{ page.slug }}">In diesem Bestand suchen</a>
+      <a class="knopf" href="{{ page.xml | relative_url }}" download>{{ t.xml_laden }}</a>
+      <a class="knopf leise" href="{{ t.url_suche | relative_url }}?bestand={{ page.slug }}">{{ t.im_bestand_suchen }}</a>
     </div>
     {% if page.hinweis != "" %}<p class="aktenhinweis">{{ page.hinweis }}</p>{% endif %}
   </header>
 
   <div id="viewer" class="viewer" data-xml="{{ page.xml | relative_url }}" data-slug="{{ page.slug }}" aria-busy="true">
-    <nav class="leiste" aria-label="Seiten dieses Bestands">
+    <nav class="leiste" aria-label="{{ t.seiten_leiste }}">
       <ol class="leiste-liste" id="leiste"></ol>
     </nav>
 
-    <section class="bild" aria-label="Faksimile">
+    <section class="bild" aria-label="{{ t.faksimile }}">
       <div class="werkzeug">
-        <button type="button" class="knopf klein" data-zoom="aus" aria-label="Verkleinern">−</button>
-        <button type="button" class="knopf klein" data-zoom="ein" aria-label="Vergrößern">+</button>
-        <button type="button" class="knopf klein" data-zoom="passen">Einpassen</button>
+        <button type="button" class="knopf klein" data-zoom="aus" aria-label="{{ t.verkleinern }}">−</button>
+        <button type="button" class="knopf klein" data-zoom="ein" aria-label="{{ t.vergroessern }}">+</button>
+        <button type="button" class="knopf klein" data-zoom="passen">{{ t.einpassen }}</button>
         <span class="werkzeug-info" id="bildinfo"></span>
       </div>
-      <div class="buehne" id="buehne" tabindex="0" aria-label="Faksimile; zum Zoomen Mausrad oder Plus und Minus, zum Verschieben ziehen">
+      <div class="buehne" id="buehne" tabindex="0" aria-label="{{ t.buehne_label }}">
         <div class="blatt" id="blatt">
           <img id="blattbild" alt="">
           <div class="zonen" id="zonen"></div>
@@ -41,23 +42,23 @@ layout: default
       </div>
     </section>
 
-    <section class="text" aria-label="Transkription">
+    <section class="text" aria-label="{{ t.transkription }}">
       <div class="werkzeug">
-        <button type="button" class="knopf klein" id="zurueck" aria-label="Vorige Seite">‹</button>
-        <label class="seitenwahl">Seite
+        <button type="button" class="knopf klein" id="zurueck" aria-label="{{ t.vorige }}">‹</button>
+        <label class="seitenwahl">{{ t.seite }}
           <input type="number" id="seitennr" min="1" value="1" inputmode="numeric">
-          <span id="seitengesamt">von –</span>
+          <span id="seitengesamt">{{ t.von }} –</span>
         </label>
-        <button type="button" class="knopf klein" id="vor" aria-label="Nächste Seite">›</button>
-        <label class="schalter"><input type="checkbox" id="unsicher" checked> Unsichere Wörter zeigen</label>
+        <button type="button" class="knopf klein" id="vor" aria-label="{{ t.naechste }}">›</button>
+        <label class="schalter"><input type="checkbox" id="unsicher" checked> {{ t.unsichere }}</label>
       </div>
       <div class="seitenangaben" id="seitenangaben"></div>
       <div class="transkription" id="transkription" lang="de">
-        <p class="lade">Lade Transkription …</p>
+        <p class="lade" lang="{{ page.lang }}">{{ t.lade }}</p>
       </div>
     </section>
   </div>
-  <noscript><p class="hinweis">Die Seitenansicht braucht JavaScript. Die vollständigen Daten liegen als
-    <a href="{{ page.xml | relative_url }}">TEI-XML</a> vor.</p></noscript>
+  <noscript><p class="hinweis">{{ t.noscript_viewer_a }}
+    <a href="{{ page.xml | relative_url }}">TEI-XML</a>{{ t.noscript_viewer_b }}</p></noscript>
 </article>
 <script defer src="{{ '/assets/js/viewer.js' | relative_url }}"></script>

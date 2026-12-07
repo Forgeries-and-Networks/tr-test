@@ -5,6 +5,87 @@
   var TEI_NS = "http://www.tei-c.org/ns/1.0";
   var XML_NS = "http://www.w3.org/XML/1998/namespace";
 
+  /* ---------- Sprache ---------- */
+  var LANG = /^en/i.test(document.documentElement.lang || "") ? "en" : "de";
+  var TEXTE = {
+    de: {
+      xml_kaputt: "Die XML-Datei ist nicht wohlgeformt: {0}",
+      xml_fehlt: "Die Datei {0} konnte nicht geladen werden (HTTP {1}).",
+      faks_alt: "Faksimile der Seite {0}",
+      faks_fehler: "Faksimile konnte nicht geladen werden",
+      leer: "Auf dieser Seite wurde kein Text erkannt – meist ist es eine Abbildung, ein Aktendeckel oder eine leere Seite.",
+      seite_von: "Seite {0} von {1}",
+      konf: "OCR-Konfidenz {0} %",
+      daten: "Erkannte Daten: {0}",
+      treffer_0: "Kein Treffer für „{0}“ auf dieser Seite",
+      treffer_1: "1 Treffer für „{0}“ auf dieser Seite",
+      treffer_n: "{1} Treffer für „{0}“ auf dieser Seite",
+      naechste_trefferseite: "Nächste Trefferseite",
+      hervorhebung_weg: "Hervorhebung entfernen",
+      datum_title: "Erkanntes Datum: {0}",
+      von_n: "von {0}",
+      seite_n: "Seite {0}",
+      mit_treffer: ", mit Treffer",
+      lade_alle_n: "Lade die Texte aller Bestände … ({0} von {1})",
+      eingabe_fehlt: "Gib einen Suchbegriff ein oder wähle Bestand oder Jahr.",
+      suche_laeuft: "Suche …",
+      nichts: "Keine Seite gefunden. Versuche eine Schreibvariante oder einen Wortteil mit Stern, z. B. „Elfenb*“.",
+      fund_1: "{0} Fundstelle", fund_n: "{0} Fundstellen",
+      seiten_1: "{0} Seite", seiten_n: "{0} Seiten",
+      best_1: "{0} Bestand", best_n: "{0} Beständen",
+      status: "{0} auf {1} in {2}.",
+      status_ohne: "{0} in {1}.",
+      weitere: "und {0} weitere",
+      start_hinweis: "Gib einen Suchbegriff ein. Die Texte werden beim ersten Suchen geladen.",
+      geladen: "Alle {0} Bestände geladen. Gib einen Suchbegriff ein.",
+      monate: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+    },
+    en: {
+      xml_kaputt: "The XML file is not well-formed: {0}",
+      xml_fehlt: "The file {0} could not be loaded (HTTP {1}).",
+      faks_alt: "Facsimile of page {0}",
+      faks_fehler: "The facsimile could not be loaded",
+      leer: "No text was recognised on this page – usually it is an illustration, a file cover or a blank page.",
+      seite_von: "Page {0} of {1}",
+      konf: "OCR confidence {0} %",
+      daten: "Dates found: {0}",
+      treffer_0: "No hit for “{0}” on this page",
+      treffer_1: "1 hit for “{0}” on this page",
+      treffer_n: "{1} hits for “{0}” on this page",
+      naechste_trefferseite: "Next page with hits",
+      hervorhebung_weg: "Remove highlighting",
+      datum_title: "Recognised date: {0}",
+      von_n: "of {0}",
+      seite_n: "Page {0}",
+      mit_treffer: ", with hits",
+      lade_alle_n: "Loading the texts of all holdings … ({0} of {1})",
+      eingabe_fehlt: "Enter a search term or choose a holding or a year.",
+      suche_laeuft: "Searching …",
+      nichts: "No pages found. The texts are in German: try a German word, a spelling variant or part of a word with an asterisk, e.g. “Elfenb*”.",
+      fund_1: "{0} hit", fund_n: "{0} hits",
+      seiten_1: "{0} page", seiten_n: "{0} pages",
+      best_1: "{0} holding", best_n: "{0} holdings",
+      status: "{0} on {1} in {2}.",
+      status_ohne: "{0} in {1}.",
+      weitere: "and {0} more",
+      start_hinweis: "Enter a search term in German. The texts are loaded with the first search.",
+      geladen: "All {0} holdings loaded. Enter a search term in German.",
+      monate: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    }
+  };
+  function t(key) {
+    var s = TEXTE[LANG][key], args = Array.prototype.slice.call(arguments, 1);
+    if (s === undefined) return key;
+    return String(s).replace(/\{(\d)\}/g, function (m, i) { return args[+i] !== undefined ? args[+i] : m; });
+  }
+  function n(zahl, basis) { return t(basis + (zahl === 1 ? "_1" : "_n"), zahl); }
+
+  /* Sprachumschalter: aktuelle Seite, Suche und Seitennummer mitnehmen */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-sprachwechsel]");
+    if (a) a.href = a.href.split(/[?#]/)[0] + window.location.search + window.location.hash;
+  });
+
   function kinder(el, name) {
     var out = [];
     for (var n = el.firstElementChild; n; n = n.nextElementSibling) {
@@ -59,7 +140,7 @@
   function parse(xmlText, xmlUrl) {
     var doc = new DOMParser().parseFromString(xmlText, "application/xml");
     var fehler = doc.getElementsByTagName("parsererror");
-    if (fehler.length) throw new Error("Die XML-Datei ist nicht wohlgeformt: " + fehler[0].textContent.slice(0, 200));
+    if (fehler.length) throw new Error(t("xml_kaputt", fehler[0].textContent.slice(0, 200)));
     var tei = doc.documentElement;
     var titel = (tei.getElementsByTagNameNS(TEI_NS, "title")[0] || {}).textContent || "";
     var seiten = [], nachSurface = {}, zonen = {};
@@ -128,7 +209,7 @@
     var abs = new URL(url, window.location.href).href;
     if (!cache[abs]) {
       cache[abs] = fetch(abs).then(function (r) {
-        if (!r.ok) throw new Error("Die Datei " + url + " konnte nicht geladen werden (HTTP " + r.status + ").");
+        if (!r.ok) throw new Error(t("xml_fehlt", url, r.status));
         return r.text();
       }).then(function (t) { return parse(t, abs); });
     }
@@ -206,15 +287,17 @@
 
   function seitenDatum(when) {
     if (!when) return "";
-    var mon = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
-    var p = when.split("-");
-    if (p.length === 3) return parseInt(p[2], 10) + ". " + mon[parseInt(p[1], 10) - 1] + " " + p[0];
+    var mon = TEXTE[LANG].monate, p = when.split("-");
+    if (p.length === 3) return LANG === "en"
+      ? parseInt(p[2], 10) + " " + mon[parseInt(p[1], 10) - 1] + " " + p[0]
+      : parseInt(p[2], 10) + ". " + mon[parseInt(p[1], 10) - 1] + " " + p[0];
     if (p.length === 2) return mon[parseInt(p[1], 10) - 1] + " " + p[0];
     return p[0];
   }
 
   window.TEI = {
     laden: laden, parse: parse, normalisieren: normalisieren, muster: muster, treffer: treffer,
-    begriffe: begriffe, seitenText: seitenText, html: html, datum: seitenDatum
+    begriffe: begriffe, seitenText: seitenText, html: html, datum: seitenDatum,
+    t: t, n: n, lang: LANG
   };
 })();

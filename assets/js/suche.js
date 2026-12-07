@@ -21,7 +21,7 @@
     geladen = Promise.all(bestaende.map(function (b) {
       return TEI.laden(b.xml).then(function (d) {
         fertig++;
-        status.textContent = "Lade die Texte aller Bestände … (" + fertig + " von " + bestaende.length + ")";
+        status.textContent = TEI.t("lade_alle_n", fertig, bestaende.length);
         d.seiten.forEach(function (s) { s.volltext = TEI.seitenText(s); });
         return { bestand: b, daten: d };
       });
@@ -61,11 +61,11 @@
     history.replaceState(null, "", window.location.pathname + (np.toString() ? "?" + np : ""));
 
     if (!q && !jahrFilter && !best) {
-      status.textContent = "Gib einen Suchbegriff ein oder wähle Bestand oder Jahr.";
+      status.textContent = TEI.t("eingabe_fehlt");
       ziel.innerHTML = "";
       return;
     }
-    status.textContent = "Suche …";
+    status.textContent = TEI.t("suche_laeuft");
     alleLaden().then(function (alle) {
       var muster = q ? TEI.muster(q, unscharf) : [];
       var gruppen = [], seitenZahl = 0, stellenZahl = 0;
@@ -95,19 +95,20 @@
       });
 
       if (!seitenZahl) {
-        status.textContent = "Keine Seite gefunden. Versuche eine Schreibvariante oder einen Wortteil mit Stern, z. B. „Elfenb*“.";
+        status.textContent = TEI.t("nichts");
         ziel.innerHTML = "";
         return;
       }
-      status.textContent = (q ? stellenZahl + (stellenZahl === 1 ? " Fundstelle" : " Fundstellen") + " auf " : "") +
-        seitenZahl + (seitenZahl === 1 ? " Seite" : " Seiten") + " in " + gruppen.length + (gruppen.length === 1 ? " Bestand" : " Beständen") + ".";
+      status.textContent = q
+        ? TEI.t("status", TEI.n(stellenZahl, "fund"), TEI.n(seitenZahl, "seiten"), TEI.n(gruppen.length, "best"))
+        : TEI.t("status_ohne", TEI.n(seitenZahl, "seiten"), TEI.n(gruppen.length, "best"));
 
       var h = "";
       var qParam = q ? "?q=" + encodeURIComponent(q) + (unscharf ? "" : "&unscharf=0") : "";
       gruppen.forEach(function (g) {
         var b = g.eintrag.bestand;
         h += '<section class="treffergruppe"><h2><a href="' + b.url + qParam + '">' + TEI.html(b.titel) + "</a></h2>" +
-          '<p class="gruppenzahl">' + g.hits.length + (g.hits.length === 1 ? " Seite" : " Seiten") + "</p><ol class=\"trefferliste\">";
+          '<p class="gruppenzahl">' + TEI.n(g.hits.length, "seiten") + "</p><ol class=\"trefferliste\">";
         g.hits.forEach(function (hit) {
           var s = hit.seite, text = s.volltext, stellen = [];
           if (hit.bereiche.length) {
@@ -121,11 +122,11 @@
           } else {
             stellen.push(TEI.html(text.slice(0, 180)) + (text.length > 180 ? " …" : ""));
           }
-          var mehr = hit.bereiche.length > stellen.length ? '<span class="mehr">und ' + (hit.bereiche.length - stellen.length) + " weitere</span>" : "";
+          var mehr = hit.bereiche.length > stellen.length ? '<span class="mehr">' + TEI.t("weitere", hit.bereiche.length - stellen.length) + "</span>" : "";
           h += '<li><a class="seitenlink" href="' + b.url + qParam + "#seite-" + (s.index + 1) + '">' +
-            '<span class="sn">Seite ' + (s.index + 1) + "</span>" +
+            '<span class="sn">' + TEI.t("seite_n", s.index + 1) + "</span>" +
             (s.daten.length ? '<span class="sd">' + TEI.datum(s.daten[0]) + "</span>" : "") + "</a>" +
-            '<div class="stellen">' + stellen.map(function (x) { return "<p>" + x + "</p>"; }).join("") + mehr + "</div></li>";
+            '<div class="stellen" lang="de">' + stellen.map(function (x) { return "<p>" + x + "</p>"; }).join("") + mehr + "</div></li>";
         });
         h += "</ol></section>";
       });
@@ -141,7 +142,7 @@
 
   if (p.toString()) suchen();
   else {
-    status.textContent = "Gib einen Suchbegriff ein. Die Texte werden beim ersten Suchen geladen.";
-    alleLaden().then(function () { status.textContent = "Alle " + bestaende.length + " Bestände geladen. Gib einen Suchbegriff ein."; });
+    status.textContent = TEI.t("start_hinweis");
+    alleLaden().then(function () { status.textContent = TEI.t("geladen", bestaende.length); });
   }
 })();

@@ -1,0 +1,100 @@
+---
+layout: default
+---
+{% assign t = site.data.i18n[page.lang] %}
+{% assign docs = site[t.sammlung] %}
+{% assign k = site.data.korpus %}
+<section class="briefkopf">
+  <p class="verband">{{ t.verband }}</p>
+  <h1 class="haupttitel">{{ t.haupttitel }}</h1>
+  {% if page.lang == "en" %}
+  <p class="unterzeile">Circulars on stolen works of art, gathered from {{ k.bestaende }} archival holdings:
+    {{ k.seiten }} pages in facsimile, with machine-read full text and as TEI-XML.</p>
+  {% else %}
+  <p class="unterzeile">Rundschreiben über gestohlene Kunstwerke, gesammelt aus {{ k.bestaende }} Archivbeständen:
+    {{ k.seiten }} Seiten im Faksimile, mit maschinell gelesenem Volltext und als TEI-XML.</p>
+  {% endif %}
+  <p class="stempel"><span>{{ t.stempel_1 }}</span><span>{{ t.stempel_2 }}</span></p>
+
+  <form class="suchzeile" action="{{ t.url_suche | relative_url }}" method="get" role="search">
+    <label for="start-q">{{ t.frage }}</label>
+    <div class="suchfeld">
+      <input id="start-q" name="q" type="search" autocomplete="off" placeholder="{{ t.platzhalter }}">
+      <button class="knopf voll" type="submit">{{ t.suchen }}</button>
+    </div>
+    {% assign s = t.url_suche | relative_url %}
+    {% if page.lang == "en" %}
+    <p class="beispiele">The documents are in German, so search in German, for example
+      <a href="{{ s }}?q=Elfenbein">Elfenbein</a> (ivory),
+      <a href="{{ s }}?q=Porzellan*">Porzellan</a> (porcelain),
+      <a href="{{ s }}?q=Rembrandt">Rembrandt</a>,
+      <a href="{{ s }}?q=Kelch">Kelch</a> (chalice) or
+      <a href="{{ s }}?q=Miniatur*">Miniatur</a> (miniature).
+    </p>
+    {% else %}
+    <p class="beispiele">Zum Beispiel
+      <a href="{{ s }}?q=Elfenbein">Elfenbein</a>,
+      <a href="{{ s }}?q=Porzellan*">Porzellan</a>,
+      <a href="{{ s }}?q=Rembrandt">Rembrandt</a>,
+      <a href="{{ s }}?q=Kelch">Kelch</a>,
+      <a href="{{ s }}?q=Miniatur*">Miniaturen</a>
+    </p>
+    {% endif %}
+  </form>
+</section>
+
+<section class="chronik" aria-labelledby="chronik-titel">
+  <div class="abschnittkopf">
+    <h2 id="chronik-titel">{{ t.chronik_titel }}</h2>
+    {% if page.lang == "en" %}
+    <p>{{ k.datierte_seiten }} pages carry a recognisable date. Each page is counted by its first date,
+      usually that of the letterhead. Select a bar to see the pages of that year.</p>
+    {% else %}
+    <p>{{ k.datierte_seiten }} Seiten tragen ein erkennbares Datum. Gezählt wird das erste Datum jeder Seite,
+      meist das des Briefkopfs. Ein Balken führt zu den Seiten des Jahres.</p>
+    {% endif %}
+  </div>
+  <ol class="balken" aria-label="{{ t.chronik_liste }}">
+    {% for j in k.jahre %}<li{% if j.n == 0 %} class="leer"{% endif %}>
+      {% if j.n > 0 %}<a href="{{ s }}?von={{ j.jahr }}&amp;bis={{ j.jahr }}" style="--h: {{ j.pct }}%" title="{{ j.jahr }}: {{ j.n }} {{ t.seiten_wort }}"><span class="nur-sr">{{ j.jahr }}: {{ j.n }} {{ t.seiten_wort }}</span></a>{% else %}<span class="nichts" title="{{ j.jahr }}: {{ t.keine_seiten }}"></span>{% endif %}
+      {% if j.beschriftung %}<span class="jahr" aria-hidden="true">{{ j.jahr }}</span>{% endif %}
+    </li>{% endfor %}
+  </ol>
+</section>
+
+<section class="register" aria-labelledby="register-titel">
+  <div class="abschnittkopf">
+    <h2 id="register-titel">{{ t.register_titel }}</h2>
+    {% if page.lang == "en" %}
+    <p>{{ k.bestaende }} holdings with {{ k.woerter_en }} words in total. Confidence shows how certain the
+      text recognition was on average.</p>
+    {% else %}
+    <p>{{ k.bestaende }} Bestände mit zusammen {{ k.woerter }} Wörtern.
+      Die Konfidenz gibt an, wie sicher sich die Texterkennung im Mittel war.</p>
+    {% endif %}
+  </div>
+  <div class="registertabelle">
+    <div class="zeile kopfzeile" aria-hidden="true">
+      <span class="sp-bild"></span>
+      <span>{{ t.sp_ort }}</span>
+      <span class="sp-zahl">{{ t.sp_seiten }}</span>
+      <span class="sp-zahl">{{ t.sp_daten }}</span>
+      <span class="sp-zahl">{{ t.sp_konfidenz }}</span>
+    </div>
+    <ul class="registerliste">
+    {% for d in docs %}<li>
+      <a class="zeile" href="{{ d.url | relative_url }}">
+        <span class="sp-bild">{% if site.show_facsimile %}<img src="{{ d.vorschau | relative_url }}" alt="" loading="lazy" width="56" height="74">{% endif %}</span>
+        <span class="sp-titel">
+          <span class="r-ort">{{ d.ort }}</span>
+          <span class="r-archiv">{{ d.archiv }}</span>
+          {% if d.bestand != "" %}<span class="r-bestand">{{ d.bestand }}</span>{% endif %}
+        </span>
+        <span class="sp-zahl"><span class="r-label">{{ t.sp_seiten }}</span> {{ d.seiten }}</span>
+        <span class="sp-zahl"><span class="r-label">{{ t.sp_daten }}</span> {% if d.zeitraum != "" %}{{ d.zeitraum }}{% else %}{{ t.keine }}{% endif %}</span>
+        <span class="sp-zahl"><span class="r-label">{{ t.sp_konfidenz }}</span> <span class="konf" style="--k: {{ d.konfidenz }}%">{{ d.konfidenz }} %</span></span>
+      </a>
+    </li>
+    {% endfor %}</ul>
+  </div>
+</section>

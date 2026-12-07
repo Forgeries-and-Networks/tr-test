@@ -2,7 +2,7 @@
 
 Rundschreiben des Museen-Verbands bzw. des Internationalen Verbands von Museumsbeamten über gestohlene
 Kunstwerke aus 15 Archivbeständen: Faksimiles, maschinell gelesene Volltexte (TEI-XML) und eine
-Jekyll-Website mit Seitenansicht und Volltextsuche.
+Jekyll-Website mit Seitenansicht und Volltextsuche – auf Deutsch (`/`) und Englisch (`/en/`).
 
 **Status:** Arbeitsfassung. Die Texte stammen aus der Texterkennung (Tesseract) und sind nicht korrigiert.
 
@@ -12,9 +12,11 @@ Jekyll-Website mit Seitenansicht und Volltextsuche.
 |---|---|
 | `xml/` | TEI-P5-Datei je Bestand und `diebstahlsanzeigen-korpus.xml` (alle Bestände als `teiCorpus`) |
 | `faksimile/` | Seitenbilder (JPEG, 1.600 px) und Vorschaubilder je Bestand |
-| `_dokumente/` | eine Seite je Bestand (nur Metadaten; der Text wird aus dem XML geladen) |
+| `_dokumente/`, `_dokumente_en/` | eine Seite je Bestand, deutsch bzw. englisch (nur Metadaten; der Text wird aus dem XML geladen) |
 | `_data/korpus.json` | Kennzahlen für die Startseite |
-| `_layouts/`, `index.html`, `suche.html`, `methode.html` | Seitenvorlagen |
+| `_data/i18n.yml` | Oberflächentexte auf Deutsch und Englisch |
+| `_layouts/` | Seitenvorlagen (Startseite, Bestandsansicht, Suche) für beide Sprachen |
+| `index.html`, `suche.html`, `methode.html`, `en/` | die Seiten selbst; `en/` enthält die englischen Fassungen |
 | `assets/` | Stylesheet, JavaScript, Schriften (Anton und Cardo, SIL Open Font License) |
 | `scripts/` | Skripte, mit denen OCR und XML erzeugt wurden, plus Metadaten und OCR-Rohdaten |
 | `.github/workflows/pages.yml` | baut und veröffentlicht die Site auf GitHub Pages |
@@ -50,6 +52,17 @@ bundle exec jekyll serve
 ```
 Dann `http://localhost:4000` öffnen. (Ruby 3 und Bundler werden gebraucht.)
 
+## Sprachen
+
+Die Oberfläche gibt es auf Deutsch und Englisch; der Umschalter oben rechts behält Seite, Suchbegriff und
+Filter bei. Die Transkriptionen sind deutsch und werden nicht übersetzt.
+
+- Kurze Oberflächentexte (Navigation, Knöpfe, Spaltenköpfe) stehen in `_data/i18n.yml`.
+- Längere Sätze stehen in den Vorlagen in `_layouts/` jeweils als `{% if page.lang == "en" %} … {% else %} … {% endif %}`.
+- Meldungen aus JavaScript (Suche, Seitenansicht) stehen am Anfang von `assets/js/tei.js`.
+- Die Methodenseite gibt es zweimal: `methode.html` und `en/method.html`.
+- Ort, Archiv und Bestand auf Englisch stehen in `scripts/metadaten.json` unter `"en"`.
+
 ## Texte korrigieren
 
 Seitenansicht und Suche lesen die Dateien in `xml/` direkt im Browser. Korrekturen also einfach im XML
@@ -58,8 +71,8 @@ nicht löschen, sonst geht die Verknüpfung zum Bildausschnitt verloren.
 
 ## Daten neu erzeugen
 
-> Achtung: `build_tei.py` überschreibt `xml/`, `_dokumente/` und `_data/`. Von Hand korrigierte XML-Dateien
-> vorher sichern.
+> Achtung: `build_tei.py` überschreibt `xml/`, `_dokumente/`, `_dokumente_en/` und `_data/korpus.json`.
+> Von Hand korrigierte XML-Dateien vorher sichern.
 
 Benötigt: Tesseract 5 mit Sprachmodell `deu`, poppler-utils (`pdftoppm`, `pdfinfo`), ImageMagick,
 Python 3 mit `lxml` und `Pillow`.
