@@ -20,6 +20,7 @@ Jekyll-Website mit Seitenansicht und Volltextsuche – auf Deutsch (`/`) und Eng
 | `assets/` | Stylesheet, JavaScript, Schriften (Anton und Cardo, SIL Open Font License) |
 | `scripts/` | Skripte, mit denen OCR und XML erzeugt wurden, plus Metadaten und OCR-Rohdaten |
 | `.github/workflows/pages.yml` | baut und veröffentlicht die Site auf GitHub Pages |
+| `.github/workflows/issues-zuweisen.yml` | weist neue Issues dem Nutzer „wuebbena“ zu |
 
 ## Auf GitHub Pages veröffentlichen
 
