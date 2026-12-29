@@ -25,17 +25,17 @@ layout: default
     {% assign s = t.url_suche | relative_url %}
     {% if page.lang == "en" %}
     <p class="beispiele">The documents are in German, so search in German, for example
-      <a href="{{ s }}?q=Elfenbein">Elfenbein</a> (ivory),
+      <a href="{{ s }}?q=Elfenbein*">Elfenbein</a> (ivory),
       <a href="{{ s }}?q=Porzellan*">Porzellan</a> (porcelain),
-      <a href="{{ s }}?q=Rembrandt">Rembrandt</a>,
+      <a href="{{ s }}?q=Rembrandt*">Rembrandt</a>,
       <a href="{{ s }}?q=Kelch">Kelch</a> (chalice) or
       <a href="{{ s }}?q=Miniatur*">Miniatur</a> (miniature).
     </p>
     {% else %}
     <p class="beispiele">Zum Beispiel
-      <a href="{{ s }}?q=Elfenbein">Elfenbein</a>,
+      <a href="{{ s }}?q=Elfenbein*">Elfenbein</a>,
       <a href="{{ s }}?q=Porzellan*">Porzellan</a>,
-      <a href="{{ s }}?q=Rembrandt">Rembrandt</a>,
+      <a href="{{ s }}?q=Rembrandt*">Rembrandt</a>,
       <a href="{{ s }}?q=Kelch">Kelch</a>,
       <a href="{{ s }}?q=Miniatur*">Miniaturen</a>
     </p>
@@ -48,18 +48,20 @@ layout: default
     <h2 id="chronik-titel">{{ t.chronik_titel }}</h2>
     {% if page.lang == "en" %}
     <p>{{ k.datierte_seiten }} pages carry a recognisable date. Each page is counted by its first date,
-      usually that of the letterhead. Select a bar to see the pages of that year.</p>
+      usually that of the letterhead. Select a year to see its pages.</p>
     {% else %}
     <p>{{ k.datierte_seiten }} Seiten tragen ein erkennbares Datum. Gezählt wird das erste Datum jeder Seite,
-      meist das des Briefkopfs. Ein Balken führt zu den Seiten des Jahres.</p>
+      meist das des Briefkopfs. Ein Klick auf ein Jahr zeigt seine Seiten.</p>
     {% endif %}
   </div>
+  <div class="balkenrahmen">
   <ol class="balken" aria-label="{{ t.chronik_liste }}">
-    {% for j in k.jahre %}<li{% if j.n == 0 %} class="leer"{% endif %}>
-      {% if j.n > 0 %}<a href="{{ s }}?von={{ j.jahr }}&amp;bis={{ j.jahr }}" style="--h: {{ j.pct }}%" title="{{ j.jahr }}: {{ j.n }} {{ t.seiten_wort }}"><span class="nur-sr">{{ j.jahr }}: {{ j.n }} {{ t.seiten_wort }}</span></a>{% else %}<span class="nichts" title="{{ j.jahr }}: {{ t.keine_seiten }}"></span>{% endif %}
+    {% for j in k.jahre %}{% if j.n == 1 %}{% assign wort = t.seite_wort %}{% else %}{% assign wort = t.seiten_wort %}{% endif %}<li>
+      {% if j.n > 0 %}<a href="{{ s }}?von={{ j.jahr }}&amp;bis={{ j.jahr }}" title="{{ j.jahr }}: {{ j.n }} {{ wort }}"><span class="nur-sr">{{ j.jahr }}: {{ j.n }} {{ wort }}</span><span class="anzahl" aria-hidden="true">{{ j.n }}</span><span class="saeule" style="--pct: {{ j.pct }}"></span></a>{% else %}<span class="nichts" title="{{ j.jahr }}: {{ t.keine_seiten }}"></span>{% endif %}
       {% if j.beschriftung %}<span class="jahr" aria-hidden="true">{{ j.jahr }}</span>{% endif %}
     </li>{% endfor %}
   </ol>
+  </div>
 </section>
 
 <section class="register" aria-labelledby="register-titel">

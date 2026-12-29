@@ -40,7 +40,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -56,7 +56,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -5316,8 +5316,8 @@
       </ab>
       <ab type="ocr" n="8.1" rend="rotate(270deg)">
         <lb facs="#berlin-zentralarchiv-2026_p007_l030"/>laut Geschäfts-Ordnung vom 2
-        <lb facs="#berlin-zentralarchiv-2026_p007_l031"/>. <date when="1902-12">Dezember 1902</date> 4 <unclear cert="0.14">er</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p007_l032"/>- <date when="1903-01">Januar 1903</date> das cbm zu 15 Pf. <unclear cert="0.42">fl</unclear> <unclear cert="0.36">Kun</unclear>
+        <lb facs="#berlin-zentralarchiv-2026_p007_l031"/>. <date when="1902-12" type="nebendatum">Dezember 1902</date> 4 <unclear cert="0.14">er</unclear>
+        <lb facs="#berlin-zentralarchiv-2026_p007_l032"/>- <date when="1903-01" type="nebendatum">Januar 1903</date> das cbm zu 15 Pf. <unclear cert="0.42">fl</unclear> <unclear cert="0.36">Kun</unclear>
       </ab>
       <ab type="ocr" n="9.1" rend="rotate(270deg)">
         <lb facs="#berlin-zentralarchiv-2026_p007_l033"/>Berechnung Mark. Pf.
@@ -5350,7 +5350,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p007_l044"/><unclear cert="0.00">'oyaomdosseq</unclear> <unclear cert="0.00">ayostıP"</unclear>
       </ab>
       <ab type="ocr" n="18.1" rend="rotate(180deg)">
-        <lb facs="#berlin-zentralarchiv-2026_p007_l045"/>Berlin, den <date when="1914-09-30">30. September 1914</date>
+        <lb facs="#berlin-zentralarchiv-2026_p007_l045"/>Berlin, den <date when="1914-09-30" type="nebendatum">30. September 1914</date>
       </ab>
       <ab type="ocr" n="19.1">
         <lb facs="#berlin-zentralarchiv-2026_p007_l046"/><unclear cert="0.42">nem</unclear> <unclear cert="0.00">kebynhny</unclear> <unclear cert="0.20">z</unclear>
@@ -5716,7 +5716,7 @@
       </ab>
       <ab type="ocr" n="4.1">
         <lb facs="#berlin-zentralarchiv-2026_p013_l011"/><unclear cert="0.00">PAELELEM</unclear> <unclear cert="0.00">r</unclear> <unclear cert="0.28">2</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p013_l012"/><unclear cert="0.00">AHyf</unclear> <unclear cert="0.00">Seren</unclear> <unclear cert="0.00">HBFAANIBURG,</unclear> den <date when="1910-05-10">10. Mai 1910.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p013_l012"/><unclear cert="0.00">AHyf</unclear> <unclear cert="0.00">Seren</unclear> <unclear cert="0.00">HBFAANIBURG,</unclear> den <date when="1919-05-10" type="berichtigt">10. Mai 1910.</date>
         <lb facs="#berlin-zentralarchiv-2026_p013_l013"/><unclear cert="0.00">Derrerban</unclear> <unclear cert="0.21">kaufen</unclear>
       </ab>
       <ab type="ocr" n="5.1">
@@ -6755,7 +6755,7 @@
       <ab type="ocr" n="2.1">
         <lb facs="#berlin-zentralarchiv-2026_p026_l001"/>= YA <unclear cert="0.21">Me</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p026_l002"/><unclear cert="0.12">Yu</unclear> <unclear cert="0.50">4</unclear> <unclear cert="0.25">EG</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p026_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, d <unclear cert="0.34">us</unclear> ber 1919.
+        <lb facs="#berlin-zentralarchiv-2026_p026_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, <date when="1919-09-25" type="berichtigt">d <unclear cert="0.34">us</unclear> ber 1919.</date>
       </ab>
       <ab type="ocr" n="2.2">
         <lb facs="#berlin-zentralarchiv-2026_p026_l004"/><unclear cert="0.00">er</unclear> <unclear cert="0.00">der</unclear> <unclear cert="0.00">RÖLGGE</unclear> <unclear cert="0.00">Aradhiekzın</unclear> für <unclear cert="0.22">Sehen</unclear> <unclear cert="0.15">gen</unclear>
@@ -6830,7 +6830,7 @@
       <ab type="ocr" n="2.1">
         <lb facs="#berlin-zentralarchiv-2026_p027_l001"/>= YA <unclear cert="0.21">Me</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p027_l002"/><unclear cert="0.12">Yu</unclear> <unclear cert="0.50">4</unclear> <unclear cert="0.25">EG</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p027_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, d <unclear cert="0.34">us</unclear> ber 1919.
+        <lb facs="#berlin-zentralarchiv-2026_p027_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, <date when="1919-09-25" type="berichtigt">d <unclear cert="0.34">us</unclear> ber 1919.</date>
       </ab>
       <ab type="ocr" n="2.2">
         <lb facs="#berlin-zentralarchiv-2026_p027_l004"/><unclear cert="0.00">er</unclear> <unclear cert="0.00">der</unclear> <unclear cert="0.00">RÖLGGE</unclear> <unclear cert="0.00">Aradhiekzın</unclear> für <unclear cert="0.22">Sehen</unclear> <unclear cert="0.15">gen</unclear>
@@ -7217,7 +7217,7 @@
       </ab>
       <ab type="ocr" n="11.1">
         <lb facs="#berlin-zentralarchiv-2026_p032_l026"/>fachem Rahmen.
-        <lb facs="#berlin-zentralarchiv-2026_p032_l027"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10">10. Mai 1918</date>
+        <lb facs="#berlin-zentralarchiv-2026_p032_l027"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10" type="nebendatum">10. Mai 1918</date>
         <lb facs="#berlin-zentralarchiv-2026_p032_l028"/>len und von der Polizei wieder aufgefunden worden war.
         <lb facs="#berlin-zentralarchiv-2026_p032_l029"/>Nachricht erbeten, wenn das Bild irgendwo auftaucht, an
         <lb facs="#berlin-zentralarchiv-2026_p032_l030"/>irektion des Kaiser-Friedrich-Museums, Berlin.
@@ -7340,7 +7340,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p033_l046"/><unclear cert="0.23">tachem</unclear> Rahmen.
       </ab>
       <ab type="ocr" n="25.1">
-        <lb facs="#berlin-zentralarchiv-2026_p033_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10">10. Mai 1918</date>
+        <lb facs="#berlin-zentralarchiv-2026_p033_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10" type="nebendatum">10. Mai 1918</date>
         <lb facs="#berlin-zentralarchiv-2026_p033_l048"/>in und von der Polizei wieder aufgefunden worden war.
         <lb facs="#berlin-zentralarchiv-2026_p033_l049"/>Nachricht erbeten, wenn das Bild irgendwo auftaucht, an
         <lb facs="#berlin-zentralarchiv-2026_p033_l050"/>tektion des Kaiser-Friedrich-Museums, Berlin.
@@ -7445,7 +7445,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p034_l046"/><unclear cert="0.23">tachem</unclear> Rahmen.
       </ab>
       <ab type="ocr" n="25.1">
-        <lb facs="#berlin-zentralarchiv-2026_p034_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10">10. Mai 1918</date>
+        <lb facs="#berlin-zentralarchiv-2026_p034_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10" type="nebendatum">10. Mai 1918</date>
         <lb facs="#berlin-zentralarchiv-2026_p034_l048"/>in und von der Polizei wieder aufgefunden worden war.
         <lb facs="#berlin-zentralarchiv-2026_p034_l049"/>Nachricht erbeten, wenn das Bild irgendwo auftaucht, an
         <lb facs="#berlin-zentralarchiv-2026_p034_l050"/>tektion des Kaiser-Friedrich-Museums, Berlin.
@@ -7954,7 +7954,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p042_l002"/>Vereinigten Staaten war <unclear cert="0.00">Kir</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p042_l003"/>ichon durch <unclear cert="0.42">dasSicherheits«</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p042_l004"/><unclear cert="0.40">vorrichtungsgefeg</unclear> vom da
-        <lb facs="#berlin-zentralarchiv-2026_p042_l005"/><date when="1893-03-02">2. März 1893</date> bejtimmt
+        <lb facs="#berlin-zentralarchiv-2026_p042_l005"/><date when="1893-03-02" type="nebendatum">2. März 1893</date> bejtimmt
         <lb facs="#berlin-zentralarchiv-2026_p042_l006"/>worden, daß am 1. Au-
         <lb facs="#berlin-zentralarchiv-2026_p042_l007"/><unclear cert="0.22">auit</unclear> 1900, aifo innerhalb
         <lb facs="#berlin-zentralarchiv-2026_p042_l008"/>fieben Jahren, alle Zoto
@@ -8053,7 +8053,7 @@
       </ab>
       <ab type="ocr" n="20.1">
         <lb facs="#berlin-zentralarchiv-2026_p042_l081"/><unclear cert="0.00">Pu0.18</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p042_l082"/><unclear cert="0.11">‚ÖHAAMBURG,</unclear> den <date when="1919-10-20">20. Oktober 1919.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p042_l082"/><unclear cert="0.11">‚ÖHAAMBURG,</unclear> den <date when="1919-10-29" type="berichtigt">20. Oktober 1919.</date>
       </ab>
       <ab type="ocr" n="21.1">
         <lb facs="#berlin-zentralarchiv-2026_p042_l083"/>3% Museum für Kunst und Gewerbe, Steintorplatz.
@@ -8114,7 +8114,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p043_l002"/>Vereinigten Staaten war
         <lb facs="#berlin-zentralarchiv-2026_p043_l003"/><unclear cert="0.11">ichon</unclear> durch <unclear cert="0.23">dasSicherheits»</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p043_l004"/><unclear cert="0.41">vorrichtunasgeich</unclear> vom
-        <lb facs="#berlin-zentralarchiv-2026_p043_l005"/><date when="1893-03-02">2. März 1893</date> beitimmt
+        <lb facs="#berlin-zentralarchiv-2026_p043_l005"/><date when="1893-03-02" type="nebendatum">2. März 1893</date> beitimmt
         <lb facs="#berlin-zentralarchiv-2026_p043_l006"/>worden, <unclear cert="0.40">daß</unclear> am 1. Au-
         <lb facs="#berlin-zentralarchiv-2026_p043_l007"/><unclear cert="0.00">aut</unclear> 1900, alfo innerhalb
         <lb facs="#berlin-zentralarchiv-2026_p043_l008"/><unclear cert="0.31">lieben</unclear> Jahren, alle <unclear cert="0.00">Lot»</unclear>
@@ -9231,13 +9231,13 @@
         <lb facs="#berlin-zentralarchiv-2026_p055_l023"/><unclear cert="0.20">IE,</unclear> erfuche ich meinem Konto zu <unclear cert="0.34">belaften.</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p055_l024"/>— Bon dem mir <unclear cert="0.00">geteilten</unclear> Betrage <unclear cert="0.00">werde'ich</unclear> 50% durch Einlieferung
         <lb facs="#berlin-zentralarchiv-2026_p055_l025"/>[A <unclear cert="0.08">en</unclear> 1. Suli 190
-        <lb facs="#berlin-zentralarchiv-2026_p055_l026"/><unclear cert="0.34">5"</unclear> Deutfcher <unclear cert="0.01">Weichsanleihe</unclear> mit <unclear cert="0.46">Sinsfcheinen</unclear> fällig <unclear cert="0.00">r</unclear> <date when="1920-04-01"><unclear cert="0.36">1.</unclear> April 1920</date> folg.
+        <lb facs="#berlin-zentralarchiv-2026_p055_l026"/><unclear cert="0.34">5"</unclear> Deutfcher <unclear cert="0.01">Weichsanleihe</unclear> mit <unclear cert="0.46">Sinsfcheinen</unclear> fällig <unclear cert="0.00">r</unclear> <date when="1920-04-01" type="nebendatum"><unclear cert="0.36">1.</unclear> April 1920</date> folg.
         <lb facs="#berlin-zentralarchiv-2026_p055_l027"/><unclear cert="0.41">mauerungsj</unclear> <unclear cert="0.41">einen</unclear> begleichen.
         <lb facs="#berlin-zentralarchiv-2026_p055_l028"/>„Den bar zu bezahlenden <unclear cert="0.17">Keftbetrag</unclear> <unclear cert="0.48">N</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p055_l029"/><unclear cert="0.21">H</unclear> erfuche ich meinem Konto zu <unclear cert="0.41">belajten</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p055_l030"/>f <unclear cert="0.41">werde</unclear> ich gemäß noch folgender näherer Weifung beza
         <lb facs="#berlin-zentralarchiv-2026_p055_l031"/><unclear cert="0.20">af</unclear> | <unclear cert="0.02">erde</unclear> ich dadurch bezahlen, da <unclear cert="0.38">ich...</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p055_l032"/>m <unclear cert="0.25">a</unclear> <unclear cert="0.26">nn</unclear> <unclear cert="0.14">De</unclear> <date when="1919-11"><unclear cert="0.39">November</unclear> 1919.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p055_l032"/>m <unclear cert="0.25">a</unclear> <unclear cert="0.26">nn</unclear> <unclear cert="0.14">De</unclear> <date when="1919-11" type="nebendatum"><unclear cert="0.39">November</unclear> 1919.</date>
         <lb facs="#berlin-zentralarchiv-2026_p055_l033"/><unclear cert="0.31">Vorname,</unclear> Samilienname und Stand: .
         <lb facs="#berlin-zentralarchiv-2026_p055_l034"/>1490279720920 <unclear cert="0.00">;4</unclear> <unclear cert="0.44">u</unclear> <unclear cert="0.03">EA</unclear> (bei Srauen <unclear cert="0.49">außerdem</unclear> Geburtsname)
       </ab>
@@ -11020,7 +11020,7 @@
       <ab type="ocr" n="13.4">
         <lb facs="#berlin-zentralarchiv-2026_p070_l029"/>6649. <unclear cert="0.38">Zune</unclear> platz 6
         <lb facs="#berlin-zentralarchiv-2026_p070_l030"/><unclear cert="0.24">2</unclear> <unclear cert="0.37">442926,</unclear> 2.0.0.0 <unclear cert="0.33">Melthestraße</unclear> 8.
-        <lb facs="#berlin-zentralarchiv-2026_p070_l031"/><unclear cert="0.00">er</unclear> Auf <unclear cert="0.20">Grund</unclear> meiner. <unclear cert="0.48">Mitteilung</unclear> vom <date when="1919-12-11">11. Dezember 1919.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p070_l031"/><unclear cert="0.00">er</unclear> Auf <unclear cert="0.20">Grund</unclear> meiner. <unclear cert="0.48">Mitteilung</unclear> vom <date when="1919-12-11" type="nebendatum">11. Dezember 1919.</date>
         <lb facs="#berlin-zentralarchiv-2026_p070_l032"/>en <unclear cert="0.46">aus</unclear> Gold und Bliber, Gemmen, <unclear cert="0.02">B.</unclear> <unclear cert="0.00">1.</unclear> <unclear cert="0.42">1415623</unclear> - ist die Ihnen <unclear cert="0.19">gehörende</unclear> <unclear cert="0.00">Sammlung</unclear> von
       </ab>
       <ab type="ocr" n="14.1">
@@ -12440,7 +12440,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p087_l038"/>diefes <unclear cert="0.00">Zeichen</unclear> anzugeben.)
       </ab>
       <ab type="ocr" n="19.1" rend="rotate(180deg)">
-        <lb facs="#berlin-zentralarchiv-2026_p087_l039"/>Berlin © 2, den <date when="1918-12-23">23. Dezember 1918.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p087_l039"/>Berlin © 2, den <date when="1918-12-23" type="nebendatum">23. Dezember 1918.</date>
         <lb facs="#berlin-zentralarchiv-2026_p087_l040"/><unclear cert="0.14">ofterftr.</unclear> <unclear cert="0.02">13/15a</unclear> IT.
       </ab>
       <ab type="ocr" n="20.1">
@@ -12510,7 +12510,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p088_l012"/><unclear cert="0.44">A</unclear>
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-2026_p088_l013"/>Am <date when="1921-09-21">21. September 1921</date> ist in der Landesbibliothek zu
+        <lb facs="#berlin-zentralarchiv-2026_p088_l013"/>Am <date when="1921-09-27" type="berichtigt">21. September 1921</date> ist in der Landesbibliothek zu
         <lb facs="#berlin-zentralarchiv-2026_p088_l014"/>Weimar ein schwerer Einbruchsdiebstahl begangen worden.
         <lb facs="#berlin-zentralarchiv-2026_p088_l015"/>Es sind dabei folgende Kunstgegenstände gestohlen worden:
       </ab>
@@ -12578,7 +12578,7 @@
       <ab type="ocr" n="5.1" rend="rotate(180deg)">
         <lb facs="#berlin-zentralarchiv-2026_p089_l008"/><unclear cert="0.15">I</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p089_l009"/><unclear cert="0.47">Vorftehende</unclear> Beglaubifte <unclear cert="0.30">Abfhrift</unclear> der <unclear cert="0.19">Beiceinigu</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p089_l010"/><date when="1918-12-23">23. Dezember 1918</date> wird /
+        <lb facs="#berlin-zentralarchiv-2026_p089_l010"/><date when="1918-12-23" type="nebendatum">23. Dezember 1918</date> wird /
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-2026_p089_l011"/><unclear cert="0.24">ii</unclear> HAMBURG, den <date when="1921-11-09">9. November 1921.</date>
@@ -12679,7 +12679,7 @@
       </ab>
       <ab type="ocr" n="7.1" rend="rotate(180deg)">
         <lb facs="#berlin-zentralarchiv-2026_p090_l007"/><unclear cert="0.45">Vorftehende</unclear> <unclear cert="0.24">Deglaubifte</unclear> <unclear cert="0.10">Adfhrift</unclear> der Beiheinigung <unclear cert="0.06">infagtennamtes</unclear> Berlin dom
-        <lb facs="#berlin-zentralarchiv-2026_p090_l008"/><date when="1918-12-23">23. Dezember 1918</date> wird /
+        <lb facs="#berlin-zentralarchiv-2026_p090_l008"/><date when="1918-12-23" type="nebendatum">23. Dezember 1918</date> wird /
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-2026_p090_l009"/><unclear cert="0.00">aapangjvaanag,</unclear> <unclear cert="0.15">ER</unclear> <unclear cert="0.29">4</unclear>
@@ -12703,7 +12703,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p090_l019"/>Nr. 10 des <unclear cert="0.38">Berzeihnif</unclear> <unclear cert="0.30">es.</unclear> <unclear cert="0.23">j</unclear> <unclear cert="0.43">Kalenderjahr</unclear> 1919.
       </ab>
       <ab type="ocr" n="13.1" rend="rotate(180deg)">
-        <lb facs="#berlin-zentralarchiv-2026_p090_l020"/>Berlin C 2, den <date when="1918-12-23">23. Dezember 1918.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p090_l020"/>Berlin C 2, den <date when="1918-12-23" type="nebendatum">23. Dezember 1918.</date>
         <lb facs="#berlin-zentralarchiv-2026_p090_l021"/><unclear cert="0.36">ofterftr.</unclear> <unclear cert="0.00">13/158</unclear> 11.
         <lb facs="#berlin-zentralarchiv-2026_p090_l022"/>wird gebeten, bei Beantwortungen
       </ab>

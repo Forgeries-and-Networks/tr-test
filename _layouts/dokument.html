@@ -34,7 +34,7 @@ layout: default
         <button type="button" class="knopf klein" data-zoom="passen">{{ t.einpassen }}</button>
         <span class="werkzeug-info" id="bildinfo"></span>
       </div>
-      <div class="buehne" id="buehne" tabindex="0" aria-label="{{ t.buehne_label }}">
+      <div class="buehne" id="buehne" tabindex="0" role="group" aria-label="{{ t.buehne_label }}">
         <div class="blatt" id="blatt">
           <img id="blattbild" alt="">
           <div class="zonen" id="zonen"></div>
@@ -52,7 +52,9 @@ layout: default
         <button type="button" class="knopf klein" id="vor" aria-label="{{ t.naechste }}">›</button>
         <label class="schalter"><input type="checkbox" id="unsicher" checked> {{ t.unsichere }}</label>
       </div>
+      <p class="nur-sr" id="meldung" role="status"></p>
       <div class="seitenangaben" id="seitenangaben"></div>
+      <p class="nur-sr">{{ t.zeilen_hilfe }}</p>
       <div class="transkription" id="transkription" lang="de">
         <p class="lade" lang="{{ page.lang }}">{{ t.lade }}</p>
       </div>

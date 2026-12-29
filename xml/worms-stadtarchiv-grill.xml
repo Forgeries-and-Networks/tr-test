@@ -35,7 +35,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -51,7 +51,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -1287,7 +1287,7 @@
         <lb facs="#worms-stadtarchiv-grill_p001_l004"/>die zu Aschaffenburg aus
         <lb facs="#worms-stadtarchiv-grill_p001_l005"/>der graphischen Sammlung
         <lb facs="#worms-stadtarchiv-grill_p001_l006"/>in der Nacht vom 21. auf
-        <lb facs="#worms-stadtarchiv-grill_p001_l007"/>99. <date when="1932-06">Juni 1932</date> gestohlen
+        <lb facs="#worms-stadtarchiv-grill_p001_l007"/><date when="1932-06-22" type="berichtigt">99. Juni 1932</date> gestohlen
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#worms-stadtarchiv-grill_p001_l008"/>worden sind.
@@ -2002,7 +2002,7 @@
         <lb facs="#worms-stadtarchiv-grill_p005_l051"/>Größe: H, 376, Br. 260,
       </ab>
       <ab type="ocr" n="12.1">
-        <lb facs="#worms-stadtarchiv-grill_p005_l052"/>. <date when="1939-08-13">13. Aug. 1939</date>
+        <lb facs="#worms-stadtarchiv-grill_p005_l052"/>. <date when="1932-08-19" type="berichtigt">13. Aug. 1939</date>
         <lb facs="#worms-stadtarchiv-grill_p005_l053"/>HAMBURG 5, den <date when="1932-07-05">5. Juli 1932.</date>
         <lb facs="#worms-stadtarchiv-grill_p005_l054"/>Steinthorplatz.
       </ab>

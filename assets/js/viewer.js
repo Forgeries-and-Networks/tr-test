@@ -6,6 +6,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var leiste = $("leiste"), buehne = $("buehne"), blatt = $("blatt"), bild = $("blattbild"), zonenEl = $("zonen");
   var trans = $("transkription"), angaben = $("seitenangaben"), nrInput = $("seitennr"), gesamtEl = $("seitengesamt");
+  var meldung = $("meldung"), unsicherWahl = $("unsicher");
   var mitBild = window.SITE ? window.SITE.faksimile !== false : true;
   if (!mitBild) root.classList.add("ohne-bild");
 
@@ -16,6 +17,7 @@
 
   var daten = null, index = 0, aktiveZeile = null;
   var ansicht = { s: 1, x: 0, y: 0, eingepasst: true };
+  var gestapelt = window.matchMedia("(max-width: 960px)");  // Bild über dem Text, die Seite selbst scrollt
 
   function seiteAusHash() {
     var m = /seite-(\d+)/.exec(window.location.hash);
@@ -24,6 +26,12 @@
 
   /* ---------- Faksimile: Zoom und Verschieben ---------- */
   function anwenden() {
+    // Ein Rand des Bildes bleibt immer sichtbar
+    var rand = 60, bw = blatt.offsetWidth * ansicht.s, bh = blatt.offsetHeight * ansicht.s;
+    ansicht.x = Math.max(rand - bw, Math.min(buehne.clientWidth - rand, ansicht.x));
+    ansicht.y = Math.max(rand - bh, Math.min(buehne.clientHeight - rand, ansicht.y));
+    // Vergrößert gehört die Berührung dem Bild, eingepasst scrollt sie die Seite (siehe site.css)
+    buehne.classList.toggle("vergroessert", !ansicht.eingepasst);
     blatt.style.transform = "translate(" + ansicht.x + "px," + ansicht.y + "px) scale(" + ansicht.s + ")";
     blatt.style.setProperty("--inv", (1 / ansicht.s).toFixed(3));
     $("bildinfo").textContent = Math.round(ansicht.s * 100) + " %";
@@ -53,6 +61,7 @@
     });
   });
   buehne.addEventListener("wheel", function (e) {
+    if (gestapelt.matches && ansicht.eingepasst && !e.ctrlKey) return;
     e.preventDefault();
     var r = buehne.getBoundingClientRect();
     zoomUm(e.deltaY < 0 ? 1.12 : 1 / 1.12, e.clientX - r.left, e.clientY - r.top);
@@ -62,35 +71,82 @@
     zoomUm(1.6, e.clientX - r.left, e.clientY - r.top);
   });
   buehne.addEventListener("keydown", function (e) {
-    if (e.key === "+" || e.key === "=") { zoomUm(1.25); e.preventDefault(); }
-    else if (e.key === "-") { zoomUm(0.8); e.preventDefault(); }
-    else if (e.key === "0") { einpassen(); e.preventDefault(); }
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var weg = { ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key];
+    if (e.key === "+" || e.key === "=") zoomUm(1.25);
+    else if (e.key === "-") zoomUm(0.8);
+    else if (e.key === "0") einpassen();
+    else if (weg && !ansicht.eingepasst) {
+      ansicht.x += weg[0] * 80; ansicht.y += weg[1] * 80;
+      anwenden();
+    } else return;
+    e.preventDefault();
+    e.stopPropagation();
   });
-  var zug = null;
+
+  /* Ziehen mit einem Zeiger, Zoomen mit zwei Fingern */
+  var zeiger = {}, zug = null, griff = null;
+  function finger() { return Object.keys(zeiger).map(function (id) { return zeiger[id]; }); }
+  function neuerZug(z, bewegt) {
+    zug = { x: z.x, y: z.y, ox: ansicht.x, oy: ansicht.y, bewegt: bewegt, nurTippen: z.touch && ansicht.eingepasst };
+  }
+  function neuerGriff() {
+    var f = finger(), r = buehne.getBoundingClientRect();
+    return { abstand: Math.hypot(f[0].x - f[1].x, f[0].y - f[1].y) || 1,
+      x: (f[0].x + f[1].x) / 2 - r.left, y: (f[0].y + f[1].y) / 2 - r.top };
+  }
   buehne.addEventListener("pointerdown", function (e) {
     if (e.button !== 0) return;
-    zug = { x: e.clientX, y: e.clientY, ox: ansicht.x, oy: ansicht.y, bewegt: false };
+    zeiger[e.pointerId] = { x: e.clientX, y: e.clientY, touch: e.pointerType === "touch" };
     buehne.setPointerCapture(e.pointerId);
+    var f = finger();
+    if (f.length === 1) neuerZug(f[0], false);
+    else if (f.length === 2) { zug = null; griff = neuerGriff(); }
   });
   buehne.addEventListener("pointermove", function (e) {
+    var z = zeiger[e.pointerId];
+    if (!z) return;
+    z.x = e.clientX; z.y = e.clientY;
+    if (griff) {
+      var g = neuerGriff();
+      ansicht.x += g.x - griff.x; ansicht.y += g.y - griff.y;
+      zoomUm(g.abstand / griff.abstand, g.x, g.y);
+      griff = g;
+      return;
+    }
     if (!zug) return;
-    var dx = e.clientX - zug.x, dy = e.clientY - zug.y;
-    if (Math.abs(dx) + Math.abs(dy) > 3) { zug.bewegt = true; buehne.classList.add("zieht"); }
+    var dx = z.x - zug.x, dy = z.y - zug.y;
+    if (Math.abs(dx) + Math.abs(dy) > (z.touch ? 10 : 3)) zug.bewegt = true;
+    if (!zug.bewegt || zug.nurTippen) return;
+    buehne.classList.add("zieht");
     ansicht.x = zug.ox + dx; ansicht.y = zug.oy + dy; ansicht.eingepasst = false;
     anwenden();
   });
-  function zugEnde(e) {
-    if (!zug) return;
-    var warKlick = !zug.bewegt;
+  function zeigerEnde(e) {
+    if (!zeiger[e.pointerId]) return;
+    delete zeiger[e.pointerId];
+    var f = finger(), warKlick = zug && !zug.bewegt && e.type === "pointerup";
+    if (griff) {
+      griff = f.length === 2 ? neuerGriff() : null;
+      zug = null;
+      if (f.length === 1) neuerZug(f[0], true);
+      return;
+    }
     zug = null;
     buehne.classList.remove("zieht");
-    if (warKlick && e.type === "pointerup") {
+    if (warKlick) {
       var z = document.elementsFromPoint(e.clientX, e.clientY).filter(function (el) { return el.classList.contains("zone"); })[0];
       if (z) aktiviere(parseInt(z.getAttribute("data-z"), 10), { textScrollen: true });
     }
   }
-  buehne.addEventListener("pointerup", zugEnde);
-  buehne.addEventListener("pointercancel", zugEnde);
+  buehne.addEventListener("pointerup", zeigerEnde);
+  buehne.addEventListener("pointercancel", zeigerEnde);
+  // Zwei Finger zoomen das Faksimile, nicht die Seite
+  ["touchstart", "touchmove"].forEach(function (art) {
+    buehne.addEventListener(art, function (e) {
+      if (e.touches.length > 1 && e.cancelable) e.preventDefault();
+    }, { passive: false });
+  });
   window.addEventListener("resize", function () { if (ansicht.eingepasst) einpassen(); });
 
   function zoneSichtbar(zone) {
@@ -128,25 +184,50 @@
       var k = teil.cert !== null && teil.cert !== undefined ? Math.round(teil.cert * 100) : null;
       h = '<span class="unsicher"' + (k !== null ? ' title="' + TEI.html(TEI.t("konf", k)) + '"' : "") + ">" + h + "</span>";
     }
-    if (teil.when) h = '<time datetime="' + TEI.html(teil.when) + '" title="' + TEI.html(TEI.t("datum_title", TEI.datum(teil.when))) + '">' + h + "</time>";
+    if (teil.when) {
+      var art = { berichtigt: "datum_berichtigt", nebendatum: "datum_nebendatum" }[teil.datumsart] || "datum_title";
+      h = '<time datetime="' + TEI.html(teil.when) + '" title="' + TEI.html(TEI.t(art, TEI.datum(teil.when))) + '">' + h + "</time>";
+    }
     return h;
   }
-  function zeileHTML(zeile) {
-    var bereiche = suchMuster.length ? TEI.treffer(zeile.text, suchMuster, unscharf) : [];
-    var pos = 0, out = "";
+  /* bereiche: Suchtreffer innerhalb der Zeile. Ohne unsichere Wörter steht an ihrer Stelle „[…]“;
+     Wörter mit Suchtreffer bleiben sichtbar. */
+  function zeileHTML(zeile, bereiche, mitUnsicheren) {
+    var pos = 0, out = "", weg = 0, luecke = "";
+    function auslassung() {
+      if (weg) out += '<span class="ausgelassen" title="' + TEI.html(TEI.n(weg, "ausgelassen")) + '">[…]</span>';
+      out += luecke;
+      weg = 0; luecke = "";
+    }
     zeile.teile.forEach(function (teil) {
-      var start = pos, ende = pos + teil.text.length, inhalt = "", c = start;
+      var start = pos, ende = pos + teil.text.length, inhalt = "", c = start, getroffen = false;
+      pos = ende;
       bereiche.forEach(function (b) {
-        var a = Math.max(b[0], start), e = Math.min(b[1], ende);
-        if (a >= e || a < c) return;
+        var a = Math.max(b[0], c), e = Math.min(b[1], ende);
+        if (a >= e) return;
+        getroffen = true;
         inhalt += TEI.html(teil.text.slice(c - start, a - start)) + "<mark>" + TEI.html(teil.text.slice(a - start, e - start)) + "</mark>";
         c = e;
       });
-      inhalt += TEI.html(teil.text.slice(c - start));
-      out += teilHTML(teil, inhalt);
-      pos = ende;
+      if (!mitUnsicheren && teil.unsicher && !getroffen) { weg++; luecke = ""; return; }
+      if (weg && !teil.text.trim()) { luecke = teil.text; return; }  // Leerraum zwischen zwei Auslassungen
+      auslassung();
+      out += teilHTML(teil, inhalt + TEI.html(teil.text.slice(c - start)));
     });
-    return { html: out, treffer: bereiche.length };
+    auslassung();
+    return out;
+  }
+
+  function schreibeText() {
+    var s = daten.seiten[index], th = "";
+    if (!s.zeilen.length) th = '<p class="leerseite" lang="' + TEI.lang + '">' + TEI.html(TEI.t("leer")) + "</p>";
+    var jeZeile = TEI.aufZeilen(s, suchMuster.length ? TEI.treffer(TEI.seitenText(s), suchMuster, unscharf) : []);
+    s.zeilen.forEach(function (z, zi) {
+      var cls = "z" + (z.absatz && zi > 0 ? " absatz" : "") + (z.zone && z.zone.cert !== null && z.zone.cert < 0.5 ? " schwach" : "");
+      th += '<span class="' + cls + '" data-z="' + zi + '" tabindex="' + (zi === 0 ? 0 : -1) + '">' +
+        zeileHTML(z, jeZeile[zi], unsicherWahl.checked) + "</span>";
+    });
+    trans.innerHTML = th;
   }
 
   function zeigeSeite(i, opts) {
@@ -178,6 +259,7 @@
       bild.src = s.surface.bild;
     }
     var zh = "";
+    var fokusImText = trans.contains(document.activeElement);
     s.zeilen.forEach(function (z, zi) {
       if (!z.zone) return;
       var W = z.zone.surface.breite, H = z.zone.surface.hoehe;
@@ -187,31 +269,26 @@
     zonenEl.innerHTML = zh;
 
     // Text
-    var th = "", trefferZahl = 0;
-    if (!s.zeilen.length) {
-      th = '<p class="leerseite" lang="' + TEI.lang + '">' + TEI.html(TEI.t("leer")) + "</p>";
-    }
-    s.zeilen.forEach(function (z, zi) {
-      var r = zeileHTML(z);
-      trefferZahl += r.treffer;
-      var cls = "z" + (z.absatz && zi > 0 ? " absatz" : "") + (z.zone && z.zone.cert !== null && z.zone.cert < 0.5 ? " schwach" : "");
-      th += '<span class="' + cls + '" data-z="' + zi + '">' + (r.html || "&nbsp;") + "</span>";
-    });
-    trans.innerHTML = th;
+    schreibeText();
     trans.scrollTop = 0;
+    if (fokusImText) fokussiereZeile(0);
 
     // Angaben
     var a = [];
     a.push("<span>" + TEI.t("seite_von", index + 1, daten.seiten.length) + "</span>");
     if (s.cert !== null) a.push("<span>" + TEI.t("konf", Math.round(s.cert * 100)) + "</span>");
     if (s.daten.length) a.push("<span>" + TEI.t("daten", s.daten.map(TEI.datum).join(", ")) + "</span>");
-    if (suchQ) {
-      var tk = trefferZahl === 0 ? "treffer_0" : trefferZahl === 1 ? "treffer_1" : "treffer_n";
+    var ansage = TEI.t("seite_von", index + 1, daten.seiten.length);
+    if (suchMuster.length) {
+      var gefunden = TEI.alleTreffer(TEI.seitenText(s), suchMuster, unscharf), trefferZahl = gefunden ? gefunden.length : 0;
+      var tk = trefferZahl > 1 ? "treffer_n" : trefferZahl === 1 ? "treffer_1" : trans.querySelector("mark") ? "treffer_teil" : "treffer_0";
+      ansage += ". " + TEI.t(tk, suchQ, trefferZahl);
       a.push('<span class="suchhinweis">' + TEI.html(TEI.t(tk, suchQ, trefferZahl)) +
         (trefferSeiten.length ? ' <button type="button" class="textknopf" id="naechster">' + TEI.t("naechste_trefferseite") + "</button>" : "") +
         ' <a class="textknopf" href="' + window.location.pathname + "#seite-" + (index + 1) + '">' + TEI.t("hervorhebung_weg") + "</a></span>");
     }
     angaben.innerHTML = a.join("");
+    meldung.textContent = ansage;
     var nb = $("naechster");
     if (nb) nb.addEventListener("click", naechsteTrefferseite);
     var erste = trans.querySelector("mark");
@@ -220,30 +297,55 @@
 
   function aktiviere(zi, opts) {
     opts = opts || {};
-    trans.querySelectorAll(".z.aktiv").forEach(function (e) { e.classList.remove("aktiv"); });
+    trans.querySelectorAll(".z.aktiv").forEach(function (e) { e.classList.remove("aktiv"); e.removeAttribute("aria-current"); });
     zonenEl.querySelectorAll(".zone.aktiv").forEach(function (e) { e.classList.remove("aktiv"); });
     if (zi === aktiveZeile && !opts.erzwingen) { aktiveZeile = null; return; }
     aktiveZeile = zi;
     var z = trans.querySelector('.z[data-z="' + zi + '"]'), zone = zonenEl.querySelector('.zone[data-z="' + zi + '"]');
-    if (z) { z.classList.add("aktiv"); if (opts.textScrollen) scrolleIn(z, trans, true); }
+    if (z) { z.classList.add("aktiv"); z.setAttribute("aria-current", "true"); if (opts.textScrollen) scrolleIn(z, trans, true); }
     if (zone) { zone.classList.add("aktiv"); zoneSichtbar(daten.seiten[index].zeilen[zi].zone); }
   }
 
+  /* Zeile und Bildausschnitt gehören zusammen: Zeigen oder Fokus hebt die Zone hervor, Klick oder Enter
+     markiert sie. Nur eine Zeile ist mit Tab erreichbar, Pfeil auf und ab wechselt die Zeile. */
+  function zeigeZone(z) {
+    zonenEl.querySelectorAll(".zone.hover").forEach(function (el) { el.classList.remove("hover"); });
+    var zone = z && zonenEl.querySelector('.zone[data-z="' + z.getAttribute("data-z") + '"]');
+    if (zone) zone.classList.add("hover");
+  }
+  function fokussiereZeile(zi) {
+    var zeilen = trans.querySelectorAll(".z"), z = zeilen[Math.max(0, Math.min(zi, zeilen.length - 1))];
+    if (!z) return;
+    zeilen.forEach(function (el) { el.tabIndex = el === z ? 0 : -1; });
+    z.focus();
+  }
   trans.addEventListener("click", function (e) {
     var z = e.target.closest(".z");
-    if (z) aktiviere(parseInt(z.getAttribute("data-z"), 10));
+    if (!z || String(window.getSelection())) return;  // Text markieren ist kein Klick
+    aktiviere(parseInt(z.getAttribute("data-z"), 10));
   });
-  trans.addEventListener("mouseover", function (e) {
+  trans.addEventListener("keydown", function (e) {
     var z = e.target.closest(".z");
-    zonenEl.querySelectorAll(".zone.hover").forEach(function (el) { el.classList.remove("hover"); });
-    if (z) {
-      var zone = zonenEl.querySelector('.zone[data-z="' + z.getAttribute("data-z") + '"]');
-      if (zone) zone.classList.add("hover");
-    }
+    if (!z || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var zi = parseInt(z.getAttribute("data-z"), 10);
+    if (e.key === "ArrowDown") fokussiereZeile(zi + 1);
+    else if (e.key === "ArrowUp") fokussiereZeile(zi - 1);
+    else if (e.key === "Home") fokussiereZeile(0);
+    else if (e.key === "End") fokussiereZeile(Infinity);
+    else if (e.key === "Enter" || e.key === " ") aktiviere(zi);
+    else return;
+    e.preventDefault();
   });
-  trans.addEventListener("mouseleave", function () {
-    zonenEl.querySelectorAll(".zone.hover").forEach(function (el) { el.classList.remove("hover"); });
+  trans.addEventListener("focusin", function (e) {
+    var z = e.target.closest(".z");
+    if (!z) return;
+    trans.querySelectorAll('.z[tabindex="0"]').forEach(function (el) { el.tabIndex = -1; });
+    z.tabIndex = 0;
+    zeigeZone(z);
   });
+  trans.addEventListener("focusout", function () { zeigeZone(null); });
+  trans.addEventListener("mouseover", function (e) { zeigeZone(e.target.closest(".z")); });
+  trans.addEventListener("mouseleave", function () { zeigeZone(null); });
 
   /* ---------- Navigation ---------- */
   var trefferSeiten = [];
@@ -251,6 +353,7 @@
     if (!trefferSeiten.length) return;
     var n = trefferSeiten.filter(function (i) { return i > index; })[0];
     zeigeSeite(n === undefined ? trefferSeiten[0] : n);
+    if ($("naechster")) $("naechster").focus();  // der Knopf wurde neu gezeichnet
   }
   $("zurueck").addEventListener("click", function () { zeigeSeite(index - 1); });
   $("vor").addEventListener("click", function () { zeigeSeite(index + 1); });
@@ -258,13 +361,17 @@
     var n = parseInt(nrInput.value, 10);
     if (!isNaN(n)) zeigeSeite(n - 1);
   });
-  $("unsicher").addEventListener("change", function (e) {
-    trans.classList.toggle("ohne-unsicher", !e.target.checked);
+  unsicherWahl.addEventListener("change", function () {
+    if (!daten) return;
+    var oben = trans.scrollTop, aktiv = aktiveZeile;
+    schreibeText();
+    trans.scrollTop = oben;
+    if (aktiv !== null) aktiviere(aktiv, { erzwingen: true });
   });
   document.addEventListener("keydown", function (e) {
     var t = e.target;
     if (t && (t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA")) return;
-    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
     if (e.key === "ArrowLeft") { zeigeSeite(index - 1); e.preventDefault(); }
     else if (e.key === "ArrowRight") { zeigeSeite(index + 1); e.preventDefault(); }
   });
@@ -280,7 +387,7 @@
     nrInput.max = d.seiten.length;
     if (suchMuster.length) {
       d.seiten.forEach(function (s, i) {
-        if (TEI.treffer(TEI.seitenText(s), suchMuster, unscharf).length) trefferSeiten.push(i);
+        if (TEI.alleTreffer(TEI.seitenText(s), suchMuster, unscharf)) trefferSeiten.push(i);
       });
     }
     var lh = "";
@@ -288,7 +395,8 @@
       var hat = trefferSeiten.indexOf(i) >= 0;
       lh += '<li><button type="button" data-i="' + i + '"' + (hat ? ' class="hat-treffer"' : "") +
         ' aria-label="' + TEI.t("seite_n", i + 1) + (hat ? TEI.t("mit_treffer") : "") + '">' +
-        (mitBild && s.surface && s.surface.vorschau ? '<img src="' + s.surface.vorschau + '" alt="" loading="lazy">' : "") +
+        (mitBild && s.surface && s.surface.vorschau ? '<img src="' + s.surface.vorschau + '" alt="" loading="lazy" width="90" height="' +
+          Math.round(90 * s.surface.hoehe / s.surface.breite) + '">' : "") +
         "<span>" + (i + 1) + "</span></button></li>";
     });
     leiste.innerHTML = lh;

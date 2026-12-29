@@ -1,0 +1,88 @@
+{
+ "berlin-verwaltungsakten": [
+  {"seite": 1, "text": "15,.Juni 1942", "when": "1942-06-15"},
+  {"seite": 1, "text": "15.Juli 194°", "when": "1944-07-15"},
+  {"seite": 2, "text": "5,Juni 1942", "when": "1942-06-15"}
+ ],
+ "berlin-zentralarchiv-2026": [
+  {"seite": 7, "text": "Dezember 1902", "nebendatum": "Wasserrechnung auf der linken Aktenseite"},
+  {"seite": 7, "text": "Januar 1903", "nebendatum": "Wasserrechnung auf der linken Aktenseite"},
+  {"seite": 7, "text": "30. September 1914", "nebendatum": "Wasserrechnung auf der linken Aktenseite"},
+  {"seite": 13, "text": "10. Mai 1910.", "when": "1919-05-10"},
+  {"seite": 26, "text": "d us ber 1919.", "when": "1919-09-25"},
+  {"seite": 27, "text": "d us ber 1919.", "when": "1919-09-25"},
+  {"seite": 32, "text": "10. Mai 1918", "nebendatum": "früherer Diebstahl, im Text erwähnt; das Rundschreiben ist vom 10. Oktober 1919"},
+  {"seite": 33, "text": "10. Mai 1918", "nebendatum": "früherer Diebstahl, im Text erwähnt; das Rundschreiben ist vom 10. Oktober 1919"},
+  {"seite": 34, "text": "10. Mai 1918", "nebendatum": "früherer Diebstahl, im Text erwähnt; das Rundschreiben ist vom 10. Oktober 1919"},
+  {"seite": 42, "text": "2. März 1893", "nebendatum": "Zeitschriftenartikel über Eisenbahnen auf der linken Aktenseite"},
+  {"seite": 42, "text": "20. Oktober 1919.", "when": "1919-10-29"},
+  {"seite": 43, "text": "2. März 1893", "nebendatum": "Zeitschriftenartikel über Eisenbahnen auf der linken Aktenseite"},
+  {"seite": 55, "text": "1. April 1920", "nebendatum": "Zeichnungsschein auf der linken Aktenseite"},
+  {"seite": 55, "text": "November 1919.", "nebendatum": "Zeichnungsschein auf der linken Aktenseite"},
+  {"seite": 70, "text": "11. Dezember 1919.", "nebendatum": "im Text erwähnt; das Schreiben ist vom 7. April 1920"},
+  {"seite": 87, "text": "23. Dezember 1918.", "nebendatum": "Steuerbescheinigung auf der linken Aktenseite"},
+  {"seite": 88, "text": "21. September 1921", "when": "1921-09-27"},
+  {"seite": 89, "text": "23. Dezember 1918", "nebendatum": "Steuerbescheinigung auf der linken Aktenseite"},
+  {"seite": 90, "text": "23. Dezember 1918", "nebendatum": "Steuerbescheinigung auf der linken Aktenseite"},
+  {"seite": 90, "text": "23. Dezember 1918.", "nebendatum": "Steuerbescheinigung auf der linken Aktenseite"}
+ ],
+ "berlin-zentralarchiv-mikrofilme": [
+  {"seite": 4, "text": "99. Dez. 1943", "when": "1943-12-29"},
+  {"seite": 4, "text": "November 1943", "when": "1943-11-12"},
+  {"seite": 6, "text": "15.Dezember 1943", "when": "1943-12-16"},
+  {"seite": 11, "text": "27, Oktober 1942", "when": "1942-10-27"},
+  {"seite": 23, "text": "14. September 1910", "when": "1940-09-14"},
+  {"seite": 30, "text": "»1. Juni 1939", "when": "1939-06-21"},
+  {"seite": 36, "text": "2. Mai 1930", "when": "1939-05-02"},
+  {"seite": 37, "text": "16. Januar 19539", "when": "1939-01-16"},
+  {"seite": 44, "text": "22. Fehrwar 1938", "when": "1938-02-22"},
+  {"seite": 46, "text": "2%. Januar 1938,", "when": "1938-01-24"},
+  {"seite": 47, "text": "1. Dezember 1937", "when": "1937-12-31"},
+  {"seite": 51, "text": "17. Juni 1957", "when": "1937-06-17"},
+  {"seite": 55, "text": "16. Fehruar 19537", "when": "1937-02-16"},
+  {"seite": 56, "text": "5. Februar 1957", "when": "1937-02-03"},
+  {"seite": 56, "text": "29. Januar 1957", "when": "1937-01-29"}
+ ],
+ "essen-stadtarchiv-folkwang": [
+  {"seite": 1, "text": "15. Jurr 1948", "when": "1944-07-15"}
+ ],
+ "mannheim-marchivum-1": [
+  {"seite": 7, "text": "8. Junı 1939", "when": "1939-06-08"},
+  {"seite": 15, "text": "8. September 1944", "when": "1940-09-08"},
+  {"seite": 16, "text": "15.Juni 194", "when": "1942-06-15"},
+  {"seite": 26, "text": "15. Juli 194:", "when": "1944-07-15"}
+ ],
+ "mannheim-marchivum-2": [
+  {"seite": 34, "text": "11. Oktober ‘1919.", "when": "1919-10-11"},
+  {"seite": 115, "text": "Ti. August 1936", "when": "1936-08-14"},
+  {"seite": 116, "text": "Oktober 1929.", "nebendatum": "Auktionskatalog, im Text erwähnt"},
+  {"seite": 117, "text": "11. Septernber 1936", "when": "1936-09-11"},
+  {"seite": 120, "text": "11. Dezemlier 1936", "when": "1936-12-11"},
+  {"seite": 123, "text": "3%. Januar 1937", "when": "1937-01-20"},
+  {"seite": 125, "text": "16. Fehruar 1937", "when": "1937-02-16"},
+  {"seite": 133, "text": "48. Mai 1937,", "when": "1937-05-18"},
+  {"seite": 138, "text": "15. November 1957", "when": "1937-11-13"}
+ ],
+ "nrw-museenverband-1": [
+  {"seite": 2, "text": "Ih. August 1936", "when": "1936-08-14"},
+  {"seite": 3, "text": "Oktober 1929.", "nebendatum": "Auktionskatalog, im Text erwähnt"},
+  {"seite": 5, "text": "8, September 1940", "when": "1940-09-08"},
+  {"seite": 6, "text": "29, August 1939", "when": "1939-08-29"},
+  {"seite": 8, "text": "?. Mai 1939", "when": "1939-05-02"},
+  {"seite": 9, "text": "4. Fehruar 1938", "when": "1938-02-04"},
+  {"seite": 10, "text": "3, August 1943", "when": "1943-08-03"},
+  {"seite": 12, "text": "18, Marz 1958", "when": "1938-03-18"},
+  {"seite": 19, "text": "22, Februar 1938", "when": "1938-02-22"},
+  {"seite": 22, "text": "18, März 1941", "when": "1941-03-18"},
+  {"seite": 27, "text": "15.Februar 1945", "when": "1943-02-15"},
+  {"seite": 34, "text": "Th. August 1936", "when": "1936-08-14"},
+  {"seite": 35, "text": "Oktober 1929.", "nebendatum": "Auktionskatalog, im Text erwähnt"}
+ ],
+ "nuernberg-dka-gutbier": [
+  {"seite": 14, "text": "12 Dezember 1937", "when": "1937-12-18"}
+ ],
+ "worms-stadtarchiv-grill": [
+  {"seite": 1, "text": "99. Juni 1932", "when": "1932-06-22"},
+  {"seite": 5, "text": "13. Aug. 1939", "when": "1932-08-19"}
+ ]
+}

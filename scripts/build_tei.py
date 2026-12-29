@@ -7,10 +7,12 @@ Aufruf:
 
 <ocr-ordner>   enthält pages/<slug>/pNNN.json und faksimile/<slug>/pNNN.jpg
 <metadaten.json> Liste der Bestände mit slug, ort, archiv, bestand, datei …
+               (datumskorrekturen.json wird im selben Ordner gesucht)
 <site-ordner>  Wurzel der Jekyll-Site (xml/, faksimile/, _dokumente/, _data/)
 """
 import datetime
 import json
+import math
 import re
 import shutil
 import sys
@@ -87,6 +89,29 @@ def find_dates(line):
     return result
 
 
+def apply_corrections(toks, spans, corrections):
+    """Berichtigt oder ergänzt Datumsangaben einer Zeile nach datumskorrekturen.json.
+
+    spans: Liste (erstes Token, letztes Token, when). Ergebnis: (…, when, type); type ist None,
+    "berichtigt" (when nach dem Faksimile gesetzt) oder "nebendatum" (gehört nicht zum Rundschreiben).
+    """
+    result = [(ts, te, when, None) for ts, te, when in spans]
+    for c in corrections:
+        ctoks = c["text"].split()
+        for i in range(len(toks) - len(ctoks) + 1):
+            if toks[i:i + len(ctoks)] != ctoks:
+                continue
+            j = i + len(ctoks) - 1
+            hit = [s for s in result if s[0] <= j and s[1] >= i]
+            when = c.get("when") or (hit[0][2] if hit else None)
+            if when is None:
+                raise SystemExit(f"Datumskorrektur ohne Datum: {c}")
+            result = [s for s in result if s not in hit]
+            result.append((i, j, when, "nebendatum" if "nebendatum" in c else "berichtigt"))
+            c["treffer"] = c.get("treffer", 0) + 1
+    return sorted(result)
+
+
 def clean_words(words):
     out = []
     for w in words:
@@ -115,11 +140,11 @@ def group_lines(words):
     return blocks
 
 
-def build_page(div, facs, slug, pg, stats):
+def build_page(div, facs, slug, pg, stats, corrections):
     n = pg["page"]
     sid = f"{slug}_p{n:03d}"
     words = clean_words(pg["words"])
-    conf = round(sum(w["c"] for w in words) / len(words) / 100, 2) if words else 0
+    conf = round(math.fsum(w["c"] for w in words) / len(words) / 100, 2) if words else 0
     surface = sub(facs, "surface", xml_id=sid, n=n, ulx=0, uly=0, lrx=pg["width"], lry=pg["height"])
     desc = f"OCR: {TESSERACT}, Sprachmodell deu, Binarisierung {pg['method']}"
     if pg.get("rotated"):
@@ -147,7 +172,7 @@ def build_page(div, facs, slug, pg, stats):
             zid = f"{sid}_l{line_no:03d}"
             x0 = min(w["x"] for w in line); y0 = min(w["y"] for w in line)
             x1 = max(w["x"] + w["w"] for w in line); y1 = max(w["y"] + w["h"] for w in line)
-            lconf = sum(w["c"] for w in line) / len(line) / 100
+            lconf = math.fsum(w["c"] for w in line) / len(line) / 100
             sub(surface, "zone", xml_id=zid, type="line", ulx=x0, uly=y0, lrx=x1, lry=y1, cert=f"{lconf:.2f}")
             add_text(ab, "\n        ")
             sub(ab, "lb", facs=f"#{zid}")
@@ -163,7 +188,8 @@ def build_page(div, facs, slug, pg, stats):
                 ts = max(i for i, st in enumerate(starts) if st <= s)
                 te = max(i for i, st in enumerate(starts) if st < e)
                 spans.append((ts, te, when))
-                page_dates.append(when)
+            spans = apply_corrections(toks, spans, corrections)
+            page_dates += [s[2] for s in spans if s[3] != "nebendatum"]
             span_at = {s[0]: s for s in spans}
             container, close_at = ab, None
             for i, w in enumerate(line):
@@ -171,6 +197,8 @@ def build_page(div, facs, slug, pg, stats):
                     if i > 0:
                         add_text(ab, " ")
                     container = sub(ab, "date", when=span_at[i][2])
+                    if span_at[i][3]:
+                        container.set("type", span_at[i][3])
                     close_at = span_at[i][1]
                 elif i > 0:
                     add_text(container, " ")
@@ -183,7 +211,7 @@ def build_page(div, facs, slug, pg, stats):
                     container, close_at = ab, None
             stats["words"] += len(line)
         add_text(ab, "\n      ")
-    stats["conf_sum"] += sum(w["c"] for w in words)
+    stats["conf_sum"] += math.fsum(w["c"] for w in words)
     stats["lines"] += line_no
     return {"n": n, "dates": page_dates, "words": len(words), "conf": conf}
 
@@ -229,7 +257,11 @@ def tei_header(parent_tag, meta, pages, words):
                   "@cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten "
                   "die mittlere Wortkonfidenz der Seite bzw. Zeile.")
     sub(edd, "p", "Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when "
-                  f"ausgezeichnet (nur Jahre {YEAR_MIN}–{YEAR_MAX}). Fehlerkennungen sind möglich.")
+                  f"ausgezeichnet (nur Jahre {YEAR_MIN}–{YEAR_MAX}). Die Fundstellen wurden mit den Faksimiles "
+                  "verglichen: Bei date/@type=\"berichtigt\" folgt @when dem Faksimile, der Text gibt weiterhin die "
+                  "Lesung der OCR wieder. date/@type=\"nebendatum\" kennzeichnet Daten, die nicht zum "
+                  "Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. "
+                  "Nicht erkannte Datumsangaben sind möglich.")
     sub(edd, "p", "Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).")
     sub(edd, "p", "Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich "
                   "wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend=\"rotate(…)\" "
@@ -246,7 +278,7 @@ def tei_header(parent_tag, meta, pages, words):
     return header
 
 
-def build_doc(meta, ocr_dir, site):
+def build_doc(meta, ocr_dir, site, corrections):
     slug = meta["slug"]
     page_files = sorted((ocr_dir / "pages" / slug).glob("p*.json"))
     pages = [json.loads(p.read_text()) for p in page_files]
@@ -259,7 +291,11 @@ def build_doc(meta, ocr_dir, site):
     body = sub(text, "body")
     div = sub(body, "div", type="bestand")
     div.text = "\n      "
-    page_info = [build_page(div, facs, slug, pg, stats) for pg in pages]
+    page_info = [build_page(div, facs, slug, pg, stats, [c for c in corrections if c["seite"] == pg["page"]])
+                 for pg in pages]
+    for c in corrections:
+        if c.get("treffer") != 1:
+            raise SystemExit(f"Datumskorrektur passt {c.get('treffer', 0)}-mal statt einmal: {slug}, {c}")
     header = tei_header(None, meta, len(pages), stats["words"])
     tei.append(header)
     tei.append(facs)
@@ -272,12 +308,13 @@ def build_doc(meta, ocr_dir, site):
     tei.text = "\n  "
     if len(div):
         div[-1].tail = "\n    "
-    # Bilder kopieren
+    # Bilder kopieren; ohne neue Bilder im Arbeitsordner bleiben die vorhandenen stehen
     src_img = ocr_dir / "faksimile" / slug
     dst_img = site / "faksimile" / slug
-    if dst_img.exists():
-        shutil.rmtree(dst_img)
-    shutil.copytree(src_img, dst_img)
+    if src_img.is_dir() and src_img.resolve() != dst_img.resolve():
+        if dst_img.exists():
+            shutil.rmtree(dst_img)
+        shutil.copytree(src_img, dst_img)
     xml_bytes = etree.tostring(tei, xml_declaration=True, encoding="UTF-8")
     (site / "xml" / f"{slug}.xml").write_bytes(xml_bytes)
     all_dates = sorted(d for p in page_info for d in p["dates"])
@@ -353,6 +390,11 @@ def write_collection_page(site, meta, s):
 def main():
     ocr_dir, meta_path, site = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
     metas = json.loads(meta_path.read_text(encoding="utf-8"))
+    corr_path = meta_path.with_name("datumskorrekturen.json")
+    corrections = json.loads(corr_path.read_text(encoding="utf-8")) if corr_path.exists() else {}
+    unknown = set(corrections) - {m["slug"] for m in metas}
+    if unknown:
+        raise SystemExit(f"Datumskorrekturen für unbekannte Bestände: {', '.join(sorted(unknown))}")
     for d in ("xml", "faksimile", "_dokumente", "_dokumente_en", "_data"):
         (site / d).mkdir(parents=True, exist_ok=True)
     corpus = etree.Element(T("teiCorpus"), nsmap=NSMAP)
@@ -363,7 +405,7 @@ def main():
     sub(sub(fd, "sourceDesc"), "p", f"{len(metas)} Archivbestände; Einzelnachweise in den teiHeadern der TEI-Dokumente.")
     summaries = []
     for meta in metas:
-        tei, s = build_doc(meta, ocr_dir, site)
+        tei, s = build_doc(meta, ocr_dir, site, corrections.get(meta["slug"], []))
         write_collection_page(site, meta, s)
         corpus.append(tei)
         summaries.append(s)

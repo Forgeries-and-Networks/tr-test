@@ -35,7 +35,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -51,7 +51,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -159,7 +159,7 @@
         <lb facs="#essen-stadtarchiv-folkwang_p001_l005"/>Fernsprecher: 52 5401 <unclear cert="0.00">Schleßfreiheit</unclear> 1,
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#essen-stadtarchiv-folkwang_p001_l006"/>den: 15. Jurr <unclear cert="0.15">1948</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l006"/>den: <date when="1944-07-15" type="berichtigt">15. Jurr <unclear cert="0.15">1948</unclear></date>
         <lb facs="#essen-stadtarchiv-folkwang_p001_l007"/><unclear cert="0.14">Dbrebstahlsenzeige</unclear>
       </ab>
       <ab type="ocr" n="7.1">

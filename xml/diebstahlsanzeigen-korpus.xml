@@ -47,7 +47,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -63,7 +63,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -168,7 +168,7 @@
       <ab type="ocr" n="1.1">
         <lb facs="#berlin-verwaltungsakten_p001_l001"/><unclear cert="0.00">DES</unclear> <unclear cert="0.19">re</unclear> <unclear cert="0.32">ee</unclear> <unclear cert="0.00">DANN</unclear> <unclear cert="0.00">VERBAND</unclear>
         <lb facs="#berlin-verwaltungsakten_p001_l002"/>Geschäftsstelle: Schlossmuseum, Berlin <unclear cert="0.18">CR2E</unclear> Schleßfreiheit <unclear cert="0.30">sl,</unclear>
-        <lb facs="#berlin-verwaltungsakten_p001_l003"/>| Fernsprecher: 52 4939 Berlin,den <date when="1942-06"><unclear cert="0.48">15,.Juni</unclear> 1942</date>
+        <lb facs="#berlin-verwaltungsakten_p001_l003"/>| Fernsprecher: 52 4939 Berlin,den <date when="1942-06-15" type="berichtigt"><unclear cert="0.48">15,.Juni</unclear> 1942</date>
       </ab>
       <ab type="ocr" n="3.1">
         <lb facs="#berlin-verwaltungsakten_p001_l004"/><unclear cert="0.37">1%</unclear>
@@ -179,7 +179,7 @@
         <lb facs="#berlin-verwaltungsakten_p001_l009"/>( <unclear cert="0.46">Museenverband</unclear> ) |
         <lb facs="#berlin-verwaltungsakten_p001_l010"/><unclear cert="0.20">a</unclear> <unclear cert="0.31">„eschäftsstelle</unclear> <unclear cert="0.32">Schlogmuseum,</unclear> Berlin <unclear cert="0.29">ee</unclear> der
         <lb facs="#berlin-verwaltungsakten_p001_l011"/>( <unclear cert="0.19">N</unclear> Fernsprecher: 52.5201 <unclear cert="0.20">Schleßfreiheit</unclear> <unclear cert="0.42">15</unclear>
-        <lb facs="#berlin-verwaltungsakten_p001_l012"/><unclear cert="0.23">S</unclear> <unclear cert="0.39">Es</unclear> <unclear cert="0.35">Ä</unclear> den <unclear cert="0.29">15.Juli</unclear> <unclear cert="0.02">194°</unclear> x
+        <lb facs="#berlin-verwaltungsakten_p001_l012"/><unclear cert="0.23">S</unclear> <unclear cert="0.39">Es</unclear> <unclear cert="0.35">Ä</unclear> den <date when="1944-07-15" type="berichtigt"><unclear cert="0.29">15.Juli</unclear> <unclear cert="0.02">194°</unclear></date> x
         <lb facs="#berlin-verwaltungsakten_p001_l013"/>4 <unclear cert="0.29">2</unclear> <unclear cert="0.00">rebetanyesune</unclear> <unclear cert="0.46">ea</unclear> <unclear cert="0.16">Set</unclear>
       </ab>
       <ab type="ocr" n="4.1">
@@ -239,7 +239,7 @@
       <pb n="2" facs="#berlin-verwaltungsakten_p002" xml:id="berlin-verwaltungsakten_pb002" cert="0.74"/>
       <ab type="ocr" n="1.1">
         <lb facs="#berlin-verwaltungsakten_p002_l001"/><unclear cert="0.36">MO</unclear> <unclear cert="0.23">25</unclear> Schiegfreiheit al
-        <lb facs="#berlin-verwaltungsakten_p002_l002"/><date when="1942-06">5,Juni 1942</date>
+        <lb facs="#berlin-verwaltungsakten_p002_l002"/><date when="1942-06-15" type="berichtigt">5,Juni 1942</date>
       </ab>
       <ab type="ocr" n="2.1">
         <lb facs="#berlin-verwaltungsakten_p002_l003"/>NALER VERBAND VON
@@ -370,7 +370,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -386,7 +386,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -5646,8 +5646,8 @@
       </ab>
       <ab type="ocr" n="8.1" rend="rotate(270deg)">
         <lb facs="#berlin-zentralarchiv-2026_p007_l030"/>laut Geschäfts-Ordnung vom 2
-        <lb facs="#berlin-zentralarchiv-2026_p007_l031"/>. <date when="1902-12">Dezember 1902</date> 4 <unclear cert="0.14">er</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p007_l032"/>- <date when="1903-01">Januar 1903</date> das cbm zu 15 Pf. <unclear cert="0.42">fl</unclear> <unclear cert="0.36">Kun</unclear>
+        <lb facs="#berlin-zentralarchiv-2026_p007_l031"/>. <date when="1902-12" type="nebendatum">Dezember 1902</date> 4 <unclear cert="0.14">er</unclear>
+        <lb facs="#berlin-zentralarchiv-2026_p007_l032"/>- <date when="1903-01" type="nebendatum">Januar 1903</date> das cbm zu 15 Pf. <unclear cert="0.42">fl</unclear> <unclear cert="0.36">Kun</unclear>
       </ab>
       <ab type="ocr" n="9.1" rend="rotate(270deg)">
         <lb facs="#berlin-zentralarchiv-2026_p007_l033"/>Berechnung Mark. Pf.
@@ -5680,7 +5680,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p007_l044"/><unclear cert="0.00">'oyaomdosseq</unclear> <unclear cert="0.00">ayostıP"</unclear>
       </ab>
       <ab type="ocr" n="18.1" rend="rotate(180deg)">
-        <lb facs="#berlin-zentralarchiv-2026_p007_l045"/>Berlin, den <date when="1914-09-30">30. September 1914</date>
+        <lb facs="#berlin-zentralarchiv-2026_p007_l045"/>Berlin, den <date when="1914-09-30" type="nebendatum">30. September 1914</date>
       </ab>
       <ab type="ocr" n="19.1">
         <lb facs="#berlin-zentralarchiv-2026_p007_l046"/><unclear cert="0.42">nem</unclear> <unclear cert="0.00">kebynhny</unclear> <unclear cert="0.20">z</unclear>
@@ -6046,7 +6046,7 @@
       </ab>
       <ab type="ocr" n="4.1">
         <lb facs="#berlin-zentralarchiv-2026_p013_l011"/><unclear cert="0.00">PAELELEM</unclear> <unclear cert="0.00">r</unclear> <unclear cert="0.28">2</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p013_l012"/><unclear cert="0.00">AHyf</unclear> <unclear cert="0.00">Seren</unclear> <unclear cert="0.00">HBFAANIBURG,</unclear> den <date when="1910-05-10">10. Mai 1910.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p013_l012"/><unclear cert="0.00">AHyf</unclear> <unclear cert="0.00">Seren</unclear> <unclear cert="0.00">HBFAANIBURG,</unclear> den <date when="1919-05-10" type="berichtigt">10. Mai 1910.</date>
         <lb facs="#berlin-zentralarchiv-2026_p013_l013"/><unclear cert="0.00">Derrerban</unclear> <unclear cert="0.21">kaufen</unclear>
       </ab>
       <ab type="ocr" n="5.1">
@@ -7085,7 +7085,7 @@
       <ab type="ocr" n="2.1">
         <lb facs="#berlin-zentralarchiv-2026_p026_l001"/>= YA <unclear cert="0.21">Me</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p026_l002"/><unclear cert="0.12">Yu</unclear> <unclear cert="0.50">4</unclear> <unclear cert="0.25">EG</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p026_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, d <unclear cert="0.34">us</unclear> ber 1919.
+        <lb facs="#berlin-zentralarchiv-2026_p026_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, <date when="1919-09-25" type="berichtigt">d <unclear cert="0.34">us</unclear> ber 1919.</date>
       </ab>
       <ab type="ocr" n="2.2">
         <lb facs="#berlin-zentralarchiv-2026_p026_l004"/><unclear cert="0.00">er</unclear> <unclear cert="0.00">der</unclear> <unclear cert="0.00">RÖLGGE</unclear> <unclear cert="0.00">Aradhiekzın</unclear> für <unclear cert="0.22">Sehen</unclear> <unclear cert="0.15">gen</unclear>
@@ -7160,7 +7160,7 @@
       <ab type="ocr" n="2.1">
         <lb facs="#berlin-zentralarchiv-2026_p027_l001"/>= YA <unclear cert="0.21">Me</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p027_l002"/><unclear cert="0.12">Yu</unclear> <unclear cert="0.50">4</unclear> <unclear cert="0.25">EG</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p027_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, d <unclear cert="0.34">us</unclear> ber 1919.
+        <lb facs="#berlin-zentralarchiv-2026_p027_l003"/><unclear cert="0.00">a</unclear> <unclear cert="0.00">EERDP:</unclear> MBURG, <date when="1919-09-25" type="berichtigt">d <unclear cert="0.34">us</unclear> ber 1919.</date>
       </ab>
       <ab type="ocr" n="2.2">
         <lb facs="#berlin-zentralarchiv-2026_p027_l004"/><unclear cert="0.00">er</unclear> <unclear cert="0.00">der</unclear> <unclear cert="0.00">RÖLGGE</unclear> <unclear cert="0.00">Aradhiekzın</unclear> für <unclear cert="0.22">Sehen</unclear> <unclear cert="0.15">gen</unclear>
@@ -7547,7 +7547,7 @@
       </ab>
       <ab type="ocr" n="11.1">
         <lb facs="#berlin-zentralarchiv-2026_p032_l026"/>fachem Rahmen.
-        <lb facs="#berlin-zentralarchiv-2026_p032_l027"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10">10. Mai 1918</date>
+        <lb facs="#berlin-zentralarchiv-2026_p032_l027"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10" type="nebendatum">10. Mai 1918</date>
         <lb facs="#berlin-zentralarchiv-2026_p032_l028"/>len und von der Polizei wieder aufgefunden worden war.
         <lb facs="#berlin-zentralarchiv-2026_p032_l029"/>Nachricht erbeten, wenn das Bild irgendwo auftaucht, an
         <lb facs="#berlin-zentralarchiv-2026_p032_l030"/>irektion des Kaiser-Friedrich-Museums, Berlin.
@@ -7670,7 +7670,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p033_l046"/><unclear cert="0.23">tachem</unclear> Rahmen.
       </ab>
       <ab type="ocr" n="25.1">
-        <lb facs="#berlin-zentralarchiv-2026_p033_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10">10. Mai 1918</date>
+        <lb facs="#berlin-zentralarchiv-2026_p033_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10" type="nebendatum">10. Mai 1918</date>
         <lb facs="#berlin-zentralarchiv-2026_p033_l048"/>in und von der Polizei wieder aufgefunden worden war.
         <lb facs="#berlin-zentralarchiv-2026_p033_l049"/>Nachricht erbeten, wenn das Bild irgendwo auftaucht, an
         <lb facs="#berlin-zentralarchiv-2026_p033_l050"/>tektion des Kaiser-Friedrich-Museums, Berlin.
@@ -7775,7 +7775,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p034_l046"/><unclear cert="0.23">tachem</unclear> Rahmen.
       </ab>
       <ab type="ocr" n="25.1">
-        <lb facs="#berlin-zentralarchiv-2026_p034_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10">10. Mai 1918</date>
+        <lb facs="#berlin-zentralarchiv-2026_p034_l047"/>Es handelt sich um dasselbe Bild, das schon am <date when="1918-05-10" type="nebendatum">10. Mai 1918</date>
         <lb facs="#berlin-zentralarchiv-2026_p034_l048"/>in und von der Polizei wieder aufgefunden worden war.
         <lb facs="#berlin-zentralarchiv-2026_p034_l049"/>Nachricht erbeten, wenn das Bild irgendwo auftaucht, an
         <lb facs="#berlin-zentralarchiv-2026_p034_l050"/>tektion des Kaiser-Friedrich-Museums, Berlin.
@@ -8284,7 +8284,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p042_l002"/>Vereinigten Staaten war <unclear cert="0.00">Kir</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p042_l003"/>ichon durch <unclear cert="0.42">dasSicherheits«</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p042_l004"/><unclear cert="0.40">vorrichtungsgefeg</unclear> vom da
-        <lb facs="#berlin-zentralarchiv-2026_p042_l005"/><date when="1893-03-02">2. März 1893</date> bejtimmt
+        <lb facs="#berlin-zentralarchiv-2026_p042_l005"/><date when="1893-03-02" type="nebendatum">2. März 1893</date> bejtimmt
         <lb facs="#berlin-zentralarchiv-2026_p042_l006"/>worden, daß am 1. Au-
         <lb facs="#berlin-zentralarchiv-2026_p042_l007"/><unclear cert="0.22">auit</unclear> 1900, aifo innerhalb
         <lb facs="#berlin-zentralarchiv-2026_p042_l008"/>fieben Jahren, alle Zoto
@@ -8383,7 +8383,7 @@
       </ab>
       <ab type="ocr" n="20.1">
         <lb facs="#berlin-zentralarchiv-2026_p042_l081"/><unclear cert="0.00">Pu0.18</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p042_l082"/><unclear cert="0.11">‚ÖHAAMBURG,</unclear> den <date when="1919-10-20">20. Oktober 1919.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p042_l082"/><unclear cert="0.11">‚ÖHAAMBURG,</unclear> den <date when="1919-10-29" type="berichtigt">20. Oktober 1919.</date>
       </ab>
       <ab type="ocr" n="21.1">
         <lb facs="#berlin-zentralarchiv-2026_p042_l083"/>3% Museum für Kunst und Gewerbe, Steintorplatz.
@@ -8444,7 +8444,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p043_l002"/>Vereinigten Staaten war
         <lb facs="#berlin-zentralarchiv-2026_p043_l003"/><unclear cert="0.11">ichon</unclear> durch <unclear cert="0.23">dasSicherheits»</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p043_l004"/><unclear cert="0.41">vorrichtunasgeich</unclear> vom
-        <lb facs="#berlin-zentralarchiv-2026_p043_l005"/><date when="1893-03-02">2. März 1893</date> beitimmt
+        <lb facs="#berlin-zentralarchiv-2026_p043_l005"/><date when="1893-03-02" type="nebendatum">2. März 1893</date> beitimmt
         <lb facs="#berlin-zentralarchiv-2026_p043_l006"/>worden, <unclear cert="0.40">daß</unclear> am 1. Au-
         <lb facs="#berlin-zentralarchiv-2026_p043_l007"/><unclear cert="0.00">aut</unclear> 1900, alfo innerhalb
         <lb facs="#berlin-zentralarchiv-2026_p043_l008"/><unclear cert="0.31">lieben</unclear> Jahren, alle <unclear cert="0.00">Lot»</unclear>
@@ -9561,13 +9561,13 @@
         <lb facs="#berlin-zentralarchiv-2026_p055_l023"/><unclear cert="0.20">IE,</unclear> erfuche ich meinem Konto zu <unclear cert="0.34">belaften.</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p055_l024"/>— Bon dem mir <unclear cert="0.00">geteilten</unclear> Betrage <unclear cert="0.00">werde'ich</unclear> 50% durch Einlieferung
         <lb facs="#berlin-zentralarchiv-2026_p055_l025"/>[A <unclear cert="0.08">en</unclear> 1. Suli 190
-        <lb facs="#berlin-zentralarchiv-2026_p055_l026"/><unclear cert="0.34">5"</unclear> Deutfcher <unclear cert="0.01">Weichsanleihe</unclear> mit <unclear cert="0.46">Sinsfcheinen</unclear> fällig <unclear cert="0.00">r</unclear> <date when="1920-04-01"><unclear cert="0.36">1.</unclear> April 1920</date> folg.
+        <lb facs="#berlin-zentralarchiv-2026_p055_l026"/><unclear cert="0.34">5"</unclear> Deutfcher <unclear cert="0.01">Weichsanleihe</unclear> mit <unclear cert="0.46">Sinsfcheinen</unclear> fällig <unclear cert="0.00">r</unclear> <date when="1920-04-01" type="nebendatum"><unclear cert="0.36">1.</unclear> April 1920</date> folg.
         <lb facs="#berlin-zentralarchiv-2026_p055_l027"/><unclear cert="0.41">mauerungsj</unclear> <unclear cert="0.41">einen</unclear> begleichen.
         <lb facs="#berlin-zentralarchiv-2026_p055_l028"/>„Den bar zu bezahlenden <unclear cert="0.17">Keftbetrag</unclear> <unclear cert="0.48">N</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p055_l029"/><unclear cert="0.21">H</unclear> erfuche ich meinem Konto zu <unclear cert="0.41">belajten</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p055_l030"/>f <unclear cert="0.41">werde</unclear> ich gemäß noch folgender näherer Weifung beza
         <lb facs="#berlin-zentralarchiv-2026_p055_l031"/><unclear cert="0.20">af</unclear> | <unclear cert="0.02">erde</unclear> ich dadurch bezahlen, da <unclear cert="0.38">ich...</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p055_l032"/>m <unclear cert="0.25">a</unclear> <unclear cert="0.26">nn</unclear> <unclear cert="0.14">De</unclear> <date when="1919-11"><unclear cert="0.39">November</unclear> 1919.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p055_l032"/>m <unclear cert="0.25">a</unclear> <unclear cert="0.26">nn</unclear> <unclear cert="0.14">De</unclear> <date when="1919-11" type="nebendatum"><unclear cert="0.39">November</unclear> 1919.</date>
         <lb facs="#berlin-zentralarchiv-2026_p055_l033"/><unclear cert="0.31">Vorname,</unclear> Samilienname und Stand: .
         <lb facs="#berlin-zentralarchiv-2026_p055_l034"/>1490279720920 <unclear cert="0.00">;4</unclear> <unclear cert="0.44">u</unclear> <unclear cert="0.03">EA</unclear> (bei Srauen <unclear cert="0.49">außerdem</unclear> Geburtsname)
       </ab>
@@ -11350,7 +11350,7 @@
       <ab type="ocr" n="13.4">
         <lb facs="#berlin-zentralarchiv-2026_p070_l029"/>6649. <unclear cert="0.38">Zune</unclear> platz 6
         <lb facs="#berlin-zentralarchiv-2026_p070_l030"/><unclear cert="0.24">2</unclear> <unclear cert="0.37">442926,</unclear> 2.0.0.0 <unclear cert="0.33">Melthestraße</unclear> 8.
-        <lb facs="#berlin-zentralarchiv-2026_p070_l031"/><unclear cert="0.00">er</unclear> Auf <unclear cert="0.20">Grund</unclear> meiner. <unclear cert="0.48">Mitteilung</unclear> vom <date when="1919-12-11">11. Dezember 1919.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p070_l031"/><unclear cert="0.00">er</unclear> Auf <unclear cert="0.20">Grund</unclear> meiner. <unclear cert="0.48">Mitteilung</unclear> vom <date when="1919-12-11" type="nebendatum">11. Dezember 1919.</date>
         <lb facs="#berlin-zentralarchiv-2026_p070_l032"/>en <unclear cert="0.46">aus</unclear> Gold und Bliber, Gemmen, <unclear cert="0.02">B.</unclear> <unclear cert="0.00">1.</unclear> <unclear cert="0.42">1415623</unclear> - ist die Ihnen <unclear cert="0.19">gehörende</unclear> <unclear cert="0.00">Sammlung</unclear> von
       </ab>
       <ab type="ocr" n="14.1">
@@ -12770,7 +12770,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p087_l038"/>diefes <unclear cert="0.00">Zeichen</unclear> anzugeben.)
       </ab>
       <ab type="ocr" n="19.1" rend="rotate(180deg)">
-        <lb facs="#berlin-zentralarchiv-2026_p087_l039"/>Berlin © 2, den <date when="1918-12-23">23. Dezember 1918.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p087_l039"/>Berlin © 2, den <date when="1918-12-23" type="nebendatum">23. Dezember 1918.</date>
         <lb facs="#berlin-zentralarchiv-2026_p087_l040"/><unclear cert="0.14">ofterftr.</unclear> <unclear cert="0.02">13/15a</unclear> IT.
       </ab>
       <ab type="ocr" n="20.1">
@@ -12840,7 +12840,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p088_l012"/><unclear cert="0.44">A</unclear>
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-2026_p088_l013"/>Am <date when="1921-09-21">21. September 1921</date> ist in der Landesbibliothek zu
+        <lb facs="#berlin-zentralarchiv-2026_p088_l013"/>Am <date when="1921-09-27" type="berichtigt">21. September 1921</date> ist in der Landesbibliothek zu
         <lb facs="#berlin-zentralarchiv-2026_p088_l014"/>Weimar ein schwerer Einbruchsdiebstahl begangen worden.
         <lb facs="#berlin-zentralarchiv-2026_p088_l015"/>Es sind dabei folgende Kunstgegenstände gestohlen worden:
       </ab>
@@ -12908,7 +12908,7 @@
       <ab type="ocr" n="5.1" rend="rotate(180deg)">
         <lb facs="#berlin-zentralarchiv-2026_p089_l008"/><unclear cert="0.15">I</unclear>
         <lb facs="#berlin-zentralarchiv-2026_p089_l009"/><unclear cert="0.47">Vorftehende</unclear> Beglaubifte <unclear cert="0.30">Abfhrift</unclear> der <unclear cert="0.19">Beiceinigu</unclear>
-        <lb facs="#berlin-zentralarchiv-2026_p089_l010"/><date when="1918-12-23">23. Dezember 1918</date> wird /
+        <lb facs="#berlin-zentralarchiv-2026_p089_l010"/><date when="1918-12-23" type="nebendatum">23. Dezember 1918</date> wird /
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-2026_p089_l011"/><unclear cert="0.24">ii</unclear> HAMBURG, den <date when="1921-11-09">9. November 1921.</date>
@@ -13009,7 +13009,7 @@
       </ab>
       <ab type="ocr" n="7.1" rend="rotate(180deg)">
         <lb facs="#berlin-zentralarchiv-2026_p090_l007"/><unclear cert="0.45">Vorftehende</unclear> <unclear cert="0.24">Deglaubifte</unclear> <unclear cert="0.10">Adfhrift</unclear> der Beiheinigung <unclear cert="0.06">infagtennamtes</unclear> Berlin dom
-        <lb facs="#berlin-zentralarchiv-2026_p090_l008"/><date when="1918-12-23">23. Dezember 1918</date> wird /
+        <lb facs="#berlin-zentralarchiv-2026_p090_l008"/><date when="1918-12-23" type="nebendatum">23. Dezember 1918</date> wird /
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-2026_p090_l009"/><unclear cert="0.00">aapangjvaanag,</unclear> <unclear cert="0.15">ER</unclear> <unclear cert="0.29">4</unclear>
@@ -13033,7 +13033,7 @@
         <lb facs="#berlin-zentralarchiv-2026_p090_l019"/>Nr. 10 des <unclear cert="0.38">Berzeihnif</unclear> <unclear cert="0.30">es.</unclear> <unclear cert="0.23">j</unclear> <unclear cert="0.43">Kalenderjahr</unclear> 1919.
       </ab>
       <ab type="ocr" n="13.1" rend="rotate(180deg)">
-        <lb facs="#berlin-zentralarchiv-2026_p090_l020"/>Berlin C 2, den <date when="1918-12-23">23. Dezember 1918.</date>
+        <lb facs="#berlin-zentralarchiv-2026_p090_l020"/>Berlin C 2, den <date when="1918-12-23" type="nebendatum">23. Dezember 1918.</date>
         <lb facs="#berlin-zentralarchiv-2026_p090_l021"/><unclear cert="0.36">ofterftr.</unclear> <unclear cert="0.00">13/158</unclear> 11.
         <lb facs="#berlin-zentralarchiv-2026_p090_l022"/>wird gebeten, bei Beantwortungen
       </ab>
@@ -13824,7 +13824,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -13840,7 +13840,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -15633,7 +15633,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l006"/>m. Berlin <unclear cert="0.01">2,</unclear> Schloßfreiheit 1 —- Fernspr. <unclear cert="0.15">325401</unclear>
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l007"/>99. <date when="1943-12">Dez. 1943</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l007"/><date when="1943-12-29" type="berichtigt">99. Dez. 1943</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l008"/>Berlin € 2. (Datum der Ausfertigung )
@@ -15642,7 +15642,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l009"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="9.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l010"/>. <date when="1943-11">November 1943</date> wurden <unclear cert="0.47">schleißheimer</unclear> Schloß-Depot an-
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l010"/>. <date when="1943-11-12" type="berichtigt">November 1943</date> wurden <unclear cert="0.47">schleißheimer</unclear> Schloß-Depot an-
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l011"/><unclear cert="0.00">r</unclear> Verlegung folgende v <unclear cert="0.00">n.der</unclear> Bayer.
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l012"/>Staatsgemäldesammlungen gestohlen:
       </ab>
@@ -15709,7 +15709,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l009"/><unclear cert="0.41">Fernsprecher:</unclear> 52 5401
       </ab>
       <ab type="ocr" n="9.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l010"/>Berlin © 2, den <date when="1943-12-15"><unclear cert="0.41">15.Dezember</unclear> 1943</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l010"/>Berlin © 2, den <date when="1943-12-16" type="berichtigt"><unclear cert="0.41">15.Dezember</unclear> 1943</date>
         <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l011"/>Diebstahlsanzeige.
       </ab>
       <ab type="ocr" n="11.1">
@@ -15977,7 +15977,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l006"/>Geschäftsstelle <unclear cert="0.41">Schloßmuseum,</unclear> Berlin C2, Schloßfreiheitl Fermapr. 524239
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l007"/>Berlin C <unclear cert="0.23">2,</unclear> <unclear cert="0.23">den</unclear> 27, <date when="1942-10">Oktober 1942</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l007"/>Berlin C <unclear cert="0.23">2,</unclear> <unclear cert="0.23">den</unclear> <date when="1942-10-27" type="berichtigt">27, Oktober 1942</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l008"/>Diebstahlsanzeige
@@ -16476,7 +16476,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l006"/>Geschäftsstelle <unclear cert="0.29">Schloßmusenm,</unclear> Berlin <unclear cert="0.00">2,</unclear> Schloßfreiheit 1 — Fermepr. 524039
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l007"/>Berlin € 2. den <date when="1910-09-14">14. September 1910</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l007"/>Berlin € 2. den <date when="1940-09-14" type="berichtigt">14. September 1910</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l008"/>Diebstahlsanzeige
@@ -16788,7 +16788,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l005"/>Geschäftsstelle Schloßmuseum, Berlin €2, <unclear cert="0.41">Schioßfreiheitl</unclear> — Fernspr. 524939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l006"/>Berlin <unclear cert="0.38">2,</unclear> den <date when="1939-06-01"><unclear cert="0.20">»1.</unclear> Juni 1939</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l006"/>Berlin <unclear cert="0.38">2,</unclear> den <date when="1939-06-21" type="berichtigt"><unclear cert="0.20">»1.</unclear> Juni 1939</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l007"/>Diebstahlsanzeige
@@ -17028,7 +17028,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l006"/>Berlin, den <date when="1930-05-02">2. Mai 1930</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l006"/>Berlin, den <date when="1939-05-02" type="berichtigt">2. Mai 1930</date>
       </ab>
       <ab type="ocr" n="9.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l007"/>Diebstahlsanzeige
@@ -17069,7 +17069,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfrei heit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l006"/>Berlin € 2, den 16. <unclear cert="0.30">Januar</unclear> 19539
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l006"/>Berlin € 2, den <date when="1939-01-16" type="berichtigt">16. <unclear cert="0.30">Januar</unclear> 19539</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l007"/>Diebstahlsanzeige
@@ -17403,7 +17403,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l005"/>Geschäftsstelle Schloßmuseum, Berlin € 2, Schloßfreiheit | — <unclear cert="0.33">Fernspr.</unclear> 52939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l006"/>Berlin © 2. den 22. <unclear cert="0.46">Fehrwar</unclear> 1938
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l006"/>Berlin © 2. den <date when="1938-02-22" type="berichtigt">22. <unclear cert="0.46">Fehrwar</unclear> 1938</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l007"/>Diebstahlsanzeige
@@ -17509,7 +17509,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l007"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l008"/>Am Sonntag, dem 2%. <date when="1938-01">Januar 1938,</date> wurden aus dem St. Annen-
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l008"/>Am Sonntag, dem <date when="1938-01-24" type="berichtigt">2%. Januar 1938,</date> wurden aus dem St. Annen-
         <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l009"/>Museum zu Lübeck folgende Gegenstände entwendet:
       </ab>
       <ab type="ocr" n="9.1">
@@ -17573,7 +17573,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 4 — <unclear cert="0.23">Fernpr.</unclear> 521030
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l006"/>Berlin € 2, den <date when="1937-12-01"><unclear cert="0.36">1.</unclear> Dezember 1937</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l006"/>Berlin € 2, den <date when="1937-12-31" type="berichtigt"><unclear cert="0.36">1.</unclear> Dezember 1937</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l007"/>Diebstahlsanzeige
@@ -17758,7 +17758,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l005"/>Geschäftsstelle <unclear cert="0.41">Schloßmuseum,</unclear> Berlin <unclear cert="0.15">2,</unclear> Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l006"/>Berlin © 2, den <date when="1957-06-17">17. Juni 1957</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l006"/>Berlin © 2, den <date when="1937-06-17" type="berichtigt">17. Juni 1957</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l007"/>Diebstahlsanzeige
@@ -17879,7 +17879,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fermpr. E24939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l006"/>Berlin © 2, den 16. Fehruar 19537
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l006"/>Berlin © 2, den <date when="1937-02-16" type="berichtigt">16. Fehruar 19537</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l007"/>Diebstahlsanzeige
@@ -17940,7 +17940,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l005"/><unclear cert="0.46">Geschäftsstelle</unclear> Schloßmuseum, Berlin <unclear cert="0.50">C2,</unclear> Schloßfreiheit <unclear cert="0.47">1</unclear> — Fermpr. E24939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l006"/>Berlin € 2, den <date when="1957-02-05"><unclear cert="0.06">5.</unclear> Februar 1957</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l006"/>Berlin € 2, den <date when="1937-02-03" type="berichtigt"><unclear cert="0.06">5.</unclear> Februar 1957</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l007"/>Diebstahlsanzeige
@@ -17949,7 +17949,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l008"/>Aus den Sammlungen des Ger-
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l009"/>manischen <unclear cert="0.21">Museumsin</unclear> <unclear cert="0.21">Nürnberg</unclear>
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l010"/>wurde in der Zeit zwischen dem
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l011"/>3%. und <date when="1957-01-29">29. <unclear cert="0.35">Januar</unclear> 1957</date> aus
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l011"/>3%. und <date when="1937-01-29" type="berichtigt">29. <unclear cert="0.35">Januar</unclear> 1957</date> aus
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l012"/><unclear cert="0.14">einemfrässkischenllansaltärchen</unclear>
       </ab>
       <ab type="ocr" n="8.1">
@@ -18159,7 +18159,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -18175,7 +18175,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -19948,7 +19948,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -19964,7 +19964,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -20072,7 +20072,7 @@
         <lb facs="#essen-stadtarchiv-folkwang_p001_l005"/>Fernsprecher: 52 5401 <unclear cert="0.00">Schleßfreiheit</unclear> 1,
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#essen-stadtarchiv-folkwang_p001_l006"/>den: 15. Jurr <unclear cert="0.15">1948</unclear>
+        <lb facs="#essen-stadtarchiv-folkwang_p001_l006"/>den: <date when="1944-07-15" type="berichtigt">15. Jurr <unclear cert="0.15">1948</unclear></date>
         <lb facs="#essen-stadtarchiv-folkwang_p001_l007"/><unclear cert="0.14">Dbrebstahlsenzeige</unclear>
       </ab>
       <ab type="ocr" n="7.1">
@@ -20254,7 +20254,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -20270,7 +20270,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -20781,7 +20781,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -20797,7 +20797,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -21807,7 +21807,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -21823,7 +21823,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -22063,7 +22063,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -22079,7 +22079,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -23158,7 +23158,7 @@
         <lb facs="#mannheim-marchivum-1_p007_l004"/>Geschüftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.42">Schloßfreiheitll</unclear> Fernspr. 524939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#mannheim-marchivum-1_p007_l005"/>Berlin C2, den 8. Junı 1939
+        <lb facs="#mannheim-marchivum-1_p007_l005"/>Berlin C2, den <date when="1939-06-08" type="berichtigt">8. Junı 1939</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#mannheim-marchivum-1_p007_l006"/>Diebstahlsanzeige
@@ -23490,7 +23490,7 @@
         <lb facs="#mannheim-marchivum-1_p015_l006"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#mannheim-marchivum-1_p015_l007"/>% Am <date when="1944-09-08">8. September 1944</date> wurde aus dem Herzog Anton Ulrich-Museum
+        <lb facs="#mannheim-marchivum-1_p015_l007"/>% Am <date when="1940-09-08" type="berichtigt">8. September 1944</date> wurde aus dem Herzog Anton Ulrich-Museum
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#mannheim-marchivum-1_p015_l008"/>zu Braunschweig während der Öffnungszeit von <unclear cert="0.00">11-13</unclear> Uhr die so-
@@ -23569,7 +23569,7 @@
         <lb facs="#mannheim-marchivum-1_p016_l004"/><unclear cert="0.46">a</unclear>
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#mannheim-marchivum-1_p016_l005"/>Fernsprecher: 52 4939 Berlin,den 15.Juni 194
+        <lb facs="#mannheim-marchivum-1_p016_l005"/>Fernsprecher: 52 4939 Berlin,den <date when="1942-06-15" type="berichtigt">15.Juni 194</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#mannheim-marchivum-1_p016_l006"/>Seit dem Jahre 1937 vermißt Herr Dr. 6 rneper Vorsitzender
@@ -24218,7 +24218,7 @@
       <ab type="ocr" n="4.1">
         <lb facs="#mannheim-marchivum-1_p026_l004"/>Geschäftsstelle <unclear cert="0.44">Schloßmuseun,</unclear> Berlin C 2
         <lb facs="#mannheim-marchivum-1_p026_l005"/>Fernsprecher: 52 5401 <unclear cert="0.14">Schloßfreiheit</unclear> 1,
-        <lb facs="#mannheim-marchivum-1_p026_l006"/>den 15. Juli 194:
+        <lb facs="#mannheim-marchivum-1_p026_l006"/>den <date when="1944-07-15" type="berichtigt">15. Juli 194:</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#mannheim-marchivum-1_p026_l007"/>Diebstahleanzei g 2
@@ -24325,7 +24325,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -24341,7 +24341,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -30376,7 +30376,7 @@
       </ab>
       <pb n="34" facs="#mannheim-marchivum-2_p034" xml:id="mannheim-marchivum-2_pb034" cert="0.78"/>
       <ab type="ocr" n="1.1">
-        <lb facs="#mannheim-marchivum-2_p034_l001"/>4 HAMBURG, den 11. Oktober ‘1919.
+        <lb facs="#mannheim-marchivum-2_p034_l001"/>4 HAMBURG, den <date when="1919-10-11" type="berichtigt">11. Oktober ‘1919.</date>
       </ab>
       <ab type="ocr" n="2.1">
         <lb facs="#mannheim-marchivum-2_p034_l002"/>Museum für Kunst und <unclear cert="0.28">IGewerb&amp;,</unclear> <unclear cert="0.19">Steinforplatz.</unclear>
@@ -34075,7 +34075,7 @@
         <lb facs="#mannheim-marchivum-2_p115_l003"/><unclear cert="0.43">Gesehiftsstelle</unclear> <unclear cert="0.24">Schloßmusenm,</unclear> Berlin C2, Schloßfreiheit l Fernspr. E2 4939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#mannheim-marchivum-2_p115_l004"/>Berlin <unclear cert="0.39">C</unclear> <unclear cert="0.39">2,</unclear> den <unclear cert="0.48">Ti.</unclear> <date when="1936-08">August 1936</date>
+        <lb facs="#mannheim-marchivum-2_p115_l004"/>Berlin <unclear cert="0.39">C</unclear> <unclear cert="0.39">2,</unclear> den <date when="1936-08-14" type="berichtigt"><unclear cert="0.48">Ti.</unclear> August 1936</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p115_l005"/>Diebstahlsanzeige
@@ -34150,7 +34150,7 @@
       <ab type="ocr" n="7.1">
         <lb facs="#mannheim-marchivum-2_p116_l019"/>11) Hausaltar Kreuzigungsgruppe in silbernem graviertem Ge-
         <lb facs="#mannheim-marchivum-2_p116_l020"/>häuse. Westdeutsch um 1500. Auktionskatalog Weinberger,
-        <lb facs="#mannheim-marchivum-2_p116_l021"/>Wien, <date when="1929-10">Oktober 1929.</date> Nr. 90.
+        <lb facs="#mannheim-marchivum-2_p116_l021"/>Wien, <date when="1929-10" type="nebendatum">Oktober 1929.</date> Nr. 90.
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#mannheim-marchivum-2_p116_l022"/>12) Statuette Christusknabe freistehend. Spanisch 16. bis
@@ -34191,7 +34191,7 @@
         <lb facs="#mannheim-marchivum-2_p117_l004"/><unclear cert="0.35">mn</unclear> <unclear cert="0.33">nn</unclear> nn
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#mannheim-marchivum-2_p117_l005"/>Berlin C 2, den 11. <unclear cert="0.42">Septernber</unclear> 1936
+        <lb facs="#mannheim-marchivum-2_p117_l005"/>Berlin C 2, den <date when="1936-09-11" type="berichtigt">11. <unclear cert="0.42">Septernber</unclear> 1936</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p117_l006"/>Diebstahlsanzeige
@@ -34323,7 +34323,7 @@
         <lb facs="#mannheim-marchivum-2_p120_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheitl Fernspr. E2 4939
       </ab>
       <ab type="ocr" n="4.1">
-        <lb facs="#mannheim-marchivum-2_p120_l004"/>Berlin ( 2, den 11. Dezemlier 1936
+        <lb facs="#mannheim-marchivum-2_p120_l004"/>Berlin ( 2, den <date when="1936-12-11" type="berichtigt">11. Dezemlier 1936</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#mannheim-marchivum-2_p120_l005"/>. Diebstahlsanzeige
@@ -34508,7 +34508,7 @@
         <lb facs="#mannheim-marchivum-2_p123_l003"/><unclear cert="0.43">Geschiftsstelle</unclear> Schloßmuseum, Berlin C2, Schloßfreiheit ] Fernspr. E.2 41939
       </ab>
       <ab type="ocr" n="4.1">
-        <lb facs="#mannheim-marchivum-2_p123_l004"/>Berlin © 2, den <unclear cert="0.48">3%.</unclear> <date when="1937-01">Januar 1937</date>
+        <lb facs="#mannheim-marchivum-2_p123_l004"/>Berlin © 2, den <date when="1937-01-20" type="berichtigt"><unclear cert="0.48">3%.</unclear> Januar 1937</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#mannheim-marchivum-2_p123_l005"/>Diebstahlsanzeige
@@ -34584,7 +34584,7 @@
       <ab type="ocr" n="3.1">
         <lb facs="#mannheim-marchivum-2_p125_l002"/><unclear cert="0.26">(Museenverb</unclear> and)
         <lb facs="#mannheim-marchivum-2_p125_l003"/>Geschüftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.49">Schloßfreiheit]</unclear> Fernspr. <unclear cert="0.23">12</unclear> 4939
-        <lb facs="#mannheim-marchivum-2_p125_l004"/>Berlin C 2, den 16. Fehruar 1937
+        <lb facs="#mannheim-marchivum-2_p125_l004"/>Berlin C 2, den <date when="1937-02-16" type="berichtigt">16. Fehruar 1937</date>
         <lb facs="#mannheim-marchivum-2_p125_l005"/>&gt; <unclear cert="0.38">m</unclear>
         <lb facs="#mannheim-marchivum-2_p125_l006"/>Diebstahlsanzeige
         <lb facs="#mannheim-marchivum-2_p125_l007"/><unclear cert="0.13">P}</unclear> Am Montag, dem <unclear cert="0.44">25.Januar,</unclear> sind
@@ -34921,7 +34921,7 @@
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p133_l006"/>om Aus den <unclear cert="0.11">Diensträunmen</unclear> des <unclear cert="0.07">Nechnungsamts</unclear> beim Württ. Finanz-
         <lb facs="#mannheim-marchivum-2_p133_l007"/>ministerium in <unclear cert="0.37">Stuligart</unclear> ıst, allem Anschein nach schon in der Zeit
-        <lb facs="#mannheim-marchivum-2_p133_l008"/>zwischen dem 1. Aprıl und 48. <date when="1937-05">Mai 1937,</date> das als Leihgabe (er Staats-
+        <lb facs="#mannheim-marchivum-2_p133_l008"/>zwischen dem 1. Aprıl und <date when="1937-05-18" type="berichtigt">48. Mai 1937,</date> das als Leihgabe (er Staats-
         <lb facs="#mannheim-marchivum-2_p133_l009"/>galerie Stuttgart dorthin gegebene <unclear cert="0.41">Ölgemälde</unclear> von Johann Baptist Seele,
         <lb facs="#mannheim-marchivum-2_p133_l010"/>„Das Lied von der Treue‘ (nach einer Ballade von Bürger), entwendet
         <lb facs="#mannheim-marchivum-2_p133_l011"/>worden. Das au! Leinwand <unclear cert="0.16">wemalte</unclear> Bild mißt 61 x 86 cm und befand
@@ -35147,7 +35147,7 @@
         <lb facs="#mannheim-marchivum-2_p138_l008"/><unclear cert="0.38">u</unclear> <unclear cert="0.00">nn.</unclear> <unclear cert="0.41">225732</unclear> z <unclear cert="0.00">5m</unclear> <unclear cert="0.00">es:</unclear> ===
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#mannheim-marchivum-2_p138_l009"/>Am <date when="1957-11-15">15. November 1957</date> wurde festgestellt, dass in der evange-
+        <lb facs="#mannheim-marchivum-2_p138_l009"/>Am <date when="1937-11-13" type="berichtigt">15. November 1957</date> wurde festgestellt, dass in der evange-
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p138_l010"/>lischen Kirche zu Ortenbe rg Oberhessen), der Kruzifixus
@@ -35888,7 +35888,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -35904,7 +35904,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -36916,7 +36916,7 @@
         <lb facs="#nrw-museenverband-1_p002_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, Sehlaßfreiheitl — Fernspr. E2 4919
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#nrw-museenverband-1_p002_l004"/>Berlin <unclear cert="0.47">U</unclear> 2, den Ih. <date when="1936-08">August 1936</date>
+        <lb facs="#nrw-museenverband-1_p002_l004"/>Berlin <unclear cert="0.47">U</unclear> 2, den <date when="1936-08-14" type="berichtigt">Ih. August 1936</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#nrw-museenverband-1_p002_l005"/>Diebstahlsanzei ge
@@ -37017,7 +37017,7 @@
       <ab type="ocr" n="10.2">
         <lb facs="#nrw-museenverband-1_p003_l024"/>11) Hausaltar Kreuzigungsgruppe in silbernem graviertem Ge-
         <lb facs="#nrw-museenverband-1_p003_l025"/>häuse. Westdeutsch um 1500. Auktionskatalog Weinberger,
-        <lb facs="#nrw-museenverband-1_p003_l026"/>Wien, <date when="1929-10">Oktober 1929.</date> Nr. 90.
+        <lb facs="#nrw-museenverband-1_p003_l026"/>Wien, <date when="1929-10" type="nebendatum">Oktober 1929.</date> Nr. 90.
       </ab>
       <ab type="ocr" n="11.1">
         <lb facs="#nrw-museenverband-1_p003_l027"/>12) Statuette Christusknabe freistehend. Spanisch 16. bis
@@ -37121,7 +37121,7 @@
         <lb facs="#nrw-museenverband-1_p005_l006"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#nrw-museenverband-1_p005_l007"/>Am 8, <date when="1940-09">September 1940</date> wurde aus dem Herzog Anton Ulrich-Museum
+        <lb facs="#nrw-museenverband-1_p005_l007"/>Am <date when="1940-09-08" type="berichtigt">8, September 1940</date> wurde aus dem Herzog Anton Ulrich-Museum
         <lb facs="#nrw-museenverband-1_p005_l008"/>zu Braunschweig während der Öffnungszeit von 11—13 Uhr die so-
         <lb facs="#nrw-museenverband-1_p005_l009"/>genannte Zahnstangenuhr entwendet.
       </ab>
@@ -37176,7 +37176,7 @@
         <lb facs="#nrw-museenverband-1_p006_l003"/>Geschäftsstelle Schloß Berlin C2, Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#nrw-museenverband-1_p006_l004"/>Berlin € 2, den 29, <date when="1939-08">August 1939</date>
+        <lb facs="#nrw-museenverband-1_p006_l004"/>Berlin € 2, den <date when="1939-08-29" type="berichtigt">29, August 1939</date>
       </ab>
       <ab type="ocr" n="9.1">
         <lb facs="#nrw-museenverband-1_p006_l005"/>Diebstahlsanzeige
@@ -37241,7 +37241,7 @@
         <lb facs="#nrw-museenverband-1_p008_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit <unclear cert="0.33">1</unclear> — Fernspr. 52 49 39
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#nrw-museenverband-1_p008_l004"/>Berlin, den ?. <date when="1939-05">Mai 1939</date>
+        <lb facs="#nrw-museenverband-1_p008_l004"/>Berlin, den <date when="1939-05-02" type="berichtigt">?. Mai 1939</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#nrw-museenverband-1_p008_l005"/>Diebstahlsanzeige
@@ -37278,7 +37278,7 @@
         <lb facs="#nrw-museenverband-1_p009_l003"/>Geschäf lie Schloß ‚Berlin C2, Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#nrw-museenverband-1_p009_l004"/>Berlin € 2, den 4. Fehruar 1938
+        <lb facs="#nrw-museenverband-1_p009_l004"/>Berlin € 2, den <date when="1938-02-04" type="berichtigt">4. Fehruar 1938</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#nrw-museenverband-1_p009_l005"/>Diebstahlsanzeige
@@ -37318,7 +37318,7 @@
         <lb facs="#nrw-museenverband-1_p010_l004"/>Geschäftsstelle Schloßmuseum, Berlin G2, Schloßfreiheitl — Fernspr. 525401
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#nrw-museenverband-1_p010_l005"/>Berlin C 2, den 3, <date when="1943-08">August 1943</date>
+        <lb facs="#nrw-museenverband-1_p010_l005"/>Berlin C 2, den <date when="1943-08-03" type="berichtigt">3, August 1943</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#nrw-museenverband-1_p010_l006"/>Diebstahlsanzeige
@@ -37409,7 +37409,7 @@
         <lb facs="#nrw-museenverband-1_p012_l003"/>Geschäftsstelle Schloßmnseum, Rerlin C2, <unclear cert="0.49">Scehloßfreiheit</unclear> 1 — Fernspr. 524039
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#nrw-museenverband-1_p012_l004"/>Berlin © ?, den 18, <date when="1958-03">Marz 1958</date>
+        <lb facs="#nrw-museenverband-1_p012_l004"/>Berlin © ?, den <date when="1938-03-18" type="berichtigt">18, Marz 1958</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#nrw-museenverband-1_p012_l005"/>Diebstahlsanzeige
@@ -37667,7 +37667,7 @@
         <lb facs="#nrw-museenverband-1_p019_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#nrw-museenverband-1_p019_l004"/>Berlin € ?, den 22, <date when="1938-02">Februar 1938</date>
+        <lb facs="#nrw-museenverband-1_p019_l004"/>Berlin € ?, den <date when="1938-02-22" type="berichtigt">22, Februar 1938</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#nrw-museenverband-1_p019_l005"/>Diebstahlsanzeige
@@ -37795,7 +37795,7 @@
         <lb facs="#nrw-museenverband-1_p022_l003"/>Geschäftsstelle Schloßmuseum, Berlin <unclear cert="0.45">C2,</unclear> <unclear cert="0.16">Sehloßfreiheit]l</unclear> Fernspr. 524939
       </ab>
       <ab type="ocr" n="4.1">
-        <lb facs="#nrw-museenverband-1_p022_l004"/>Berlin 2, den 18, <date when="1941-03">März 1941</date>
+        <lb facs="#nrw-museenverband-1_p022_l004"/>Berlin 2, den <date when="1941-03-18" type="berichtigt">18, März 1941</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#nrw-museenverband-1_p022_l005"/>Diebstahlsanzeige
@@ -37931,7 +37931,7 @@
         <lb facs="#nrw-museenverband-1_p027_l005"/>Fernsprecher: 52 5401 und 52 4939
       </ab>
       <ab type="ocr" n="3.1">
-        <lb facs="#nrw-museenverband-1_p027_l006"/>Berlin, den <date when="1945-02-15">15.Februar 1945</date>
+        <lb facs="#nrw-museenverband-1_p027_l006"/>Berlin, den <date when="1943-02-15" type="berichtigt">15.Februar 1945</date>
       </ab>
       <ab type="ocr" n="4.1">
         <lb facs="#nrw-museenverband-1_p027_l007"/>Jn <unclear cert="0.38">ÄAer</unclear> Zeit zwischen 12. <unclear cert="0.43">Januar</unclear> und 5. <unclear cert="0.41">Februsr/</unclear> 1943 sind aus der
@@ -38233,7 +38233,7 @@
         <lb facs="#nrw-museenverband-1_p034_l003"/><unclear cert="0.47">Geschäftsstelle</unclear> Schloßmuseum, Berlin C2, <unclear cert="0.20">Scehlaßfreiheitl</unclear> — Fernspr. E2 4919
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#nrw-museenverband-1_p034_l004"/>Berlin <unclear cert="0.21">U</unclear> 2, den Th. <date when="1936-08">August 1936</date>
+        <lb facs="#nrw-museenverband-1_p034_l004"/>Berlin <unclear cert="0.21">U</unclear> 2, den <date when="1936-08-14" type="berichtigt">Th. August 1936</date>
       </ab>
       <ab type="ocr" n="9.1">
         <lb facs="#nrw-museenverband-1_p034_l005"/>Diebstahlsanzeige
@@ -38354,7 +38354,7 @@
       <ab type="ocr" n="15.2">
         <lb facs="#nrw-museenverband-1_p035_l028"/>Hausaltar Kreuzigungsgruppe in silbernem graviertem Ge-
         <lb facs="#nrw-museenverband-1_p035_l029"/>häuse. Westdeutsch um 1500. Auktionskatalog Weinberger,
-        <lb facs="#nrw-museenverband-1_p035_l030"/>Wien, <date when="1929-10">Oktober 1929.</date> Nr. 90,
+        <lb facs="#nrw-museenverband-1_p035_l030"/>Wien, <date when="1929-10" type="nebendatum">Oktober 1929.</date> Nr. 90,
       </ab>
       <ab type="ocr" n="16.1">
         <lb facs="#nrw-museenverband-1_p035_l031"/>Statuette Christusknabe freistehend. Spanisch 16. bis
@@ -38465,7 +38465,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -38481,7 +38481,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -40185,7 +40185,7 @@
         <lb facs="#nuernberg-dka-gutbier_p014_l003"/>Fernsprecher: 52 4939
       </ab>
       <ab type="ocr" n="2.1">
-        <lb facs="#nuernberg-dka-gutbier_p014_l004"/>Berlin. Aen 12 <date when="1937-12">Dezember 1937</date>
+        <lb facs="#nuernberg-dka-gutbier_p014_l004"/>Berlin. Aen <date when="1937-12-18" type="berichtigt">12 Dezember 1937</date>
       </ab>
       <ab type="ocr" n="3.1">
         <lb facs="#nuernberg-dka-gutbier_p014_l005"/>Internationaler Verband von Museumsbeamten
@@ -40423,7 +40423,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -40439,7 +40439,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -40880,7 +40880,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -40896,7 +40896,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -42132,7 +42132,7 @@
         <lb facs="#worms-stadtarchiv-grill_p001_l004"/>die zu Aschaffenburg aus
         <lb facs="#worms-stadtarchiv-grill_p001_l005"/>der graphischen Sammlung
         <lb facs="#worms-stadtarchiv-grill_p001_l006"/>in der Nacht vom 21. auf
-        <lb facs="#worms-stadtarchiv-grill_p001_l007"/>99. <date when="1932-06">Juni 1932</date> gestohlen
+        <lb facs="#worms-stadtarchiv-grill_p001_l007"/><date when="1932-06-22" type="berichtigt">99. Juni 1932</date> gestohlen
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#worms-stadtarchiv-grill_p001_l008"/>worden sind.
@@ -42847,7 +42847,7 @@
         <lb facs="#worms-stadtarchiv-grill_p005_l051"/>Größe: H, 376, Br. 260,
       </ab>
       <ab type="ocr" n="12.1">
-        <lb facs="#worms-stadtarchiv-grill_p005_l052"/>. <date when="1939-08-13">13. Aug. 1939</date>
+        <lb facs="#worms-stadtarchiv-grill_p005_l052"/>. <date when="1932-08-19" type="berichtigt">13. Aug. 1939</date>
         <lb facs="#worms-stadtarchiv-grill_p005_l053"/>HAMBURG 5, den <date when="1932-07-05">5. Juli 1932.</date>
         <lb facs="#worms-stadtarchiv-grill_p005_l054"/>Steinthorplatz.
       </ab>
@@ -44313,7 +44313,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -44329,7 +44329,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>

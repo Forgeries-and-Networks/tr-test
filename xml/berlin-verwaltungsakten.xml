@@ -35,7 +35,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -51,7 +51,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -156,7 +156,7 @@
       <ab type="ocr" n="1.1">
         <lb facs="#berlin-verwaltungsakten_p001_l001"/><unclear cert="0.00">DES</unclear> <unclear cert="0.19">re</unclear> <unclear cert="0.32">ee</unclear> <unclear cert="0.00">DANN</unclear> <unclear cert="0.00">VERBAND</unclear>
         <lb facs="#berlin-verwaltungsakten_p001_l002"/>Geschäftsstelle: Schlossmuseum, Berlin <unclear cert="0.18">CR2E</unclear> Schleßfreiheit <unclear cert="0.30">sl,</unclear>
-        <lb facs="#berlin-verwaltungsakten_p001_l003"/>| Fernsprecher: 52 4939 Berlin,den <date when="1942-06"><unclear cert="0.48">15,.Juni</unclear> 1942</date>
+        <lb facs="#berlin-verwaltungsakten_p001_l003"/>| Fernsprecher: 52 4939 Berlin,den <date when="1942-06-15" type="berichtigt"><unclear cert="0.48">15,.Juni</unclear> 1942</date>
       </ab>
       <ab type="ocr" n="3.1">
         <lb facs="#berlin-verwaltungsakten_p001_l004"/><unclear cert="0.37">1%</unclear>
@@ -167,7 +167,7 @@
         <lb facs="#berlin-verwaltungsakten_p001_l009"/>( <unclear cert="0.46">Museenverband</unclear> ) |
         <lb facs="#berlin-verwaltungsakten_p001_l010"/><unclear cert="0.20">a</unclear> <unclear cert="0.31">„eschäftsstelle</unclear> <unclear cert="0.32">Schlogmuseum,</unclear> Berlin <unclear cert="0.29">ee</unclear> der
         <lb facs="#berlin-verwaltungsakten_p001_l011"/>( <unclear cert="0.19">N</unclear> Fernsprecher: 52.5201 <unclear cert="0.20">Schleßfreiheit</unclear> <unclear cert="0.42">15</unclear>
-        <lb facs="#berlin-verwaltungsakten_p001_l012"/><unclear cert="0.23">S</unclear> <unclear cert="0.39">Es</unclear> <unclear cert="0.35">Ä</unclear> den <unclear cert="0.29">15.Juli</unclear> <unclear cert="0.02">194°</unclear> x
+        <lb facs="#berlin-verwaltungsakten_p001_l012"/><unclear cert="0.23">S</unclear> <unclear cert="0.39">Es</unclear> <unclear cert="0.35">Ä</unclear> den <date when="1944-07-15" type="berichtigt"><unclear cert="0.29">15.Juli</unclear> <unclear cert="0.02">194°</unclear></date> x
         <lb facs="#berlin-verwaltungsakten_p001_l013"/>4 <unclear cert="0.29">2</unclear> <unclear cert="0.00">rebetanyesune</unclear> <unclear cert="0.46">ea</unclear> <unclear cert="0.16">Set</unclear>
       </ab>
       <ab type="ocr" n="4.1">
@@ -227,7 +227,7 @@
       <pb n="2" facs="#berlin-verwaltungsakten_p002" xml:id="berlin-verwaltungsakten_pb002" cert="0.74"/>
       <ab type="ocr" n="1.1">
         <lb facs="#berlin-verwaltungsakten_p002_l001"/><unclear cert="0.36">MO</unclear> <unclear cert="0.23">25</unclear> Schiegfreiheit al
-        <lb facs="#berlin-verwaltungsakten_p002_l002"/><date when="1942-06">5,Juni 1942</date>
+        <lb facs="#berlin-verwaltungsakten_p002_l002"/><date when="1942-06-15" type="berichtigt">5,Juni 1942</date>
       </ab>
       <ab type="ocr" n="2.1">
         <lb facs="#berlin-verwaltungsakten_p002_l003"/>NALER VERBAND VON

@@ -51,7 +51,10 @@ Archive gezeigt werden dürfen. Ohne Bilder: in `_config.yml` `show_facsimile: f
 bundle install
 bundle exec jekyll serve
 ```
-Dann `http://localhost:4000` öffnen. (Ruby 3 und Bundler werden gebraucht.)
+Dann `http://localhost:4000` öffnen. (Ruby 3.3 oder neuer und Bundler werden gebraucht.)
+
+`Gemfile.lock` legt die Versionen fest, mit denen auch GitHub baut. Aktualisieren: `bundle update`, lokal prüfen,
+die geänderte Datei mit committen.
 
 ## Sprachen
 
@@ -69,6 +72,11 @@ Filter bei. Die Transkriptionen sind deutsch und werden nicht übersetzt.
 Seitenansicht und Suche lesen die Dateien in `xml/` direkt im Browser. Korrekturen also einfach im XML
 vornehmen, committen und pushen. Ein korrigiertes Wort kann sein `<unclear>` verlieren. Die Zeilen (`<lb/>`)
 nicht löschen, sonst geht die Verknüpfung zum Bildausschnitt verloren.
+
+**Datumsangaben** gehören in `scripts/datumskorrekturen.json`, damit sie beim nächsten Erzeugen erhalten bleiben.
+Je Eintrag stehen dort die Seite, die gelesenen Wörter genau wie im XML (`text`) und entweder das richtige Datum
+(`when`) oder der Grund, warum das Datum nicht zum Rundschreiben gehört (`nebendatum`). Danach Schritt 4 unten
+wiederholen. Passt ein Eintrag nicht genau einmal, bricht das Skript mit einer Meldung ab.
 
 ## Daten neu erzeugen
 
@@ -92,4 +100,4 @@ python3 scripts/build_tei.py <arbeitsordner> scripts/metadaten.json .
 `scripts/metadaten.json` enthält Ort, Archiv und Bestand je PDF – dort lassen sich Angaben ergänzen,
 z. B. eine `"signatur"`. `scripts/ocr-rohdaten.zip` enthält die OCR-Ergebnisse auf Wortebene (Text,
 Position, Konfidenz) als JSON; entpackt als `<arbeitsordner>/pages/` kann Schritt 4 ohne neue OCR
-wiederholt werden.
+wiederholt werden. Fehlen dort die Bilder (`<arbeitsordner>/faksimile/`), bleiben die vorhandenen stehen.

@@ -40,7 +40,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -56,7 +56,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -1135,7 +1135,7 @@
         <lb facs="#mannheim-marchivum-1_p007_l004"/>Geschüftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.42">Schloßfreiheitll</unclear> Fernspr. 524939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#mannheim-marchivum-1_p007_l005"/>Berlin C2, den 8. Junı 1939
+        <lb facs="#mannheim-marchivum-1_p007_l005"/>Berlin C2, den <date when="1939-06-08" type="berichtigt">8. Junı 1939</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#mannheim-marchivum-1_p007_l006"/>Diebstahlsanzeige
@@ -1467,7 +1467,7 @@
         <lb facs="#mannheim-marchivum-1_p015_l006"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#mannheim-marchivum-1_p015_l007"/>% Am <date when="1944-09-08">8. September 1944</date> wurde aus dem Herzog Anton Ulrich-Museum
+        <lb facs="#mannheim-marchivum-1_p015_l007"/>% Am <date when="1940-09-08" type="berichtigt">8. September 1944</date> wurde aus dem Herzog Anton Ulrich-Museum
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#mannheim-marchivum-1_p015_l008"/>zu Braunschweig während der Öffnungszeit von <unclear cert="0.00">11-13</unclear> Uhr die so-
@@ -1546,7 +1546,7 @@
         <lb facs="#mannheim-marchivum-1_p016_l004"/><unclear cert="0.46">a</unclear>
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#mannheim-marchivum-1_p016_l005"/>Fernsprecher: 52 4939 Berlin,den 15.Juni 194
+        <lb facs="#mannheim-marchivum-1_p016_l005"/>Fernsprecher: 52 4939 Berlin,den <date when="1942-06-15" type="berichtigt">15.Juni 194</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#mannheim-marchivum-1_p016_l006"/>Seit dem Jahre 1937 vermißt Herr Dr. 6 rneper Vorsitzender
@@ -2195,7 +2195,7 @@
       <ab type="ocr" n="4.1">
         <lb facs="#mannheim-marchivum-1_p026_l004"/>Geschäftsstelle <unclear cert="0.44">Schloßmuseun,</unclear> Berlin C 2
         <lb facs="#mannheim-marchivum-1_p026_l005"/>Fernsprecher: 52 5401 <unclear cert="0.14">Schloßfreiheit</unclear> 1,
-        <lb facs="#mannheim-marchivum-1_p026_l006"/>den 15. Juli 194:
+        <lb facs="#mannheim-marchivum-1_p026_l006"/>den <date when="1944-07-15" type="berichtigt">15. Juli 194:</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#mannheim-marchivum-1_p026_l007"/>Diebstahleanzei g 2

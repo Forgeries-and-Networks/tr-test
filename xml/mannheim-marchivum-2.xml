@@ -40,7 +40,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -56,7 +56,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -6091,7 +6091,7 @@
       </ab>
       <pb n="34" facs="#mannheim-marchivum-2_p034" xml:id="mannheim-marchivum-2_pb034" cert="0.78"/>
       <ab type="ocr" n="1.1">
-        <lb facs="#mannheim-marchivum-2_p034_l001"/>4 HAMBURG, den 11. Oktober ‘1919.
+        <lb facs="#mannheim-marchivum-2_p034_l001"/>4 HAMBURG, den <date when="1919-10-11" type="berichtigt">11. Oktober ‘1919.</date>
       </ab>
       <ab type="ocr" n="2.1">
         <lb facs="#mannheim-marchivum-2_p034_l002"/>Museum für Kunst und <unclear cert="0.28">IGewerb&amp;,</unclear> <unclear cert="0.19">Steinforplatz.</unclear>
@@ -9790,7 +9790,7 @@
         <lb facs="#mannheim-marchivum-2_p115_l003"/><unclear cert="0.43">Gesehiftsstelle</unclear> <unclear cert="0.24">Schloßmusenm,</unclear> Berlin C2, Schloßfreiheit l Fernspr. E2 4939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#mannheim-marchivum-2_p115_l004"/>Berlin <unclear cert="0.39">C</unclear> <unclear cert="0.39">2,</unclear> den <unclear cert="0.48">Ti.</unclear> <date when="1936-08">August 1936</date>
+        <lb facs="#mannheim-marchivum-2_p115_l004"/>Berlin <unclear cert="0.39">C</unclear> <unclear cert="0.39">2,</unclear> den <date when="1936-08-14" type="berichtigt"><unclear cert="0.48">Ti.</unclear> August 1936</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p115_l005"/>Diebstahlsanzeige
@@ -9865,7 +9865,7 @@
       <ab type="ocr" n="7.1">
         <lb facs="#mannheim-marchivum-2_p116_l019"/>11) Hausaltar Kreuzigungsgruppe in silbernem graviertem Ge-
         <lb facs="#mannheim-marchivum-2_p116_l020"/>häuse. Westdeutsch um 1500. Auktionskatalog Weinberger,
-        <lb facs="#mannheim-marchivum-2_p116_l021"/>Wien, <date when="1929-10">Oktober 1929.</date> Nr. 90.
+        <lb facs="#mannheim-marchivum-2_p116_l021"/>Wien, <date when="1929-10" type="nebendatum">Oktober 1929.</date> Nr. 90.
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#mannheim-marchivum-2_p116_l022"/>12) Statuette Christusknabe freistehend. Spanisch 16. bis
@@ -9906,7 +9906,7 @@
         <lb facs="#mannheim-marchivum-2_p117_l004"/><unclear cert="0.35">mn</unclear> <unclear cert="0.33">nn</unclear> nn
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#mannheim-marchivum-2_p117_l005"/>Berlin C 2, den 11. <unclear cert="0.42">Septernber</unclear> 1936
+        <lb facs="#mannheim-marchivum-2_p117_l005"/>Berlin C 2, den <date when="1936-09-11" type="berichtigt">11. <unclear cert="0.42">Septernber</unclear> 1936</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p117_l006"/>Diebstahlsanzeige
@@ -10038,7 +10038,7 @@
         <lb facs="#mannheim-marchivum-2_p120_l003"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheitl Fernspr. E2 4939
       </ab>
       <ab type="ocr" n="4.1">
-        <lb facs="#mannheim-marchivum-2_p120_l004"/>Berlin ( 2, den 11. Dezemlier 1936
+        <lb facs="#mannheim-marchivum-2_p120_l004"/>Berlin ( 2, den <date when="1936-12-11" type="berichtigt">11. Dezemlier 1936</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#mannheim-marchivum-2_p120_l005"/>. Diebstahlsanzeige
@@ -10223,7 +10223,7 @@
         <lb facs="#mannheim-marchivum-2_p123_l003"/><unclear cert="0.43">Geschiftsstelle</unclear> Schloßmuseum, Berlin C2, Schloßfreiheit ] Fernspr. E.2 41939
       </ab>
       <ab type="ocr" n="4.1">
-        <lb facs="#mannheim-marchivum-2_p123_l004"/>Berlin © 2, den <unclear cert="0.48">3%.</unclear> <date when="1937-01">Januar 1937</date>
+        <lb facs="#mannheim-marchivum-2_p123_l004"/>Berlin © 2, den <date when="1937-01-20" type="berichtigt"><unclear cert="0.48">3%.</unclear> Januar 1937</date>
       </ab>
       <ab type="ocr" n="5.1">
         <lb facs="#mannheim-marchivum-2_p123_l005"/>Diebstahlsanzeige
@@ -10299,7 +10299,7 @@
       <ab type="ocr" n="3.1">
         <lb facs="#mannheim-marchivum-2_p125_l002"/><unclear cert="0.26">(Museenverb</unclear> and)
         <lb facs="#mannheim-marchivum-2_p125_l003"/>Geschüftsstelle Schloßmuseum, Berlin C2, <unclear cert="0.49">Schloßfreiheit]</unclear> Fernspr. <unclear cert="0.23">12</unclear> 4939
-        <lb facs="#mannheim-marchivum-2_p125_l004"/>Berlin C 2, den 16. Fehruar 1937
+        <lb facs="#mannheim-marchivum-2_p125_l004"/>Berlin C 2, den <date when="1937-02-16" type="berichtigt">16. Fehruar 1937</date>
         <lb facs="#mannheim-marchivum-2_p125_l005"/>&gt; <unclear cert="0.38">m</unclear>
         <lb facs="#mannheim-marchivum-2_p125_l006"/>Diebstahlsanzeige
         <lb facs="#mannheim-marchivum-2_p125_l007"/><unclear cert="0.13">P}</unclear> Am Montag, dem <unclear cert="0.44">25.Januar,</unclear> sind
@@ -10636,7 +10636,7 @@
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p133_l006"/>om Aus den <unclear cert="0.11">Diensträunmen</unclear> des <unclear cert="0.07">Nechnungsamts</unclear> beim Württ. Finanz-
         <lb facs="#mannheim-marchivum-2_p133_l007"/>ministerium in <unclear cert="0.37">Stuligart</unclear> ıst, allem Anschein nach schon in der Zeit
-        <lb facs="#mannheim-marchivum-2_p133_l008"/>zwischen dem 1. Aprıl und 48. <date when="1937-05">Mai 1937,</date> das als Leihgabe (er Staats-
+        <lb facs="#mannheim-marchivum-2_p133_l008"/>zwischen dem 1. Aprıl und <date when="1937-05-18" type="berichtigt">48. Mai 1937,</date> das als Leihgabe (er Staats-
         <lb facs="#mannheim-marchivum-2_p133_l009"/>galerie Stuttgart dorthin gegebene <unclear cert="0.41">Ölgemälde</unclear> von Johann Baptist Seele,
         <lb facs="#mannheim-marchivum-2_p133_l010"/>„Das Lied von der Treue‘ (nach einer Ballade von Bürger), entwendet
         <lb facs="#mannheim-marchivum-2_p133_l011"/>worden. Das au! Leinwand <unclear cert="0.16">wemalte</unclear> Bild mißt 61 x 86 cm und befand
@@ -10862,7 +10862,7 @@
         <lb facs="#mannheim-marchivum-2_p138_l008"/><unclear cert="0.38">u</unclear> <unclear cert="0.00">nn.</unclear> <unclear cert="0.41">225732</unclear> z <unclear cert="0.00">5m</unclear> <unclear cert="0.00">es:</unclear> ===
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#mannheim-marchivum-2_p138_l009"/>Am <date when="1957-11-15">15. November 1957</date> wurde festgestellt, dass in der evange-
+        <lb facs="#mannheim-marchivum-2_p138_l009"/>Am <date when="1937-11-13" type="berichtigt">15. November 1957</date> wurde festgestellt, dass in der evange-
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#mannheim-marchivum-2_p138_l010"/>lischen Kirche zu Ortenbe rg Oberhessen), der Kruzifixus

@@ -40,7 +40,7 @@
         <p>Der Text wurde mit Tesseract 5.3.4 (Sprachmodell deu) aus Fotografien und Scans gelesen und nicht manuell korrigiert. Jede Seite wurde mit zwei Binarisierungen (Otsu, Sauvola) gelesen; übernommen wurde die Variante mit mehr sicher erkannten Zeichen.</p>
         <p>Zeilen werden mit lb markiert; lb/@facs verweist auf die Zone der Zeile im Faksimile (Koordinaten in Pixeln des OCR-Bildes, siehe surface/@lrx und @lry).</p>
         <p>Wörter mit einer OCR-Konfidenz unter 50 % sind als unclear ausgezeichnet; @cert gibt die Konfidenz als Wert zwischen 0 und 1 an. pb/@cert und zone/@cert enthalten die mittlere Wortkonfidenz der Seite bzw. Zeile.</p>
-        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Fehlerkennungen sind möglich.</p>
+        <p>Datumsangaben wurden automatisch per Mustererkennung als date mit normalisiertem @when ausgezeichnet (nur Jahre 1870–1960). Die Fundstellen wurden mit den Faksimiles verglichen: Bei date/@type="berichtigt" folgt @when dem Faksimile, der Text gibt weiterhin die Lesung der OCR wieder. date/@type="nebendatum" kennzeichnet Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier oder als Erwähnung im Text. Nicht erkannte Datumsangaben sind möglich.</p>
         <p>Silbentrennungen am Zeilenende bleiben erhalten (diplomatische Wiedergabe der OCR).</p>
         <p>Seiten mit schwachem Ergebnis wurden zusätzlich in 90, 180 und 270 Grad gelesen; je Bildbereich wurde die Lesung mit den meisten sicher erkannten Zeichen übernommen. ab/@rend="rotate(…)" nennt die Drehung (im Uhrzeigersinn), in der ein Block gelesen wurde; die Koordinaten beziehen sich immer auf das ungedrehte Bild.</p>
       </editorialDecl>
@@ -56,7 +56,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-07">Automatische Texterkennung und TEI-Erzeugung</change>
+      <change when="2026-12-29">Automatische Texterkennung und TEI-Erzeugung</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -1849,7 +1849,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l006"/>m. Berlin <unclear cert="0.01">2,</unclear> Schloßfreiheit 1 —- Fernspr. <unclear cert="0.15">325401</unclear>
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l007"/>99. <date when="1943-12">Dez. 1943</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l007"/><date when="1943-12-29" type="berichtigt">99. Dez. 1943</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l008"/>Berlin € 2. (Datum der Ausfertigung )
@@ -1858,7 +1858,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l009"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="9.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l010"/>. <date when="1943-11">November 1943</date> wurden <unclear cert="0.47">schleißheimer</unclear> Schloß-Depot an-
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l010"/>. <date when="1943-11-12" type="berichtigt">November 1943</date> wurden <unclear cert="0.47">schleißheimer</unclear> Schloß-Depot an-
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l011"/><unclear cert="0.00">r</unclear> Verlegung folgende v <unclear cert="0.00">n.der</unclear> Bayer.
         <lb facs="#berlin-zentralarchiv-mikrofilme_p004_l012"/>Staatsgemäldesammlungen gestohlen:
       </ab>
@@ -1925,7 +1925,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l009"/><unclear cert="0.41">Fernsprecher:</unclear> 52 5401
       </ab>
       <ab type="ocr" n="9.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l010"/>Berlin © 2, den <date when="1943-12-15"><unclear cert="0.41">15.Dezember</unclear> 1943</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l010"/>Berlin © 2, den <date when="1943-12-16" type="berichtigt"><unclear cert="0.41">15.Dezember</unclear> 1943</date>
         <lb facs="#berlin-zentralarchiv-mikrofilme_p006_l011"/>Diebstahlsanzeige.
       </ab>
       <ab type="ocr" n="11.1">
@@ -2193,7 +2193,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l006"/>Geschäftsstelle <unclear cert="0.41">Schloßmuseum,</unclear> Berlin C2, Schloßfreiheitl Fermapr. 524239
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l007"/>Berlin C <unclear cert="0.23">2,</unclear> <unclear cert="0.23">den</unclear> 27, <date when="1942-10">Oktober 1942</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l007"/>Berlin C <unclear cert="0.23">2,</unclear> <unclear cert="0.23">den</unclear> <date when="1942-10-27" type="berichtigt">27, Oktober 1942</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p011_l008"/>Diebstahlsanzeige
@@ -2692,7 +2692,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l006"/>Geschäftsstelle <unclear cert="0.29">Schloßmusenm,</unclear> Berlin <unclear cert="0.00">2,</unclear> Schloßfreiheit 1 — Fermepr. 524039
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l007"/>Berlin € 2. den <date when="1910-09-14">14. September 1910</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l007"/>Berlin € 2. den <date when="1940-09-14" type="berichtigt">14. September 1910</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p023_l008"/>Diebstahlsanzeige
@@ -3004,7 +3004,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l005"/>Geschäftsstelle Schloßmuseum, Berlin €2, <unclear cert="0.41">Schioßfreiheitl</unclear> — Fernspr. 524939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l006"/>Berlin <unclear cert="0.38">2,</unclear> den <date when="1939-06-01"><unclear cert="0.20">»1.</unclear> Juni 1939</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l006"/>Berlin <unclear cert="0.38">2,</unclear> den <date when="1939-06-21" type="berichtigt"><unclear cert="0.20">»1.</unclear> Juni 1939</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p030_l007"/>Diebstahlsanzeige
@@ -3244,7 +3244,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l006"/>Berlin, den <date when="1930-05-02">2. Mai 1930</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l006"/>Berlin, den <date when="1939-05-02" type="berichtigt">2. Mai 1930</date>
       </ab>
       <ab type="ocr" n="9.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p036_l007"/>Diebstahlsanzeige
@@ -3285,7 +3285,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfrei heit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l006"/>Berlin € 2, den 16. <unclear cert="0.30">Januar</unclear> 19539
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l006"/>Berlin € 2, den <date when="1939-01-16" type="berichtigt">16. <unclear cert="0.30">Januar</unclear> 19539</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p037_l007"/>Diebstahlsanzeige
@@ -3619,7 +3619,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l005"/>Geschäftsstelle Schloßmuseum, Berlin € 2, Schloßfreiheit | — <unclear cert="0.33">Fernspr.</unclear> 52939
       </ab>
       <ab type="ocr" n="7.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l006"/>Berlin © 2. den 22. <unclear cert="0.46">Fehrwar</unclear> 1938
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l006"/>Berlin © 2. den <date when="1938-02-22" type="berichtigt">22. <unclear cert="0.46">Fehrwar</unclear> 1938</date>
       </ab>
       <ab type="ocr" n="8.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p044_l007"/>Diebstahlsanzeige
@@ -3725,7 +3725,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l007"/>Diebstahlsanzeige
       </ab>
       <ab type="ocr" n="8.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l008"/>Am Sonntag, dem 2%. <date when="1938-01">Januar 1938,</date> wurden aus dem St. Annen-
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l008"/>Am Sonntag, dem <date when="1938-01-24" type="berichtigt">2%. Januar 1938,</date> wurden aus dem St. Annen-
         <lb facs="#berlin-zentralarchiv-mikrofilme_p046_l009"/>Museum zu Lübeck folgende Gegenstände entwendet:
       </ab>
       <ab type="ocr" n="9.1">
@@ -3789,7 +3789,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 4 — <unclear cert="0.23">Fernpr.</unclear> 521030
       </ab>
       <ab type="ocr" n="6.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l006"/>Berlin € 2, den <date when="1937-12-01"><unclear cert="0.36">1.</unclear> Dezember 1937</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l006"/>Berlin € 2, den <date when="1937-12-31" type="berichtigt"><unclear cert="0.36">1.</unclear> Dezember 1937</date>
       </ab>
       <ab type="ocr" n="7.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p047_l007"/>Diebstahlsanzeige
@@ -3974,7 +3974,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l005"/>Geschäftsstelle <unclear cert="0.41">Schloßmuseum,</unclear> Berlin <unclear cert="0.15">2,</unclear> Schloßfreiheit 1 — Fernspr. 524939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l006"/>Berlin © 2, den <date when="1957-06-17">17. Juni 1957</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l006"/>Berlin © 2, den <date when="1937-06-17" type="berichtigt">17. Juni 1957</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p051_l007"/>Diebstahlsanzeige
@@ -4095,7 +4095,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l005"/>Geschäftsstelle Schloßmuseum, Berlin C2, Schloßfreiheit 1 — Fermpr. E24939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l006"/>Berlin © 2, den 16. Fehruar 19537
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l006"/>Berlin © 2, den <date when="1937-02-16" type="berichtigt">16. Fehruar 19537</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p055_l007"/>Diebstahlsanzeige
@@ -4156,7 +4156,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l005"/><unclear cert="0.46">Geschäftsstelle</unclear> Schloßmuseum, Berlin <unclear cert="0.50">C2,</unclear> Schloßfreiheit <unclear cert="0.47">1</unclear> — Fermpr. E24939
       </ab>
       <ab type="ocr" n="5.1">
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l006"/>Berlin € 2, den <date when="1957-02-05"><unclear cert="0.06">5.</unclear> Februar 1957</date>
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l006"/>Berlin € 2, den <date when="1937-02-03" type="berichtigt"><unclear cert="0.06">5.</unclear> Februar 1957</date>
       </ab>
       <ab type="ocr" n="6.1">
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l007"/>Diebstahlsanzeige
@@ -4165,7 +4165,7 @@
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l008"/>Aus den Sammlungen des Ger-
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l009"/>manischen <unclear cert="0.21">Museumsin</unclear> <unclear cert="0.21">Nürnberg</unclear>
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l010"/>wurde in der Zeit zwischen dem
-        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l011"/>3%. und <date when="1957-01-29">29. <unclear cert="0.35">Januar</unclear> 1957</date> aus
+        <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l011"/>3%. und <date when="1937-01-29" type="berichtigt">29. <unclear cert="0.35">Januar</unclear> 1957</date> aus
         <lb facs="#berlin-zentralarchiv-mikrofilme_p056_l012"/><unclear cert="0.14">einemfrässkischenllansaltärchen</unclear>
       </ab>
       <ab type="ocr" n="8.1">

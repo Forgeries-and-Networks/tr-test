@@ -132,15 +132,23 @@ input[type="search"], input[type="number"], select {
 .abschnittkopf h2 { font-size: 2rem; }
 .abschnittkopf p { margin: 0; color: var(--bleistift); max-width: 38rem; }
 
+/* Jede Jahresspalte ist mindestens 24 px breit; wird es zu eng, scrollt das Diagramm waagerecht. */
+.balkenrahmen { overflow-x: auto; padding: 3px 3px 2.2rem; margin: 0 -3px; }
 .balken {
-  list-style: none; margin: 0 0 2.2rem; padding: 0;
-  display: flex; align-items: flex-end; gap: 2px; height: 9.5rem;
+  list-style: none; margin: 0; padding: 0; width: 100%; min-width: max-content;
+  display: flex; align-items: stretch; gap: 2px; height: 11rem;
   border-bottom: 1px solid var(--tinte);
 }
-.balken li { flex: 1 1 0; height: 100%; position: relative; display: flex; align-items: flex-end; min-width: 0; }
-.balken a { display: block; width: 100%; height: var(--h); min-height: 3px; background: var(--stempel); }
-.balken a:hover, .balken a:focus-visible { background: var(--stempel-tief); outline-offset: 1px; }
-.balken .nichts { display: block; width: 100%; height: 1px; }
+.balken li { flex: 1 0 24px; position: relative; display: flex; }
+.balken a {
+  display: flex; flex-direction: column; justify-content: flex-end; width: 100%; height: 100%;
+  color: var(--bleistift); text-decoration: none; text-align: center;
+}
+.balken a:hover { background: var(--karton-tief); }
+.balken .anzahl { font-size: .72rem; line-height: 1.4rem; font-variant-numeric: tabular-nums; }
+.balken .saeule { height: calc((100% - 1.4rem) * var(--pct) / 100); min-height: 3px; background: var(--stempel); }
+.balken a:hover .saeule, .balken a:focus-visible .saeule { background: var(--stempel-tief); }
+.balken .nichts { display: block; width: 100%; }
 .balken .jahr {
   position: absolute; top: calc(100% + .35rem); left: 50%; transform: translateX(-50%);
   font-size: .78rem; color: var(--bleistift); font-variant-numeric: tabular-nums;
@@ -165,7 +173,8 @@ input[type="search"], input[type="number"], select {
 .konf { display: inline-block; padding-bottom: .3rem; background: linear-gradient(var(--stempel), var(--stempel)) left bottom / var(--k) 3px no-repeat, linear-gradient(var(--linie), var(--linie)) left bottom / 100% 3px no-repeat; min-width: 3.6rem; }
 
 /* ---------- Bestandsansicht ---------- */
-.akte { display: block; }
+/* Aktenkopf und Betrachter füllen zusammen das Fenster unter der Kopfzeile */
+.akte { display: flex; flex-direction: column; height: calc(100vh - var(--kopfhoehe)); height: calc(100dvh - var(--kopfhoehe)); min-height: 34rem; }
 .aktenkopf {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .7rem 2.5rem; align-items: end;
   padding: 1rem clamp(1rem, 3vw, 2rem) .9rem;
@@ -181,7 +190,7 @@ input[type="search"], input[type="number"], select {
 
 .viewer {
   display: grid; grid-template-columns: 6.75rem minmax(0, 1.15fr) minmax(19rem, 1fr);
-  height: calc(100vh - var(--kopfhoehe)); height: calc(100dvh - var(--kopfhoehe)); min-height: 32rem;
+  grid-template-rows: minmax(0, 1fr); flex: 1 1 0; min-height: 24rem;
   border-top: 1px solid var(--linie); border-bottom: 1px solid var(--linie);
 }
 .leiste { overflow-y: auto; background: var(--karton-tief); border-right: 1px solid var(--linie); }
@@ -202,7 +211,9 @@ input[type="search"], input[type="number"], select {
 .bild { display: flex; flex-direction: column; min-width: 0; background: var(--buehne); }
 .werkzeug { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; padding: .45rem .75rem; background: var(--karton); border-bottom: 1px solid var(--linie); min-height: 2.9rem; }
 .werkzeug-info { margin-left: auto; font-size: .85rem; color: var(--bleistift); font-variant-numeric: tabular-nums; }
-.buehne { position: relative; flex: 1; overflow: hidden; cursor: grab; touch-action: none; }
+/* Eingepasst scrollt ein Finger die Seite, vergrößert verschiebt er das Bild; zwei Finger zoomen es immer */
+.buehne { position: relative; flex: 1; overflow: hidden; cursor: grab; touch-action: pan-x pan-y; }
+.buehne.vergroessert { touch-action: none; }
 .buehne.zieht { cursor: grabbing; }
 .buehne:focus-visible { outline-offset: -3px; }
 .blatt { position: absolute; left: 0; top: 0; transform-origin: 0 0; box-shadow: 0 0 0 1px rgba(0, 0, 0, .25); }
@@ -231,10 +242,12 @@ input[type="search"], input[type="number"], select {
 .transkription .z:hover { background: #F0F1EC; }
 .transkription .z.aktiv { background: var(--stempel-hauch); border-left-color: var(--stempel); }
 .transkription .z.absatz { margin-top: .85em; }
-.transkription .z.schwach { opacity: .5; }
-.transkription .z.schwach:hover, .transkription .z.schwach.aktiv { opacity: 1; }
+.transkription .z:focus-visible { outline-offset: -2px; }
+.transkription .z.schwach, .legende .schwach { color: var(--bleistift); border-left: 3px dotted var(--bleistift); }
+.transkription .z.schwach.aktiv { border-left: 3px solid var(--stempel); }
+.legende .schwach { padding-left: .5rem; }
 .unsicher { color: var(--rotstift); text-decoration: underline dotted 1px; text-underline-offset: .22em; }
-.ohne-unsicher .unsicher { display: none; }
+.ausgelassen { color: var(--bleistift); }
 .transkription time, .legende time { text-decoration: underline solid rgba(91, 58, 140, .5); text-decoration-thickness: 2px; text-underline-offset: .2em; }
 mark { background: var(--gelb); color: inherit; padding: 0 .06em; border-radius: 2px; }
 .lade, .leerseite, .fehler { font-style: italic; color: var(--bleistift); }
@@ -250,14 +263,16 @@ mark { background: var(--gelb); color: inherit; padding: 0 .06em; border-radius:
 .suchkopf { padding-top: clamp(1.75rem, 5vw, 3rem); }
 .suchkopf h1 { font-size: clamp(2.2rem, 5vw, 3.1rem); margin-bottom: 1.25rem; }
 .filter { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1.1rem; font-size: .95rem; }
-.filter label { display: inline-flex; align-items: center; gap: .45rem; }
+.filter label { display: inline-flex; align-items: center; gap: .45rem; max-width: 100%; }
 .filter input[type="number"] { width: 6rem; }
-.filter select { max-width: 22rem; }
+.filter select { max-width: 22rem; min-width: 0; flex: 0 1 auto; }
 .suchhilfe { margin-top: 1rem; font-size: .93rem; }
 .suchhilfe summary { cursor: pointer; color: var(--stempel); width: max-content; }
 .suchhilfe ul { margin: .5rem 0 0; padding-left: 1.2rem; max-width: 44rem; color: var(--bleistift); }
 .suchhilfe li { margin-bottom: .25rem; }
 .status { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--linie); color: var(--bleistift); }
+.varianten { margin: .35rem 0 0; font-size: .93rem; }
+.ladefehler { margin: .6rem 0 0; padding: .5rem .8rem; color: var(--rotstift); background: var(--papier); border-left: 3px solid var(--rotstift); }
 .treffergruppe { margin-top: 2.25rem; }
 .treffergruppe h2 { font-size: 1.55rem; }
 .treffergruppe h2 a { color: var(--tinte); text-decoration: none; }
@@ -284,14 +299,16 @@ mark { background: var(--gelb); color: inherit; padding: 0 .06em; border-radius:
 .prosa table { width: 100%; border-collapse: collapse; font-size: .95rem; margin: 1rem 0; }
 .prosa th, .prosa td { text-align: left; padding: .45rem .6rem .45rem 0; border-top: 1px solid var(--linie); vertical-align: top; }
 .prosa th { font-weight: 400; color: var(--bleistift); font-size: .85rem; border-top: 0; }
-.prosa td.zahl { text-align: right; font-variant-numeric: tabular-nums; }
+.prosa td { overflow-wrap: anywhere; }
+.prosa .zahl { text-align: right; padding-right: 1rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .legende { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1rem; margin: 1rem 0; }
 .legende dt { min-width: 7rem; }
 .legende dd { margin: 0; }
 
 /* ---------- Schmale Bildschirme ---------- */
 @media (max-width: 960px) {
-  .viewer { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 58vh auto; height: auto; min-height: 0; }
+  .akte { display: block; height: auto; min-height: 0; }
+  .viewer { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 58vh auto; min-height: 0; }
   .leiste { border-right: 0; border-bottom: 1px solid var(--linie); overflow-x: auto; overflow-y: hidden; }
   .leiste-liste { display: flex; padding: .4rem; }
   .leiste-liste li { flex: 0 0 4.2rem; }
@@ -313,7 +330,6 @@ mark { background: var(--gelb); color: inherit; padding: 0 .06em; border-radius:
   .seitenlink { flex-direction: row; gap: .75rem; align-items: baseline; }
   .aktenkopf { grid-template-columns: minmax(0, 1fr); }
   .aktenaktionen, .aktenhinweis { grid-column: 1; grid-row: auto; justify-content: flex-start; }
-  .balken .jahr { font-size: .7rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }

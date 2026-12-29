@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Jekyll und Bundler (Gemfile.lock gehört ins Repository)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+
+# Python
+__pycache__/

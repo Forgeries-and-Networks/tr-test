@@ -30,6 +30,7 @@ de:
   chronik_titel: Datierte Seiten nach Jahr
   chronik_liste: Seiten je Jahr
   seiten_wort: Seiten
+  seite_wort: Seite
   keine_seiten: keine Seiten
   register_titel: Bestände
   sp_ort: Ort und Archiv
@@ -48,7 +49,8 @@ de:
   verkleinern: Verkleinern
   vergroessern: Vergrößern
   einpassen: Einpassen
-  buehne_label: "Faksimile; zum Zoomen Mausrad oder Plus und Minus, zum Verschieben ziehen"
+  buehne_label: "Faksimile; Zoomen mit Plus und Minus, dem Mausrad oder zwei Fingern, Verschieben mit den Pfeiltasten oder durch Ziehen, 0 passt das Bild ein"
+  zeilen_hilfe: "In der Transkription wechseln die Pfeiltasten auf und ab die Zeile; Enter markiert sie im Faksimile."
   transkription: Transkription
   vorige: Vorige Seite
   naechste: Nächste Seite
@@ -67,7 +69,8 @@ de:
   jahr_bis: bis
   unscharf: Umlaute und ß vereinfachen
   suchhilfe: So funktioniert die Suche
-  lade_alle: Lade die Texte aller Bestände …
+  ergebnisse: Suchergebnisse
+  lade_alle: Lade die Texte der Bestände …
   noscript_suche: "Die Suche braucht JavaScript. Die Volltexte liegen als TEI-XML vor, siehe"
 en:
   sprache_name: English
@@ -99,6 +102,7 @@ en:
   chronik_titel: Dated pages by year
   chronik_liste: Pages per year
   seiten_wort: pages
+  seite_wort: page
   keine_seiten: no pages
   register_titel: Holdings
   sp_ort: Place and archive
@@ -116,7 +120,8 @@ en:
   verkleinern: Zoom out
   vergroessern: Zoom in
   einpassen: Fit
-  buehne_label: "Facsimile; zoom with the mouse wheel or plus and minus, drag to move"
+  buehne_label: "Facsimile; zoom with plus and minus, the mouse wheel or two fingers, move with the arrow keys or by dragging, 0 fits the image"
+  zeilen_hilfe: "In the transcription, the up and down arrow keys change the line; Enter marks it in the facsimile."
   transkription: Transcription
   vorige: Previous page
   naechste: Next page
@@ -134,5 +139,6 @@ en:
   jahr_bis: to
   unscharf: Simplify umlauts and ß
   suchhilfe: How search works
-  lade_alle: Loading the texts of all holdings …
+  ergebnisse: Search results
+  lade_alle: Loading the texts of the holdings …
   noscript_suche: "Search needs JavaScript. The full texts are available as TEI-XML, see"

@@ -41,22 +41,34 @@ alt_url: /methode/
   <h2>What the markings mean</h2>
   <dl class="legende">
     <dt><span class="unsicher">red dotted</span></dt>
-    <dd>a word recognised with less than 50 % confidence. You can hide these words in the page view.</dd>
+    <dd>a word recognised with less than 50 % confidence. You can hide these words in the page view;
+      <span class="ausgelassen">[…]</span> then takes their place.</dd>
+    <dt><span class="schwach">grey with a line</span></dt>
+    <dd>a line whose words average less than 50 % confidence.</dd>
     <dt><time>underlined</time></dt>
-    <dd>a date recognised automatically, for example in the letterhead. Dates in object descriptions are recognised
-      as well, and reading errors are possible.</dd>
+    <dd>a date recognised automatically, for example in the letterhead or in the text. Point to it to see whether
+      it has been corrected.</dd>
     <dt><mark>yellow</mark></dt>
     <dd>a search hit.</dd>
   </dl>
   <p>“OCR confidence” is the average certainty that Tesseract reports for the words on a page or in a holding.
     It is an indication, not an error rate.</p>
 
+  <h2>How the dates were checked</h2>
+  <p>The chart by year and the year filter depend on the recognised dates, so all of them were compared with the
+    facsimiles. Where a date had been misread or was incomplete, such as 1957 for 1937, the <code>@when</code> attribute holds the
+    correct date and the element carries <code>type="berichtigt"</code> (corrected); the text stays as it was read.
+    Dates that do not belong to the circular carry <code>type="nebendatum"</code> (secondary date) and count neither
+    towards the year of the page nor towards the period of the holding: they appear on reused paper or refer to
+    another event. Dates that text recognition missed altogether are still missing, and
+    individual errors are possible despite the check.</p>
+
   <h2>The data format</h2>
   <p>Each holding is one file following TEI P5. The facsimile is described in the <code>facsimile</code> element:
     one <code>surface</code> per page with its image, and one <code>zone</code> per line of text. The text follows in
     <code>text/body/div</code>: <code>pb</code> marks the start of a page, <code>ab</code> a block of text found by
     text recognition, and <code>lb</code> the start of a line, which points to its zone via <code>@facs</code>.</p>
-<pre><code>&lt;pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/&gt;
+<pre tabindex="0"><code>&lt;pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/&gt;
 &lt;ab type="ocr" n="3.1"&gt;
   &lt;lb facs="#karlsruhe-gla_p001_l004"/&gt;Berlin C 2, den &lt;date when="1944-05-12"&gt;12. Mai 1944&lt;/date&gt;
   &lt;lb facs="#karlsruhe-gla_p001_l005"/&gt;Diebstahlsanzeige

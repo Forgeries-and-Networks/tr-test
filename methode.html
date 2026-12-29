@@ -39,15 +39,27 @@ alt_url: /en/method/
   <h2>Was die Markierungen bedeuten</h2>
   <dl class="legende">
     <dt><span class="unsicher">rot gepunktet</span></dt>
-    <dd>Wort mit einer Erkennungs-Konfidenz unter 50 %. In der Seitenansicht lässt es sich ausblenden.</dd>
+    <dd>Wort mit einer Erkennungs-Konfidenz unter 50 %. In der Seitenansicht lässt es sich ausblenden;
+      an seiner Stelle steht dann <span class="ausgelassen">[…]</span>.</dd>
+    <dt><span class="schwach">grau mit Randlinie</span></dt>
+    <dd>Zeile, deren Wörter im Mittel unter 50 % Konfidenz liegen.</dd>
     <dt><time>unterstrichen</time></dt>
-    <dd>automatisch erkanntes Datum, zum Beispiel aus dem Briefkopf. Auch Daten in Objektbeschreibungen werden
-      erkannt, und Lesefehler sind möglich.</dd>
+    <dd>automatisch erkanntes Datum, zum Beispiel aus dem Briefkopf oder aus dem Text. Ob es berichtigt wurde,
+      steht im Hinweis, der beim Zeigen auf das Datum erscheint.</dd>
     <dt><mark>gelb</mark></dt>
     <dd>Suchtreffer.</dd>
   </dl>
   <p>Die Zahl „OCR-Konfidenz“ ist die mittlere Sicherheit, die Tesseract für die Wörter einer Seite oder eines
     Bestands angibt. Sie ist ein Anhaltspunkt, keine Fehlerquote.</p>
+
+  <h2>Wie die Datumsangaben geprüft sind</h2>
+  <p>Jahresdiagramm und Jahresfilter hängen an den erkannten Daten. Deshalb wurden alle Fundstellen mit den
+    Faksimiles verglichen. War ein Datum falsch oder unvollständig gelesen, etwa 1957 statt 1937, steht im Attribut
+    <code>@when</code> das richtige Datum und <code>type="berichtigt"</code>; der gelesene Text bleibt, wie er ist.
+    Daten, die nicht zum Rundschreiben gehören, tragen <code>type="nebendatum"</code> und zählen weder für das Jahr
+    der Seite noch für den Zeitraum des Bestands: Sie stehen auf wiederverwendetem Papier oder nennen ein anderes
+    Ereignis. Datumsangaben, die die Texterkennung ganz verfehlt hat, fehlen weiterhin, und
+    einzelne Fehler sind trotz der Prüfung möglich.</p>
 
   <h2>Das Datenformat</h2>
   <p>Je Bestand gibt es eine Datei nach TEI P5. Das Faksimile steht im Element <code>facsimile</code>: je Seite
@@ -55,7 +67,7 @@ alt_url: /en/method/
     <code>text/body/div</code>: <code>pb</code> markiert den Seitenanfang, <code>ab</code> einen von der
     Texterkennung gefundenen Textblock und <code>lb</code> den Zeilenanfang, der über <code>@facs</code> auf seine
     Zone zeigt.</p>
-<pre><code>&lt;pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/&gt;
+<pre tabindex="0"><code>&lt;pb n="1" facs="#karlsruhe-gla_p001" xml:id="karlsruhe-gla_pb001" cert="0.90"/&gt;
 &lt;ab type="ocr" n="3.1"&gt;
   &lt;lb facs="#karlsruhe-gla_p001_l004"/&gt;Berlin C 2, den &lt;date when="1944-05-12"&gt;12. Mai 1944&lt;/date&gt;
   &lt;lb facs="#karlsruhe-gla_p001_l005"/&gt;Diebstahlsanzeige

@@ -31,34 +31,42 @@ layout: default
           <code>gestohlen</code> (stolen), <code>Silber</code>, <code>Uhr</code> (clock, watch).</li>
         <li>Several words: finds pages on which all of them occur.</li>
         <li>“In quotation marks” searches for an exact phrase.</li>
-        <li>An asterisk stands for any number of characters: <code>Porzellan*</code> also finds Porzellangruppe.
+        <li>Without an asterisk, only whole words are found: <code>Uhr</code> does not find Uhren or Taschenuhr.</li>
+        <li>An asterisk stands for any number of letters: <code>Porzellan*</code> also finds Porzellangruppe,
+          <code>*kelch*</code> also finds Abendmahlskelche. If this gives more results, they are offered above the hits.
           A question mark stands for exactly one character: <code>Diebstahl?anzeige</code>.</li>
         <li>Upper and lower case do not matter. Words hyphenated at the end of a line are joined for searching.</li>
         <li>The texts come from text recognition and contain reading errors. If you find nothing, try spelling
           variants or part of a word with an asterisk.</li>
-        <li>The year filter uses the first date recognised on a page; pages without a date are then left out.</li>
+        <li>The year filter uses the first date recognised on a page; pages without a date are then left out.
+          Dates that do not belong to the circular, for example on reused paper, do not count.</li>
       </ul>
       {% else %}
       <ul>
         <li>Mehrere Wörter: Es werden Seiten gefunden, auf denen alle vorkommen.</li>
         <li>„In Anführungszeichen“ sucht eine genaue Wortfolge.</li>
-        <li>Ein Stern ersetzt beliebig viele Zeichen: <code>Porzellan*</code> findet auch Porzellangruppe.
+        <li>Ohne Stern werden nur ganze Wörter gefunden: <code>Uhr</code> findet weder Uhren noch Taschenuhr.</li>
+        <li>Ein Stern ersetzt beliebig viele Buchstaben: <code>Porzellan*</code> findet auch Porzellangruppe,
+          <code>*kelch*</code> auch Abendmahlskelche. Bringt das mehr Ergebnisse, stehen sie über den Treffern zur Wahl.
           Ein Fragezeichen ersetzt genau ein Zeichen: <code>Diebstahl?anzeige</code>.</li>
         <li>Groß- und Kleinschreibung spielt keine Rolle. Silbentrennungen am Zeilenende werden beim Suchen zusammengezogen.</li>
         <li>Die Texte stammen aus der Texterkennung und enthalten Lesefehler. Wer nichts findet, sollte Varianten
           oder Wortteile mit Stern versuchen.</li>
-        <li>Die Jahresangabe filtert nach dem ersten erkannten Datum einer Seite; Seiten ohne Datum fallen dann heraus.</li>
+        <li>Die Jahresangabe filtert nach dem ersten erkannten Datum einer Seite; Seiten ohne Datum fallen dann heraus.
+          Daten, die nicht zum Rundschreiben gehören, etwa auf wiederverwendetem Papier, zählen nicht.</li>
       </ul>
       {% endif %}
     </details>
   </form>
 </section>
 
-<section class="ergebnisse" aria-live="polite">
-  <p class="status" id="status">{{ t.lade_alle }}</p>
+<section class="ergebnisse" aria-label="{{ t.ergebnisse }}">
+  <p class="status" id="status" role="status">{{ t.lade_alle }}</p>
+  <p class="varianten" id="varianten" hidden></p>
+  <p class="ladefehler" id="ladefehler" role="alert" hidden></p>
   <div id="treffer"></div>
 </section>
 <noscript><p class="hinweis">{{ t.noscript_suche }}
   <a href="{{ t.url_methode | relative_url }}">{{ t.nav_methode }}</a>.</p></noscript>
-<script>window.BESTAENDE = [{% for d in docs %}{"slug": "{{ d.slug }}", "titel": "{{ d.title }}", "xml": "{{ d.xml | relative_url }}", "url": "{{ d.url | relative_url }}"},{% endfor %}];</script>
+<script>window.BESTAENDE = [{% for d in docs %}{"slug": "{{ d.slug }}", "titel": {{ d.title | jsonify }}, "xml": "{{ d.xml | relative_url }}", "url": "{{ d.url | relative_url }}"},{% endfor %}];</script>
 <script defer src="{{ '/assets/js/suche.js' | relative_url }}"></script>
